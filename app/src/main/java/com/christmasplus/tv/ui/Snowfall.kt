@@ -27,16 +27,16 @@ private class Flake(rnd: Random) {
 
 /**
  * Gentle falling snow drawn on a single Canvas. Only the draw phase re-runs each frame,
- * so it stays light enough for a Fire TV Stick.
+ * so it stays light enough for a Fire TV Stick. [animate] = false draws still snow (screenshots).
  */
 @Composable
-fun Snowfall(modifier: Modifier = Modifier, flakeCount: Int = 60) {
+fun Snowfall(modifier: Modifier = Modifier, flakeCount: Int = 60, animate: Boolean = true) {
     val flakes = remember { val r = Random(25); List(flakeCount) { Flake(r) } }
-    var time by remember { mutableFloatStateOf(0f) }
-    LaunchedEffect(Unit) {
+    var time by remember { mutableFloatStateOf(3f) }
+    if (animate) LaunchedEffect(Unit) {
         val start = withFrameNanos { it }
         while (true) {
-            withFrameNanos { now -> time = (now - start) / 1_000_000_000f }
+            withFrameNanos { now -> time = 3f + (now - start) / 1_000_000_000f }
         }
     }
     Canvas(modifier) {

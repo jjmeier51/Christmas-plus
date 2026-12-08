@@ -49,19 +49,18 @@ class ScreenshotTest {
         .decodeFromString(Catalog.serializer(), File("src/main/assets/catalog.json").readText())
 
     private fun shoot(name: String, focus: String?, content: @Composable () -> Unit) {
-        compose.mainClock.autoAdvance = false   // keep the snow still so rendering can settle
         val pending = PendingFocus().apply { key = focus }
         compose.setContent {
             ChristmasPlusTheme {
                 CompositionLocalProvider(LocalPendingFocus provides pending) {
                     Box(Modifier.fillMaxSize().background(Holiday.background)) {
-                        Snowfall(Modifier.fillMaxSize())
+                        Snowfall(Modifier.fillMaxSize(), animate = false)
                         content()
                     }
                 }
             }
         }
-        compose.mainClock.advanceTimeBy(2_000)
+        compose.waitForIdle()
         val dir = File(System.getProperty("screenshots.dir") ?: "build/screenshots").apply { mkdirs() }
         File(dir, "$name.png").outputStream().use {
             compose.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it)
