@@ -56,6 +56,14 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+
+    testOptions {
+        unitTests {
+            // Needed by the Robolectric screenshot tests (ScreenshotTest.kt).
+            isIncludeAndroidResources = true
+            all { it.systemProperty("screenshots.dir", rootProject.file("build/screenshots").absolutePath) }
+        }
+    }
 }
 
 dependencies {
@@ -73,4 +81,9 @@ dependencies {
     implementation("io.coil-kt:coil-compose:2.7.0")
 
     testImplementation("junit:junit:4.13.2")
+    testImplementation("org.robolectric:robolectric:4.14.1")
+    testImplementation("androidx.test.ext:junit:1.2.1")
+    testImplementation(composeBom)
+    testImplementation("androidx.compose.ui:ui-test-junit4")
+    debugImplementation("androidx.compose.ui:ui-test-manifest")
 }

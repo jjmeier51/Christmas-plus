@@ -26,6 +26,12 @@ jobs:
       - name: Build APK
         run: ./gradlew --no-daemon testDebugUnitTest assembleRelease
 
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: build/screenshots/
+
       - name: Rename APK
         run: cp app/build/outputs/apk/release/app-release.apk ChristmasPlus.apk
 
