@@ -1,0 +1,14 @@
+# Titles shown in the big "Featured" banner on the home screen (one id per line).
+# The banner picks a different one each day. Ids are in app/src/main/assets/catalog.json.
+klaus-2019
+home-alone-1990
+elf-2003
+dr-seuss-the-grinch-2018
+the-muppet-christmas-carol-1992
+it-s-a-wonderful-life-1946
+the-polar-express-2004
+the-christmas-chronicles-2018
+national-lampoon-s-christmas-vacation-1989
+a-christmas-story-1983
+the-santa-clause-1994
+frosty-the-snowman-1969

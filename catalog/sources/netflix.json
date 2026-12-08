@@ -1,0 +1,908 @@
+[
+ {
+  "title": "Klaus",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family",
+   "comedy"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 98,
+  "description": "A self-centered postman exiled to a frozen island town teams up with a reclusive toymaker, and their deliveries spark the legend of Santa Claus.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80183187"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/80183187 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Christmas Chronicles",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "family",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 104,
+  "description": "Two siblings trying to catch Santa on camera end up stowing away on his sleigh and must help Kurt Russell's Santa rescue Christmas Eve.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80199682"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/80199682 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Christmas Chronicles: Part Two",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "family",
+   "comedy"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 112,
+  "description": "Kate returns to the North Pole when a mischievous former elf threatens to wipe out Christmas, with Santa and Mrs. Claus leading the fight.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80988988"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/80988988 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "A Christmas Prince",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 92,
+  "description": "A junior magazine reporter goes undercover as a tutor in a European palace to dig up dirt on a playboy prince about to take the throne.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80160759"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/80160759 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "A Christmas Prince: The Royal Wedding",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 92,
+  "description": "A year later, Amber returns to Aldovia to plan her royal Christmas wedding while uncovering trouble in the kingdom's finances.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80238204"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/80238204 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "A Christmas Prince: The Royal Baby",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 84,
+  "description": "Expecting their first child at Christmas, Queen Amber and King Richard must recover a missing treaty before an ancient curse comes true.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81029841"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81029841 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Princess Switch",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 101,
+  "description": "A Chicago baker and a soon-to-be princess discover they look identical and trade places for the holidays, with romantic results.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80242926"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/80242926 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Princess Switch: Switched Again",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 96,
+  "description": "Margaret unexpectedly inherits a throne at Christmas, and a third look-alike cousin complicates the latest round of identity swapping.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81084350"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81084350 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Princess Switch 3: Romancing the Star",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 106,
+  "description": "When a priceless relic is stolen during the holidays, the look-alike royals enlist their scheming cousin Fiona to pull off a heist.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81262270"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81262270 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Jingle Jangle: A Christmas Journey",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "musical",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 122,
+  "description": "A once-brilliant toymaker who lost his spark is reawakened by his inventive granddaughter in this song-and-dance holiday fantasy.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80232043"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/80232043 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Holidate",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-MA",
+  "runtimeMinutes": 104,
+  "description": "Two singles tired of holiday loneliness agree to be each other's platonic plus-one for every holiday of the year, until feelings get in the way.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81034553"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81034553 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides"
+ },
+ {
+  "title": "Falling for Christmas",
+  "year": 2022,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 93,
+  "description": "A spoiled hotel heiress loses her memory in a ski accident and is taken in by a widowed lodge owner and his daughter over Christmas.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81416312"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81416312 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Christmas on Mistletoe Farm",
+  "year": 2022,
+  "type": "movie",
+  "genres": [
+   "family",
+   "comedy"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 102,
+  "description": "A widowed single dad inherits a rundown farm in the Yorkshire countryside and tries to sell it, but his kids and the locals have other plans.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81517419"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81517419 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Single All the Way",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 99,
+  "description": "To dodge family pressure about his love life, Peter brings his best friend Nick home for Christmas, but his mom has already set him up on a blind date.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81148358"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81148358 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Love Hard",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-MA",
+  "runtimeMinutes": 104,
+  "description": "An LA writer flies cross-country at Christmas to surprise her online crush, only to discover she was catfished by his childhood friend.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81086631"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81086631 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Family Switch",
+  "year": 2023,
+  "type": "movie",
+  "genres": [
+   "family",
+   "comedy"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 101,
+  "description": "After a cosmic event, a busy family's parents and kids wake up in each other's bodies just days before Christmas.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81305096"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81305096 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "That Christmas",
+  "year": 2024,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 91,
+  "description": "Interwoven stories of kids in an English seaside town during a snowstorm that threatens to upend Christmas, from the writer of Love Actually.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81309564"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81309564 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Our Little Secret",
+  "year": 2024,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 101,
+  "description": "Two exes discover their new partners are siblings and end up spending Christmas under the same roof, hiding their shared past.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81498404"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81498404 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "A Boy Called Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "family",
+   "drama"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 106,
+  "description": "An ordinary boy sets out on a journey to the far north to find a hidden village of elves, in an origin story for Father Christmas.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81029733"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81029733 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Knight Before Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 92,
+  "description": "A medieval knight is magically transported to present-day Ohio, where a skeptical science teacher helps him through the holidays.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81026188"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81026188 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Hot Frosty",
+  "year": 2024,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 92,
+  "description": "A lonely widow's scarf brings a snowman to life as a handsome, naive man who stirs up her small town at Christmas.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81764579"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81764579 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Merry Gentlemen",
+  "year": 2024,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 87,
+  "description": "A dancer returns home to save her parents' struggling venue by staging an all-male Christmas revue.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81766198"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81766198 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides"
+ },
+ {
+  "title": "A Castle for Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 98,
+  "description": "A bestselling American author tries to buy a Scottish castle over the holidays and butts heads with its grumpy duke.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81026181"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81026181 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides"
+ },
+ {
+  "title": "Dolly Parton's Christmas on the Square",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "musical",
+   "drama"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 98,
+  "description": "A cold-hearted landlord plans to sell her late father's small town just before Christmas, until an angel intervenes, with songs by Dolly Parton.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81128934"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81128934 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Scrooge: A Christmas Carol",
+  "year": 2022,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "musical",
+   "family"
+  ],
+  "rating": "TV-Y7",
+  "runtimeMinutes": 101,
+  "description": "An animated musical retelling of Dickens's classic, with Ebenezer Scrooge taken on a supernatural journey through his past, present and future.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81028225"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81028225 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Champagne Problems",
+  "year": 2025,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": null,
+  "description": "A driven American executive races to buy a French champagne house before Christmas, then falls for the heir to the family business.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81628146"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81628146 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "My Secret Santa",
+  "year": 2025,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 90,
+  "description": "A struggling single mom disguises herself as a man to land a seasonal Santa job at a ski resort, where she falls for the owner's son.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81734567"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81734567 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "A Merry Little Ex-Mas",
+  "year": 2025,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 91,
+  "description": "A divorced couple reunite for one last family Christmas, and the season stirs up unexpected feelings.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81735104"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81735104 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Jingle Bell Heist",
+  "year": 2025,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": null,
+  "description": "Two broke shift workers team up to rob an upscale London department store on Christmas Eve, and romance complicates the plan.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81928353"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81928353 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "A Dog's Perfect Christmas",
+  "year": 2026,
+  "type": "movie",
+  "genres": [
+   "family",
+   "drama"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": null,
+  "description": "A grumpy widowed grandfather and his family, thrown into crisis at Christmas, are brought back together by a lively corgi puppy.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/82090597"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/82090597 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Tyler Perry's The Gospel of Christmas",
+  "year": 2026,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "music"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 104,
+  "description": "A struggling pastor moves his family to a rough New York neighborhood and races to save a failing church before Christmas, with performances from gospel legends.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/82138246"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/82138246 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Christmas Switch",
+  "year": 2026,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-MA",
+  "runtimeMinutes": null,
+  "description": "Swedish rom-com in which very different twin sisters swap lives in the weeks before Christmas and each finds unexpected love.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81625025"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81625025 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Guarding Stars",
+  "year": 2026,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 109,
+  "description": "A bodyguard protecting a famous action star poses as his girlfriend when he heads home to his family's ranch for the holidays.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81749470"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81749470 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "In a Holidaze",
+  "year": 2026,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 107,
+  "description": "A young woman stuck in a time loop keeps reliving her family's holiday cabin trip, and must figure out what she truly wants to break it.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81901411"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81901411 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Robin Robin",
+  "year": 2021,
+  "type": "special",
+  "genres": [
+   "animated",
+   "kids",
+   "musical"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 32,
+  "description": "Aardman stop-motion short about a robin raised by mice who sets out to prove herself with a daring Christmas heist.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81058433"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81058433 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Angela's Christmas",
+  "year": 2018,
+  "type": "special",
+  "genres": [
+   "animated",
+   "kids",
+   "family"
+  ],
+  "rating": "TV-Y",
+  "runtimeMinutes": 30,
+  "description": "Based on Frank McCourt's story, a little girl in 1910s Ireland sneaks the baby Jesus from church to keep him warm on Christmas.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80230507"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/80230507 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "A Nonsense Christmas with Sabrina Carpenter",
+  "year": 2024,
+  "type": "special",
+  "genres": [
+   "music",
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": null,
+  "description": "Sabrina Carpenter hosts a variety-show style holiday special mixing festive songs, duets with guest stars and comedy sketches.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81912861"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81912861 resolves on Netflix US (requestCountry=US) 2026-12-08; linked in Netflix Tudum holiday guides"
+ },
+ {
+  "title": "The Bad Guys: A Very Bad Holiday",
+  "year": 2023,
+  "type": "special",
+  "genres": [
+   "animated",
+   "kids",
+   "comedy"
+  ],
+  "rating": "TV-Y7",
+  "runtimeMinutes": 22,
+  "description": "The reformed animal crooks of The Bad Guys plan a Christmas Eve heist to restore their city's holiday spirit.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81662920"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81662920 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Shaun the Sheep: The Flight Before Christmas",
+  "year": 2021,
+  "type": "special",
+  "genres": [
+   "animated",
+   "kids",
+   "family"
+  ],
+  "rating": "TV-Y",
+  "runtimeMinutes": 30,
+  "description": "Timmy the lamb ends up lost far from the farm on Christmas Eve, so Shaun and the flock launch a rescue.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81193166"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81193166 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Dash & Lily",
+  "year": 2020,
+  "type": "series",
+  "genres": [
+   "romance",
+   "drama"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": null,
+  "description": "Two New York teens with opposite views of the season trade dares and secrets through a red notebook across the city at Christmas.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81037871"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81037871 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Great British Baking Show: Holidays",
+  "year": 2018,
+  "type": "series",
+  "genres": [
+   "family"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": null,
+  "description": "Former bakers from the tent return for festive holiday-themed bakes and challenges.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81013505"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix original; netflix.com/title/81013505 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Dr. Seuss' The Grinch",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family",
+   "comedy"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 86,
+  "description": "Illumination's animated take on the Dr. Seuss story about a cave-dwelling grump who plots to steal Christmas from Whoville.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80996790"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "licensed; netflix.com/title/80996790 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "The Best Christmas Pageant Ever",
+  "year": 2024,
+  "type": "movie",
+  "genres": [
+   "family",
+   "comedy"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 99,
+  "description": "The unruly Herdman kids take over a small-town church Christmas pageant, with surprising results for the whole community.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/81990440"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "licensed; netflix.com/title/81990440 resolves on Netflix US (requestCountry=US) 2026-12-08"
+ },
+ {
+  "title": "Love Actually",
+  "year": 2003,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "R",
+  "runtimeMinutes": 135,
+  "description": "Interlinked stories of love and heartache across London during the weeks leading up to Christmas.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/60031262"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "licensed; netflix.com/title/60031262 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ },
+ {
+  "title": "Mistletoe Murders",
+  "year": 2024,
+  "type": "series",
+  "genres": [
+   "drama"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": null,
+  "description": "A small-town Christmas shop owner with a hidden past teams up with a local detective to solve murders (Seasons 1-2, Hallmark series).",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/83130704"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "licensed; netflix.com/title/83130704 resolves on Netflix US (requestCountry=US) 2026-12-08; in What's on Netflix US Christmas library (Dec 2026)"
+ }
+]

@@ -1,0 +1,750 @@
+[
+ {
+  "title": "The Grinch",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family",
+   "comedy"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 86,
+  "description": "Illumination's animated version of the Seuss story: a grouchy loner on Mount Crumpit plans to steal Christmas from Whoville, until a kind girl named Cindy-Lou Who changes his mind.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/dr.-seuss-the-grinch/d80c79b0-0934-3e01-9d82-ffea0da42311"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "How the Grinch Stole Christmas",
+  "year": 2000,
+  "type": "movie",
+  "genres": [
+   "family",
+   "comedy"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 104,
+  "description": "Ron Howard's live-action film starring Jim Carrey as the green grump who sets out to wreck Whoville's over-the-top holiday celebrations.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/dr.-seuss-how-the-grinch-stole-christmas/d173eef1-c9f8-3246-82d4-e74d69265a3c"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "How the Grinch Stole Christmas!",
+  "year": 1966,
+  "type": "special",
+  "genres": [
+   "classic",
+   "animated",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 25,
+  "description": "Chuck Jones' original half-hour cartoon, narrated by Boris Karloff, in which the Grinch dresses as Santa to take Christmas away from the Whos.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/how-the-grinch-stole-christmas/2d5a8a3f-4698-319b-9c10-3a6c5424d922"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Love Actually",
+  "year": 2003,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "R",
+  "runtimeMinutes": 134,
+  "description": "Several linked London love stories play out over the five weeks before Christmas, with Hugh Grant, Emma Thompson and Bill Nighy among the cast.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/love-actually/ba2d27d5-9c07-3115-999d-90b78953c5ac"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "The Family Man",
+  "year": 2000,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "romance",
+   "comedy"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 125,
+  "description": "Nicolas Cage plays a single Wall Street executive who wakes up on Christmas morning in a different life, as a suburban husband and father married to his college girlfriend.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/the-family-man/59e176c6-750a-33bd-be69-fd6180f90bf9"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Almost Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "drama",
+   "family"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 110,
+  "description": "A widowed father asks his grown children to spend five days together at the family home for the first Christmas since their mother died, and the bickering begins.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/almost-christmas/687be867-f058-3a16-8375-927bb68eabca"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Genie",
+  "year": 2023,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 92,
+  "description": "A Peacock original in which a workaholic dad who has let his family down at Christmas accidentally frees a genie, played by Melissa McCarthy, who wants to help him fix things.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/genie/782f8561-fdf5-3d95-b8e2-288241dc63be"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Krampus",
+  "year": 2015,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "drama"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 97,
+  "description": "A family that can't stop squabbling over the holidays gets a visit from Krampus, the shadowy figure from Alpine folklore who punishes people who have lost the Christmas spirit. It is a horror-comedy.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/krampus/0b5985bc-5df9-314f-8faf-d7da9d04df8c"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "A Merry Friggin' Christmas",
+  "year": 2014,
+  "type": "movie",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 81,
+  "description": "Stuck at his parents' house for Christmas Eve, a man finds he left his son's presents at home and sets off on an overnight drive with his difficult father, played by Robin Williams, to fetch them.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/a-merry-friggin-christmas/01cb8ca4-0534-343a-aefc-612cebe1b84d"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Rise of the Guardians",
+  "year": 2012,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 97,
+  "description": "DreamWorks animation in which Jack Frost teams up with Santa, the Easter Bunny and other legendary figures to stop the Boogeyman from destroying children's belief in them.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/rise-of-the-guardians/79384028-8df0-3a1a-b5cf-2aaa942d8441"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Mr. Magoo's Christmas Carol",
+  "year": 1962,
+  "type": "special",
+  "genres": [
+   "classic",
+   "animated",
+   "musical"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 52,
+  "description": "The near-sighted Mr. Magoo plays Ebenezer Scrooge in this early animated TV musical version of Dickens' story.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/mr.-magoos-christmas-carol/0f9f5749-69aa-31b8-9e94-348afe006c4c"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "94th Annual Christmas in Rockefeller Center",
+  "year": 2026,
+  "type": "special",
+  "genres": [
+   "music"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 83,
+  "description": "NBC's yearly concert special leading up to the lighting of the Rockefeller Center tree, with performances from Kelly Clarkson, Brad Paisley and the Rockettes, among others.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/94th-annual-christmas-in-rockefeller-center/7e108472-88e3-3ca3-bf3c-276b65814818"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Christmas with Snoop",
+  "year": 2026,
+  "type": "special",
+  "genres": [
+   "music",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 39,
+  "description": "Snoop Dogg hosts a holiday party special with friends and family, mixing musical performances with new seasonal traditions.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/christmas-with-snoop/bf05d408-11a3-35a2-9d02-28ebeda319b6"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "The Housewives of the North Pole",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 84,
+  "description": "A Peacock original starring Kyle Richards and Betsy Brandt as two best friends whose falling-out turns their town's holiday house-decorating contest into a feud.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/the-housewives-of-the-north-pole/fd83b279-6313-3c1a-ba3b-3a9af9a8207a"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "A Christmas Proposal",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 96,
+  "description": "A chef offered a job overseas can only bring his girlfriend along if they marry before Christmas, which puts their relationship to the test.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/a-christmas-proposal/b784d89f-54fa-3181-a079-7ebb7eb66f50"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Christmas Together",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 86,
+  "description": "After a breakup, a New Yorker moves to Los Angeles, rents the guest house of a single father, and falls for him over the holidays.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/christmas-together/0ac53ead-cc92-3400-91e5-f18d98c12bf4"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "A Royal Christmas Ball",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 87,
+  "description": "A bachelor king goes looking for his college sweetheart in America and learns her son might be his.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/a-royal-christmas-ball/94d4aed6-9a1f-3623-9078-33916a992ca6"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "The Wiggles: The Sound of Christmas",
+  "year": 2023,
+  "type": "special",
+  "genres": [
+   "kids",
+   "music"
+  ],
+  "rating": "TV-Y",
+  "runtimeMinutes": 59,
+  "description": "The Wiggles sing more than 20 holiday songs, carols and Wiggles favorites in a concert special for preschoolers.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/the-wiggles-the-sound-of-christmas/1478f819-7293-3f2c-8467-6c090f8fa84d"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Blippi's Snowflake Scavenger Hunt",
+  "year": 2022,
+  "type": "special",
+  "genres": [
+   "kids"
+  ],
+  "rating": "TV-Y",
+  "runtimeMinutes": 52,
+  "description": "Blippi visits three wintry places on a scavenger hunt to work out who gave him his Secret Snowflake present.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/blippis-snowflake-scavenger-hunt/dce0555a-1960-3482-a7c6-ce7dd2a0d431"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "The Office: Christmas Party",
+  "year": 2005,
+  "type": "special",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 21,
+  "description": "Season 2 episode in which Michael turns the office Secret Santa into a Yankee Swap and the gifts end up in all the wrong hands.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/2/episodes/christmas-party-episode-10/50d8218a-46f0-30c9-88d9-1cf11222b1ad"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Frosty the Snowman",
+  "year": 1969,
+  "type": "special",
+  "genres": [
+   "classic",
+   "animated",
+   "kids"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 25,
+  "description": "The Rankin/Bass cartoon about a snowman who comes to life thanks to a magic hat and needs help getting to the North Pole before he melts.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/ALVE01M2GMYD3EERWV1WVYGG7F1GCB/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Santa Claus Is Comin' to Town",
+  "year": 1970,
+  "type": "special",
+  "genres": [
+   "classic",
+   "animated",
+   "musical"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 51,
+  "description": "Stop-motion Rankin/Bass special, narrated by Fred Astaire, that tells how Kris Kringle became Santa Claus.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/ALVE01M2HGS0M2ED2SW21Z0ZK8VRQ8/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "The Little Drummer Boy",
+  "year": 1968,
+  "type": "special",
+  "genres": [
+   "classic",
+   "animated"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 25,
+  "description": "Rankin/Bass stop-motion special about a bitter orphan drummer whose journey takes him to the manger in Bethlehem.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/ALVE01M2HGG4W2EY3AXVD16EVV3TDB/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Scrooged",
+  "year": 1988,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "classic"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 101,
+  "description": "Bill Murray plays a ruthless TV executive who is visited by three ghosts on Christmas Eve, in a modern comic take on A Christmas Carol.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/t_Qos1uW__kMIQv3ISrYzLo_uSjkTu8T/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "It's a Wonderful Life",
+  "year": 1946,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "drama"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 130,
+  "description": "Frank Capra's classic: on Christmas Eve, a guardian angel shows a despairing George Bailey what his town would have been like if he had never been born.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/ALVE01M4RCBX0EE61VP6RT7WD3789M/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "White Christmas",
+  "year": 1954,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "musical",
+   "romance"
+  ],
+  "rating": null,
+  "runtimeMinutes": 120,
+  "description": "Bing Crosby and Danny Kaye play a song-and-dance team who put on a show to save their former general's struggling Vermont inn.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/ALVE01M4RH7GWCE4HRRY0NGFB94Z8D/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Scrooge",
+  "year": 1970,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "musical"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 114,
+  "description": "Albert Finney stars in this Oscar-nominated musical version of A Christmas Carol.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/t4ZrfFqag2YUtsiGiJ51b_kdMi2zDWXo/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Dear Santa",
+  "year": 2024,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 107,
+  "description": "A Paramount+ original from the Farrelly brothers: a boy misspells his letter to Santa and summons a mischievous Satan, played by Jack Black, instead.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/LXIS0Y6Dd0D04qRCR_lLx2G6V_4YvV3u/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Surviving Christmas",
+  "year": 2004,
+  "type": "movie",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 90,
+  "description": "A lonely rich executive, played by Ben Affleck, pays the family now living in his childhood home to act as his relatives for the holidays.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/IPNtD1FGDjwlQa79g1ZklKuOfN9zMYZ_/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Ernest Saves Christmas",
+  "year": 1988,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 91,
+  "description": "Bumbling cab driver Ernest P. Worrell helps an aging Santa find his successor in Orlando before Christmas Eve.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/n1IA_dMn9AlDT0bNmBO0GB1wbzwxnGSC/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "All I Want for Christmas",
+  "year": 1991,
+  "type": "movie",
+  "genres": [
+   "family",
+   "comedy"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 92,
+  "description": "A brother and sister scheme to get their divorced parents back together in time for Christmas in New York.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/MB90owUc4EZ4ilTQV1fiZrpMC_WtC2y7/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Dolly Parton's Christmas of Many Colors: Circle of Love",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "music"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Follow-up to Coat of Many Colors in which young Dolly's family faces a harsh Smoky Mountain winter while her father secretly saves for a special gift.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/ALVE01M5FZ56RPE7ZRZK7RJB2VE3CY/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "A PAW Patrol Christmas",
+  "year": 2025,
+  "type": "special",
+  "genres": [
+   "kids",
+   "animated"
+  ],
+  "rating": "TV-Y",
+  "runtimeMinutes": 44,
+  "description": "Santa comes down with a cold, so Ryder and the pups take on his Christmas Eve job and learn what the holiday is really about.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/IIUCun5rnl2B___JURAiHrrGOOTjdA_H/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "SpongeBob: 'Twas the Night Before SpongeMas",
+  "year": 2022,
+  "type": "special",
+  "genres": [
+   "kids",
+   "animated",
+   "comedy"
+  ],
+  "rating": "TV-Y7",
+  "runtimeMinutes": 22,
+  "description": "On Christmas Eve, SpongeBob and his Bikini Bottom friends look back at holiday memories, good and disastrous.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/QzxksZcuhcb_5btP6K4qaTBhJZx5FkRA/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Merry Christmas, Mr. Plankton",
+  "year": 2026,
+  "type": "special",
+  "genres": [
+   "kids",
+   "animated",
+   "comedy"
+  ],
+  "rating": "TV-Y7",
+  "runtimeMinutes": 45,
+  "description": "Plankton takes over the North Pole, and SpongeBob, Mr. Krabs and a group of misfits team up to rescue Christmas.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/ALVE01M7TSGKTJEV88DZM72CEK0SYS/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "A Garfield Christmas Special",
+  "year": 1987,
+  "type": "special",
+  "genres": [
+   "classic",
+   "animated",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 23,
+  "description": "Garfield grudgingly spends an old-fashioned Christmas at Jon's family farm and ends up warming to the holiday, with some help from Grandma.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/ALVE01KTT5429ZE08RT5BDXACMRFBG/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "A Fairly Odd Christmas",
+  "year": 2012,
+  "type": "movie",
+  "genres": [
+   "kids",
+   "comedy",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 67,
+  "description": "In this live-action Nickelodeon movie, Santa gets a knock on the head and thinks he is the Easter Bunny, so Timmy Turner has to save Christmas without fairy magic.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/RfaldFBnxviW95Q6VTcUNfRB4kDtit6F/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "A Loud House Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "kids",
+   "family",
+   "comedy"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 64,
+  "description": "In this live-action Nickelodeon movie, Lincoln Loud and his best friend Clyde try to keep the big Loud family together after learning they may be split up for the holidays.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/VZoOesWDjeDqkYY25GjHToFoAbazv7sM/"
+   }
+  ],
+  "confidence": "high"
+ },
+ {
+  "title": "Baby Shark's Big Fishmas Special",
+  "year": 2020,
+  "type": "special",
+  "genres": [
+   "kids",
+   "animated",
+   "music"
+  ],
+  "rating": "TV-Y",
+  "runtimeMinutes": 22,
+  "description": "When Santa Jaws goes missing, Baby Shark and William must save Fishmas so they can get the season's hottest toy.",
+  "sources": [
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/5_IFmy_NO7kTc65tZBDdEiIJ2Sfx6u1S/"
+   }
+  ],
+  "confidence": "high"
+ }
+]

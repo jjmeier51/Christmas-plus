@@ -1,0 +1,4012 @@
+{
+ "version": 2026120822,
+ "updated": "2026-12-08",
+ "titles": [
+  {
+   "id": "home-alone-1990",
+   "title": "Home Alone",
+   "year": 1990,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 104,
+   "description": "Eight-year-old Kevin is accidentally left behind when his family flies to Paris for Christmas and has to booby-trap the house against two bumbling burglars.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "home-alone-2-lost-in-new-york-1992",
+   "title": "Home Alone 2: Lost in New York",
+   "year": 1992,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 121,
+   "description": "Kevin boards the wrong flight at Christmastime, lands alone in New York City and runs into the same two crooks again.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-86cd0f62-cec4-4426-9e35-9f8263a550a6"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/home-alone-2-lost-in-new-york-86cd0f62-cec4-4426-9e35-9f8263a550a6"
+    }
+   ]
+  },
+  {
+   "id": "home-sweet-home-alone-2021",
+   "title": "Home Sweet Home Alone",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 97,
+   "description": "A Disney+ reboot in which a young boy left home over the holidays defends his house from a couple trying to recover a valuable heirloom.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-086c64f7-e241-4faf-bef8-a71854f10b3c"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/home-sweet-home-alone-086c64f7-e241-4faf-bef8-a71854f10b3c"
+    }
+   ]
+  },
+  {
+   "id": "the-santa-clause-1994",
+   "title": "The Santa Clause",
+   "year": 1994,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 98,
+   "description": "After an accident on Christmas Eve, divorced dad Scott Calvin finds himself contractually obligated to become the new Santa Claus.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-1216f88d-738f-4ead-b582-87dabb566373"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "the-santa-clause-2-2002",
+   "title": "The Santa Clause 2",
+   "year": 2002,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 106,
+   "description": "Scott must find a wife before the next Christmas Eve or lose his job as Santa, while a toy duplicate takes over the North Pole.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-13c48bb9-fa21-4c31-bba9-cb452536624f"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/the-santa-clause-2-13c48bb9-fa21-4c31-bba9-cb452536624f"
+    }
+   ]
+  },
+  {
+   "id": "the-santa-clause-3-the-escape-clause-2006",
+   "title": "The Santa Clause 3: The Escape Clause",
+   "year": 2006,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 95,
+   "description": "Jack Frost schemes to take over Christmas while Santa juggles in-laws and a baby on the way at the North Pole.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-7f3ad8b7-769d-4a74-aa9b-a1c87bb38a1f"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/the-santa-clause-3-the-escape-clause-7f3ad8b7-769d-4a74-aa9b-a1c87bb38a1f"
+    }
+   ]
+  },
+  {
+   "id": "the-santa-clauses-2022",
+   "title": "The Santa Clauses",
+   "year": 2022,
+   "type": "series",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "description": "Disney+ series where an aging Scott Calvin looks for a successor to take over as Santa Claus.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-0ccbf639-d816-46ab-84a1-febea81cd203"
+    }
+   ]
+  },
+  {
+   "id": "noelle-2019",
+   "title": "Noelle",
+   "year": 2019,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 107,
+   "description": "Santa's daughter sets out to find her brother, the reluctant heir to the family job, before Christmas is ruined.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-6458da6b-6e9c-4507-87bf-0d8a3e04997d"
+    }
+   ]
+  },
+  {
+   "id": "the-muppet-christmas-carol-1992",
+   "title": "The Muppet Christmas Carol",
+   "year": 1992,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "musical",
+    "family"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 88,
+   "description": "Michael Caine plays Scrooge opposite Kermit, Gonzo and the Muppets in a song-filled version of Dickens' ghost story.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-d005716a-a1c6-4126-b5a0-df5fcd37f186"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "mickey-s-christmas-carol-1983",
+   "title": "Mickey's Christmas Carol",
+   "year": 1983,
+   "type": "special",
+   "genres": [
+    "classic",
+    "animated",
+    "family",
+    "kids"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 26,
+   "description": "Scrooge McDuck takes the Scrooge role in a short animated retelling of A Christmas Carol with Mickey as Bob Cratchit.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-fbac23ec-6c2e-43f5-9250-51e64745324d"
+    },
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=dTM-eT5HICI"
+    }
+   ]
+  },
+  {
+   "id": "mickey-s-once-upon-a-christmas-1999",
+   "title": "Mickey's Once Upon a Christmas",
+   "year": 1999,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "family",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 69,
+   "description": "Three animated holiday stories starring Huey, Dewey and Louie, Goofy and Max, and Mickey and Minnie.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-04843734-f60a-411c-a11e-ca93225acf22"
+    }
+   ]
+  },
+  {
+   "id": "mickey-s-twice-upon-a-christmas-2004",
+   "title": "Mickey's Twice Upon a Christmas",
+   "year": 2004,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "family",
+    "kids"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 73,
+   "description": "A CGI follow-up anthology of short Christmas tales featuring Mickey and his friends.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-c402b475-c713-41ca-961f-40abe999886a"
+    }
+   ]
+  },
+  {
+   "id": "tim-burton-s-the-nightmare-before-christmas-1993",
+   "title": "Tim Burton's The Nightmare Before Christmas",
+   "year": 1993,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "animated",
+    "musical"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 79,
+   "description": "Jack Skellington, the Pumpkin King of Halloween Town, stumbles into Christmas Town and decides to take over the holiday himself.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-4aa190d7-6010-410d-b567-b8be3296b521"
+    }
+   ]
+  },
+  {
+   "id": "miracle-on-34th-street-1947",
+   "title": "Miracle on 34th Street",
+   "year": 1947,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "drama",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 97,
+   "description": "The original black-and-white classic about a department-store Santa who insists he is the real Kris Kringle, leading to a court case.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-d26d9cfd-7ba4-4a0b-88db-ceb4630baad0"
+    }
+   ]
+  },
+  {
+   "id": "miracle-on-34th-street-1994",
+   "title": "Miracle on 34th Street",
+   "year": 1994,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "drama",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 115,
+   "description": "Remake starring Richard Attenborough as a store Santa whose claim to be the genuine article ends up in court.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-a1bab185-9b77-44d8-9572-d601917de732"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/miracle-on-34th-street-a1bab185-9b77-44d8-9572-d601917de732"
+    }
+   ]
+  },
+  {
+   "id": "jingle-all-the-way-1996",
+   "title": "Jingle All the Way",
+   "year": 1996,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 90,
+   "description": "A workaholic dad races around town on Christmas Eve trying to land the year's sold-out action figure for his son.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-8acc90ea-088e-4366-a7ec-7fbaa55b727d"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/jingle-all-the-way-8acc90ea-088e-4366-a7ec-7fbaa55b727d"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/633088/jingle-all-the-way"
+    }
+   ]
+  },
+  {
+   "id": "ernest-saves-christmas-1988",
+   "title": "Ernest Saves Christmas",
+   "year": 1988,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 91,
+   "description": "Cab driver Ernest P. Worrell helps a retiring Santa track down the man chosen to replace him before Christmas Eve.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-3062502b-df4a-4536-b401-1788cfb6be69"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/ernest-saves-christmas-3062502b-df4a-4536-b401-1788cfb6be69"
+    },
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/n1IA_dMn9AlDT0bNmBO0GB1wbzwxnGSC/"
+    }
+   ]
+  },
+  {
+   "id": "i-ll-be-home-for-christmas-1998",
+   "title": "I'll Be Home for Christmas",
+   "year": 1998,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 87,
+   "description": "A self-absorbed college student gets stranded in the desert in a Santa suit and must make it home by Christmas Eve to win his dad's car.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-6a389a73-7458-4f98-9761-874da99dfd77"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/ill-be-home-for-christmas-6a389a73-7458-4f98-9761-874da99dfd77"
+    }
+   ]
+  },
+  {
+   "id": "one-magic-christmas-1985",
+   "title": "One Magic Christmas",
+   "year": 1985,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "drama",
+    "family"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 89,
+   "description": "A struggling mother who has lost her holiday spirit is visited by a guardian angel after a family tragedy.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-66eafd84-a9bb-40ba-b11b-3dc036b609ec"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100066337/one-magic-christmas"
+    }
+   ]
+  },
+  {
+   "id": "disney-s-a-christmas-carol-2009",
+   "title": "Disney's A Christmas Carol",
+   "year": 2009,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 98,
+   "description": "Robert Zemeckis' motion-capture take on the Dickens story, with Jim Carrey as Scrooge and the ghosts.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-8f498e51-90de-4f5d-8cb9-5b4dd4de81dc"
+    }
+   ]
+  },
+  {
+   "id": "olaf-s-frozen-adventure-2017",
+   "title": "Olaf's Frozen Adventure",
+   "year": 2017,
+   "type": "special",
+   "genres": [
+    "animated",
+    "musical",
+    "kids"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 28,
+   "description": "Olaf travels around Arendelle collecting holiday traditions so Anna and Elsa can have one of their own.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-8ebde131-1ca7-4814-87e6-8adbfae3b987"
+    }
+   ]
+  },
+  {
+   "id": "prep-landing-2009",
+   "title": "Prep & Landing",
+   "year": 2009,
+   "type": "special",
+   "genres": [
+    "animated",
+    "comedy",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 23,
+   "description": "An elite elf who readies homes for Santa's visit is paired with a rookie on Christmas Eve.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-ad49591e-76cc-4684-af9a-456e96c372f8"
+    }
+   ]
+  },
+  {
+   "id": "prep-landing-naughty-vs-nice-2011",
+   "title": "Prep & Landing: Naughty vs. Nice",
+   "year": 2011,
+   "type": "special",
+   "genres": [
+    "animated",
+    "comedy",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 23,
+   "description": "Wayne and Lanny recruit Wayne's hacker brother to recover a classified gadget that fell into a naughty kid's hands.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-a71ba3cb-545b-4ece-8d34-75617136522a"
+    }
+   ]
+  },
+  {
+   "id": "beauty-and-the-beast-the-enchanted-christmas-1997",
+   "title": "Beauty and the Beast: The Enchanted Christmas",
+   "year": 1997,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "musical",
+    "family"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 75,
+   "description": "A midquel set in the Beast's castle, where Belle tries to bring Christmas back despite opposition from a bitter pipe organ.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-68296821-e59b-429f-b92c-90303f00bc53"
+    }
+   ]
+  },
+  {
+   "id": "winnie-the-pooh-a-very-merry-pooh-year-2002",
+   "title": "Winnie the Pooh: A Very Merry Pooh Year",
+   "year": 2002,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "kids",
+    "family"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 69,
+   "description": "Pooh and friends celebrate Christmas and then try to keep their New Year's resolutions.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-4551aef1-9a21-4981-a90c-8ca57470438c"
+    }
+   ]
+  },
+  {
+   "id": "toy-story-that-time-forgot-2014",
+   "title": "Toy Story That Time Forgot",
+   "year": 2014,
+   "type": "special",
+   "genres": [
+    "animated",
+    "comedy",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 22,
+   "description": "During a post-Christmas playdate, Woody, Buzz and Trixie get trapped among a set of action figures who think they are real warriors.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-bc02a959-b59f-4db9-a330-d9c08396051d"
+    }
+   ]
+  },
+  {
+   "id": "the-ultimate-christmas-present-2000",
+   "title": "The Ultimate Christmas Present",
+   "year": 2000,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 81,
+   "description": "Two teenage girls borrow Santa's weather machine to get a snow day, and accidentally bury Los Angeles in snow.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-f002735e-f3ba-4263-bb0b-2ed37e5b0736"
+    }
+   ]
+  },
+  {
+   "id": "dashing-through-the-snow-2023",
+   "title": "Dashing Through the Snow",
+   "year": 2023,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 91,
+   "description": "A Christmas-averse social worker (Ludacris) is pulled into a magical holiday adventure with his daughter and a man claiming to be Santa (Lil Rel Howery).",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-5ba6e611-e63d-45fe-bbcc-df5caf5158e3"
+    }
+   ]
+  },
+  {
+   "id": "the-naughty-nine-2023",
+   "title": "The Naughty Nine",
+   "year": 2023,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "A group of kids on the naughty list plan a heist at Santa's workshop to get the presents they think they deserve.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-c2f6add7-594e-4ac5-afae-eda7a88f90b4"
+    }
+   ]
+  },
+  {
+   "id": "a-very-jonas-christmas-movie-2025",
+   "title": "A Very Jonas Christmas Movie",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "music",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 80,
+   "description": "The Jonas Brothers play versions of themselves scrambling to get home to their families in time for Christmas.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-0a35b05e-b39a-4d17-8786-263962268cbe"
+    }
+   ]
+  },
+  {
+   "id": "mickey-saves-christmas-2022",
+   "title": "Mickey Saves Christmas",
+   "year": 2022,
+   "type": "special",
+   "genres": [
+    "animated",
+    "kids",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 26,
+   "description": "A stop-motion special in which Mickey and friends must help Santa after Pluto's antics send him off course.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-374bdb93-c924-4449-9845-c2596e4c1825"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/series/mickey-saves-christmas-a251e6b7-de18-4159-be66-537c5d006ebb"
+    }
+   ]
+  },
+  {
+   "id": "the-guardians-of-the-galaxy-holiday-special-2022",
+   "title": "The Guardians of the Galaxy Holiday Special",
+   "year": 2022,
+   "type": "special",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 45,
+   "description": "Mantis and Drax fly to Earth to find the perfect Christmas present for Peter Quill.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-1a15fe60-3236-4242-a699-a4e3392cf112"
+    }
+   ]
+  },
+  {
+   "id": "lego-star-wars-holiday-special-2020",
+   "title": "LEGO Star Wars Holiday Special",
+   "year": 2020,
+   "type": "special",
+   "genres": [
+    "animated",
+    "comedy",
+    "kids"
+   ],
+   "rating": "TV-Y7-FV",
+   "runtimeMinutes": 50,
+   "description": "On Life Day, Rey travels through time and space with a mysterious key and runs into heroes and villains from across the saga.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-06af8239-c98c-49ab-bfe0-bd955b928fec"
+    }
+   ]
+  },
+  {
+   "id": "frosty-the-snowman-1969",
+   "title": "Frosty the Snowman",
+   "year": 1969,
+   "type": "special",
+   "genres": [
+    "classic",
+    "animated",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 26,
+   "description": "The Rankin/Bass cartoon about a snowman brought to life by a magic hat, who has to get to the North Pole before he melts.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-d45c7fcd-1b93-4634-bf27-b6d30e3c3ec3"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/frosty-the-snowman-d45c7fcd-1b93-4634-bf27-b6d30e3c3ec3"
+    },
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/ALVE01M2GMYD3EERWV1WVYGG7F1GCB/"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "ice-age-a-mammoth-christmas-2011",
+   "title": "Ice Age: A Mammoth Christmas",
+   "year": 2011,
+   "type": "special",
+   "genres": [
+    "animated",
+    "comedy",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 24,
+   "description": "Sid lands on Santa's naughty list and the herd treks north to set things right.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-8fa9442c-055a-4fe1-b190-6098574b46bc"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/ice-age-a-mammoth-christmas-8fa9442c-055a-4fe1-b190-6098574b46bc"
+    }
+   ]
+  },
+  {
+   "id": "national-lampoon-s-christmas-vacation-1989",
+   "title": "National Lampoon's Christmas Vacation",
+   "year": 1989,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 97,
+   "description": "Clark Griswold is determined to throw a perfect old-fashioned family Christmas, and nearly everything goes wrong.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-4b13df4b-d045-4998-8069-377704214c13"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/national-lampoons-christmas-vacation-4b13df4b-d045-4998-8069-377704214c13"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "the-polar-express-2004",
+   "title": "The Polar Express",
+   "year": 2004,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "family",
+    "classic"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 100,
+   "description": "On Christmas Eve, a doubting boy boards a mysterious train bound for the North Pole.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-9f3d33e9-e50e-4603-9218-5654b9982757"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/the-polar-express-9f3d33e9-e50e-4603-9218-5654b9982757"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "a-christmas-story-1983",
+   "title": "A Christmas Story",
+   "year": 1983,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 93,
+   "description": "In 1940s Indiana, young Ralphie campaigns relentlessly for a Red Ryder BB gun for Christmas.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-201b6de7-50c8-46d9-9e2a-d732d9100778"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/a-christmas-story-201b6de7-50c8-46d9-9e2a-d732d9100778"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "the-holiday-2006",
+   "title": "The Holiday",
+   "year": 2006,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 136,
+   "description": "Two heartbroken women in England and Los Angeles swap homes over Christmas and each find unexpected romance.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-7af0553f-ae86-49b9-b6a0-d034ad842b49"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/the-holiday-7af0553f-ae86-49b9-b6a0-d034ad842b49"
+    }
+   ]
+  },
+  {
+   "id": "four-christmases-2008",
+   "title": "Four Christmases",
+   "year": 2008,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "romance"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 88,
+   "description": "A couple's holiday getaway is fogged in, forcing them to visit all four of their divorced parents on Christmas Day.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-18a0b7a5-20df-4b78-ba9c-0f97b7c760b0"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/four-christmases-18a0b7a5-20df-4b78-ba9c-0f97b7c760b0"
+    }
+   ]
+  },
+  {
+   "id": "fred-claus-2007",
+   "title": "Fred Claus",
+   "year": 2007,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 116,
+   "description": "Santa's resentful older brother shows up at the North Pole needing cash and ends up threatening Christmas.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-fca79459-6502-4416-b6e0-338b02329069"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/fred-claus-fca79459-6502-4416-b6e0-338b02329069"
+    }
+   ]
+  },
+  {
+   "id": "jack-frost-1998",
+   "title": "Jack Frost",
+   "year": 1998,
+   "type": "movie",
+   "genres": [
+    "family",
+    "drama",
+    "comedy"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 101,
+   "description": "A musician who dies in a car crash returns a year later as a snowman to reconnect with his son.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-48a1a9ca-c5e7-44a8-9fe6-2a2cd1234ded"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/jack-frost-48a1a9ca-c5e7-44a8-9fe6-2a2cd1234ded"
+    }
+   ]
+  },
+  {
+   "id": "happiest-season-2020",
+   "title": "Happiest Season",
+   "year": 2020,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 102,
+   "description": "A woman plans to propose to her girlfriend at the family Christmas, only to learn her partner hasn't come out to her parents.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-8bd1884d-b39d-4dc7-9c44-29f07de2f1ef"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/happiest-season-8bd1884d-b39d-4dc7-9c44-29f07de2f1ef"
+    }
+   ]
+  },
+  {
+   "id": "the-family-stone-2005",
+   "title": "The Family Stone",
+   "year": 2005,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "drama",
+    "romance"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 104,
+   "description": "An uptight New Yorker meets her boyfriend's freewheeling New England family over a tense Christmas visit.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-8c10a451-623d-4290-9c0b-8ba42a406869"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/the-family-stone-8c10a451-623d-4290-9c0b-8ba42a406869"
+    }
+   ]
+  },
+  {
+   "id": "last-christmas-2019",
+   "title": "Last Christmas",
+   "year": 2019,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 103,
+   "description": "A directionless London woman working as a Christmas-shop elf has her outlook changed by a mysterious new acquaintance.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-ee716727-109c-44f9-9a01-7bd68c3d8659"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/last-christmas-ee716727-109c-44f9-9a01-7bd68c3d8659"
+    }
+   ]
+  },
+  {
+   "id": "almost-christmas-2016",
+   "title": "Almost Christmas",
+   "year": 2016,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "drama",
+    "family"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 111,
+   "description": "A recently widowed father gathers his squabbling grown children under one roof for five days over the holidays.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-530c95c4-a9a1-45fa-a5bc-e55fcf62c221"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/almost-christmas-530c95c4-a9a1-45fa-a5bc-e55fcf62c221"
+    },
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/almost-christmas/687be867-f058-3a16-8375-927bb68eabca"
+    }
+   ]
+  },
+  {
+   "id": "christmas-eve-in-miller-s-point-2024",
+   "title": "Christmas Eve in Miller's Point",
+   "year": 2024,
+   "type": "movie",
+   "genres": [
+    "drama"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 107,
+   "description": "A large Italian-American family gathers on Long Island for what may be their last Christmas Eve in the family home.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-c39d7771-d05d-4f48-a635-b9fcbe28422f"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/christmas-eve-in-millers-point-c39d7771-d05d-4f48-a635-b9fcbe28422f"
+    }
+   ]
+  },
+  {
+   "id": "joy-to-the-world-2025",
+   "title": "Joy to the World",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 87,
+   "description": "A lifestyle influencer has to assemble a stand-in family when she's booked to show off her made-up 'perfect family' on a live Christmas Eve broadcast.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-d7e43b41-361e-42bc-87d9-7c4f91d896ca"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/joy-to-the-world-d7e43b41-361e-42bc-87d9-7c4f91d896ca"
+    }
+   ]
+  },
+  {
+   "id": "the-12-dates-of-christmas-2026",
+   "title": "The 12 Dates of Christmas",
+   "year": 2026,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 96,
+   "description": "A shop owner who has put her career ahead of romance goes on twelve dates in the twelve days before Christmas.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-943213d0-6ce3-42c2-9a91-4da0d5b963f3"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/the-12-dates-of-christmas-943213d0-6ce3-42c2-9a91-4da0d5b963f3"
+    }
+   ]
+  },
+  {
+   "id": "on-the-fort-day-of-christmas-a-bob-s-burgers-holiday-short-2026",
+   "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
+   "year": 2026,
+   "type": "special",
+   "genres": [
+    "animated",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 10,
+   "description": "A record snowstorm inspires the Belcher kids to build a record-breaking snow fort.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-7b83587a-5b8c-449a-8807-1d61b11747dc"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/on-the-fort-day-of-christmas-a-bobs-burgers-holiday-short-7b83587a-5b8c-449a-8807-1d61b11747dc"
+    }
+   ]
+  },
+  {
+   "id": "elf-2003",
+   "title": "Elf",
+   "year": 2003,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 97,
+   "description": "Buddy, a human raised by Santa's elves, travels to New York to find his real father.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/elf-34fdd2c6-dd92-4440-ae64-4c820e476978"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "christmas-with-the-kranks-2004",
+   "title": "Christmas with the Kranks",
+   "year": 2004,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 99,
+   "description": "A couple's plan to skip Christmas for a cruise sets off their holiday-obsessed neighbors, then their daughter announces she's coming home.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/christmas-with-the-kranks-7e61d7b4-4f6d-4fca-aeba-68a81925ffc7"
+    }
+   ]
+  },
+  {
+   "id": "8-bit-christmas-2021",
+   "title": "8-Bit Christmas",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 97,
+   "description": "In late-1980s suburban Chicago, a ten-year-old schemes to get the hottest video game system for Christmas.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/8-bit-christmas-75acef95-6594-4347-97ff-dcb98faa8142"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-story-christmas-2022",
+   "title": "A Christmas Story Christmas",
+   "year": 2022,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 98,
+   "description": "A grown-up Ralphie brings his own family back to his childhood home in Indiana for Christmas.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/a-christmas-story-christmas-766587a3-1824-4b06-9d46-c6194131fad5"
+    }
+   ]
+  },
+  {
+   "id": "black-nativity-2013",
+   "title": "Black Nativity",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "musical",
+    "drama",
+    "music"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 93,
+   "description": "A Baltimore teen is sent to spend Christmas with estranged relatives in Harlem in this musical adaptation of Langston Hughes' play.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/black-nativity-94a80c62-cb85-45d8-a54f-9cf965891ae8"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-carol-2019",
+   "title": "A Christmas Carol",
+   "year": 2019,
+   "type": "series",
+   "genres": [
+    "drama"
+   ],
+   "rating": "TV-MA",
+   "description": "A dark three-part FX/BBC miniseries reimagining of Dickens with Guy Pearce as Scrooge.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-47003839-f88e-4ea9-94a5-7cc247bf9c73"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/series/a-christmas-carol-2019-47003839-f88e-4ea9-94a5-7cc247bf9c73"
+    }
+   ]
+  },
+  {
+   "id": "the-great-christmas-light-fight-2013",
+   "title": "The Great Christmas Light Fight",
+   "year": 2013,
+   "type": "series",
+   "genres": [
+    "family"
+   ],
+   "rating": "TV-PG",
+   "description": "ABC competition series where families battle over the most elaborate holiday light displays.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-08671001-3106-480d-9c94-d20a9934b44f"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/series/the-great-christmas-light-fight-08671001-3106-480d-9c94-d20a9934b44f"
+    }
+   ]
+  },
+  {
+   "id": "rudolph-the-red-nosed-reindeer-1948-fleischer-cartoon-1948",
+   "title": "Rudolph the Red-Nosed Reindeer (1948 Fleischer cartoon)",
+   "year": 1948,
+   "type": "short",
+   "genres": [
+    "classic",
+    "animated",
+    "kids"
+   ],
+   "runtimeMinutes": 9,
+   "description": "Max Fleischer's original theatrical cartoon of Rudolph, made for the Jam Handy Organization, in which the misfit reindeer guides Santa's sleigh through a foggy Christmas Eve.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=MkLO9PWdDz4"
+    }
+   ]
+  },
+  {
+   "id": "christmas-comes-but-once-a-year-1936-fleischer-color-classic-1936",
+   "title": "Christmas Comes But Once a Year (1936 Fleischer Color Classic)",
+   "year": 1936,
+   "type": "short",
+   "genres": [
+    "classic",
+    "animated",
+    "kids"
+   ],
+   "runtimeMinutes": 8,
+   "description": "Grampy the inventor cheers up a group of orphans whose Christmas toys have fallen apart by building new ones from household gadgets.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=1dfeokaw2xc"
+    }
+   ]
+  },
+  {
+   "id": "jack-frost-1934-ub-iwerks-comicolor-cartoon-1934",
+   "title": "Jack Frost (1934 Ub Iwerks ComiColor cartoon)",
+   "year": 1934,
+   "type": "short",
+   "genres": [
+    "classic",
+    "animated",
+    "kids"
+   ],
+   "runtimeMinutes": 9,
+   "description": "A little bear cub ignores Jack Frost's warnings about winter and gets lost in the snow in this colorful Ub Iwerks cartoon.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=YqMKq3E3vPM"
+    }
+   ]
+  },
+  {
+   "id": "santa-s-surprise-1947-little-audrey-noveltoon-1947",
+   "title": "Santa's Surprise (1947 Little Audrey Noveltoon)",
+   "year": 1947,
+   "type": "short",
+   "genres": [
+    "classic",
+    "animated",
+    "kids"
+   ],
+   "runtimeMinutes": 8,
+   "description": "Children from around the world stow away in Santa's sack and, while he sleeps, tidy up his workshop as a Christmas gift to him. Little Audrey's first appearance.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=UJCUJ4bCy8E"
+    }
+   ]
+  },
+  {
+   "id": "santa-claus-conquers-the-martians-1964",
+   "title": "Santa Claus Conquers the Martians",
+   "year": 1964,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy",
+    "family"
+   ],
+   "runtimeMinutes": 80,
+   "description": "Martians kidnap Santa Claus so the children of Mars can have Christmas too, in this famously campy cult holiday sci-fi comedy.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=L4SZyeUGSM4"
+    }
+   ]
+  },
+  {
+   "id": "scrooge-1935-1935",
+   "title": "Scrooge (1935)",
+   "year": 1935,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "drama"
+   ],
+   "runtimeMinutes": 78,
+   "description": "Seymour Hicks plays Ebenezer Scrooge in the first full-length sound adaptation of Dickens' A Christmas Carol.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=0Hm9QCfkWnY"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-carol-1910-edison-1910",
+   "title": "A Christmas Carol (1910 Edison)",
+   "year": 1910,
+   "type": "short",
+   "genres": [
+    "classic",
+    "drama"
+   ],
+   "runtimeMinutes": 14,
+   "description": "Edison Studios' early silent version of Dickens' tale, compressing Scrooge's ghostly visits into a brisk one-reel film.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=gvxOHM94eM8"
+    }
+   ]
+  },
+  {
+   "id": "the-night-before-christmas-1905-1905",
+   "title": "The Night Before Christmas (1905)",
+   "year": 1905,
+   "type": "short",
+   "genres": [
+    "classic",
+    "family"
+   ],
+   "runtimeMinutes": 9,
+   "description": "Edwin S. Porter's silent Edison short brings Clement Clarke Moore's poem to life, from the children's stockings to Santa's sleigh ride.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=WLXvx9zC-L4"
+    }
+   ]
+  },
+  {
+   "id": "beyond-tomorrow-1940-1940",
+   "title": "Beyond Tomorrow (1940)",
+   "year": 1940,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "drama",
+    "romance"
+   ],
+   "runtimeMinutes": 84,
+   "description": "Three wealthy old friends invite two lonely strangers to Christmas Eve dinner, then return as ghosts to watch over the young couple's romance.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=WW7OtRKpU2E"
+    }
+   ]
+  },
+  {
+   "id": "the-great-rupert-1950-1950",
+   "title": "The Great Rupert (1950)",
+   "year": 1950,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy",
+    "family"
+   ],
+   "runtimeMinutes": 84,
+   "description": "Jimmy Durante stars in this Christmas comedy about a struggling family whose luck changes thanks to a dancing pet squirrel and a mysterious stream of cash. Colorized version.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=KrfW-JoY-Iw"
+    }
+   ]
+  },
+  {
+   "id": "meet-john-doe-1941-1941",
+   "title": "Meet John Doe (1941)",
+   "year": 1941,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "drama"
+   ],
+   "runtimeMinutes": 124,
+   "description": "Frank Capra's drama starring Gary Cooper and Barbara Stanwyck, about a drifter turned into a populist hero, building to a Christmas Eve climax.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=usly4oWqc4Y"
+    }
+   ]
+  },
+  {
+   "id": "babes-in-toyland-1934-laurel-hardy-1934",
+   "title": "Babes in Toyland (1934, Laurel & Hardy)",
+   "year": 1934,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy",
+    "family"
+   ],
+   "runtimeMinutes": 74,
+   "description": "Laurel and Hardy try to save Bo-Peep and Toyland from the villainous Barnaby, ending with the famous march of the wooden soldiers. Also known as March of the Wooden Soldiers.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=FAuD8RbLCT0"
+    }
+   ]
+  },
+  {
+   "id": "happy-holidays-with-bing-and-frank-1957-1957",
+   "title": "Happy Holidays with Bing and Frank (1957)",
+   "year": 1957,
+   "type": "special",
+   "genres": [
+    "classic",
+    "music",
+    "musical"
+   ],
+   "runtimeMinutes": 26,
+   "description": "Bing Crosby and Frank Sinatra's 1957 TV holiday special, with carols and duets, from an official master restoration.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=QLcTEg4ybWQ"
+    }
+   ]
+  },
+  {
+   "id": "holidaze-2013",
+   "title": "Holidaze",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy",
+    "drama"
+   ],
+   "runtimeMinutes": 86,
+   "description": "Jennie Garth stars in a holiday drama about a busy professional who ends up spending Christmas back in her small hometown.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=A5vdfsBHKpU"
+    }
+   ]
+  },
+  {
+   "id": "mary-christmas-2002",
+   "title": "Mary Christmas",
+   "year": 2002,
+   "type": "movie",
+   "genres": [
+    "family",
+    "drama"
+   ],
+   "runtimeMinutes": 89,
+   "description": "A widower's daughter writes to Santa asking for a new mom, and the letter leads a TV reporter into the family's holidays; Tom Bosley co-stars.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=MWGpSecD99A"
+    }
+   ]
+  },
+  {
+   "id": "santa-girl-2019",
+   "title": "Santa Girl",
+   "year": 2019,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 91,
+   "description": "Santa's daughter heads off to college and finds romance, while Santa (Barry Bostwick) has other plans for her future.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=xACTkaGsdy8"
+    }
+   ]
+  },
+  {
+   "id": "the-santa-trap-2002",
+   "title": "The Santa Trap",
+   "year": 2002,
+   "type": "movie",
+   "genres": [
+    "family",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 89,
+   "description": "To prove Santa exists, 7-year-old Judy traps him in her family's home, and he ends up arrested as a burglar.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=GJytAtSuEew"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/619500/the-santa-trap"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-karen-2022",
+   "title": "A Christmas Karen",
+   "year": 2022,
+   "type": "movie",
+   "genres": [
+    "comedy"
+   ],
+   "runtimeMinutes": 98,
+   "description": "A Christmas Carol-style comedy in which an entitled, complaining woman is visited by spirits who show her the error of her ways.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=6nJ8n3MIiZY"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-hero-2020",
+   "title": "A Christmas Hero",
+   "year": 2020,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "runtimeMinutes": 91,
+   "description": "A disillusioned young veteran home for Christmas is visited by a guardian angel who shows him the difference his life has made.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=ixSUguTtviw"
+    }
+   ]
+  },
+  {
+   "id": "fake-yourself-a-merry-little-christmas-2025",
+   "title": "Fake Yourself a Merry Little Christmas",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 83,
+   "description": "A woman who calls 911 for an injured stranger gets mistaken for his girlfriend, and the lie gets harder to keep when his doctor turns out to be her ex.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=aDEKBPKcXe8"
+    }
+   ]
+  },
+  {
+   "id": "a-disney-holiday-short-the-invisible-horse-2026",
+   "title": "A Disney Holiday Short: The Invisible Horse",
+   "year": 2026,
+   "type": "short",
+   "genres": [
+    "family"
+   ],
+   "runtimeMinutes": 3,
+   "description": "Disney's 2026 company-wide holiday short film, directed by Dougal Wilson.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=9TJXo63g6JA"
+    }
+   ]
+  },
+  {
+   "id": "a-disney-holiday-short-best-christmas-ever-2025",
+   "title": "A Disney Holiday Short: Best Christmas Ever",
+   "year": 2025,
+   "type": "short",
+   "genres": [
+    "family"
+   ],
+   "runtimeMinutes": 3,
+   "description": "Taika Waititi directs Disney's 2025 holiday short film.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=9GlTylX4S7Y"
+    }
+   ]
+  },
+  {
+   "id": "a-disney-holiday-short-the-boy-the-octopus-2024",
+   "title": "A Disney Holiday Short: The Boy & The Octopus",
+   "year": 2024,
+   "type": "short",
+   "genres": [
+    "family",
+    "kids"
+   ],
+   "runtimeMinutes": 4,
+   "description": "A boy befriends an octopus who follows him home and learns about Christmas. Directed by Taika Waititi.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=clgyncrbyDg"
+    }
+   ]
+  },
+  {
+   "id": "from-our-family-to-yours-full-holiday-trilogy-2022",
+   "title": "From Our Family to Yours: Full Holiday Trilogy",
+   "year": 2022,
+   "type": "short",
+   "genres": [
+    "animated",
+    "family"
+   ],
+   "runtimeMinutes": 9,
+   "description": "Disney's three animated holiday shorts about Lola, her grandmother and a Mickey Mouse toy, shown across three Christmases.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=IEnxKFEkJ4M"
+    }
+   ]
+  },
+  {
+   "id": "the-bear-the-hare-john-lewis-christmas-advert-2013",
+   "title": "The Bear & The Hare (John Lewis Christmas advert)",
+   "year": 2013,
+   "type": "short",
+   "genres": [
+    "animated",
+    "family"
+   ],
+   "runtimeMinutes": 2,
+   "description": "A hand-drawn and stop-motion fable in which a hare makes sure his friend the bear doesn't sleep through Christmas.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=XqWig2WARb0"
+    }
+   ]
+  },
+  {
+   "id": "1914-sainsbury-s-christmas-film-2014",
+   "title": "1914 (Sainsbury's Christmas film)",
+   "year": 2014,
+   "type": "short",
+   "genres": [
+    "drama"
+   ],
+   "runtimeMinutes": 4,
+   "description": "A short film recreating the 1914 Christmas truce, when British and German soldiers met in no man's land.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=NWF2JBb1bvM"
+    }
+   ]
+  },
+  {
+   "id": "wallace-gromit-s-cracking-christmas",
+   "title": "Wallace & Gromit's Cracking Christmas",
+   "type": "short",
+   "genres": [
+    "animated",
+    "family",
+    "comedy"
+   ],
+   "runtimeMinutes": 9,
+   "description": "A festive collection of Wallace & Gromit moments, from snow shovelling to Wallace's turkey gadgets.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=TO12yGhOi3g"
+    }
+   ]
+  },
+  {
+   "id": "barbour-x-wallace-gromit-christmas-film-2026",
+   "title": "Barbour x Wallace & Gromit Christmas Film",
+   "year": 2026,
+   "type": "short",
+   "genres": [
+    "animated",
+    "family"
+   ],
+   "runtimeMinutes": 2,
+   "description": "Aardman's 2026 Christmas short for Barbour starring Wallace & Gromit.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=SSz419dRawM"
+    }
+   ]
+  },
+  {
+   "id": "wallace-gromit-christmas-idents-1-hour-loop",
+   "title": "Wallace & Gromit Christmas Idents (1-hour loop)",
+   "type": "ambience",
+   "genres": [
+    "ambience",
+    "animated"
+   ],
+   "runtimeMinutes": 62,
+   "description": "An hour of the BBC's cosy Wallace & Gromit Christmas idents on loop, made to play in the background.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=aDcVtNKoonM"
+    }
+   ]
+  },
+  {
+   "id": "8k-yule-log-fireplace-8-hours",
+   "title": "8K Yule Log Fireplace (8 hours)",
+   "type": "ambience",
+   "genres": [
+    "ambience"
+   ],
+   "runtimeMinutes": 480,
+   "description": "Eight hours of a crackling yule-log fire shot in 8K, with natural fire sounds and no music.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=UVfex2bCJCQ"
+    }
+   ]
+  },
+  {
+   "id": "real-crackling-fireplace-4k-yule-log-8-hours-no-music",
+   "title": "Real Crackling Fireplace 4K Yule Log (8 hours, no music)",
+   "type": "ambience",
+   "genres": [
+    "ambience"
+   ],
+   "runtimeMinutes": 480,
+   "description": "Eight hours of a 4K Christmas fireplace with crackling sounds and no music.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=iaQBQp5tgcw"
+    }
+   ]
+  },
+  {
+   "id": "mariah-carey-all-i-want-for-christmas-is-you-official-video-1994",
+   "title": "Mariah Carey - All I Want for Christmas Is You (Official Video)",
+   "year": 1994,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 4,
+   "description": "The official video for Mariah Carey's modern Christmas standard.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=yXQViqx6GMY"
+    }
+   ]
+  },
+  {
+   "id": "wham-last-christmas-official-video-1984",
+   "title": "Wham! - Last Christmas (Official Video)",
+   "year": 1984,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 5,
+   "description": "Wham!'s ski-chalet video for their 1984 holiday hit, remastered.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=E8gmARGvPlI"
+    }
+   ]
+  },
+  {
+   "id": "brenda-lee-rockin-around-the-christmas-tree-official-music-video-1958",
+   "title": "Brenda Lee - Rockin' Around the Christmas Tree (Official Music Video)",
+   "year": 1958,
+   "type": "music",
+   "genres": [
+    "music",
+    "classic"
+   ],
+   "runtimeMinutes": 2,
+   "description": "The official music video for Brenda Lee's 1958 rock-and-roll Christmas classic.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=TFsZy9t-qDc"
+    }
+   ]
+  },
+  {
+   "id": "pentatonix-hallelujah-official-video-2016",
+   "title": "Pentatonix - Hallelujah (Official Video)",
+   "year": 2016,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 5,
+   "description": "Pentatonix's a cappella version of Leonard Cohen's song, from their 2016 holiday album A Pentatonix Christmas.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=LRP8d7hhpoQ"
+    }
+   ]
+  },
+  {
+   "id": "pentatonix-mary-did-you-know-official-video-2014",
+   "title": "Pentatonix - Mary, Did You Know? (Official Video)",
+   "year": 2014,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 4,
+   "description": "Pentatonix's a cappella version of the modern Christmas hymn.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=ifCWN5pJGIE"
+    }
+   ]
+  },
+  {
+   "id": "michael-buble-it-s-beginning-to-look-a-lot-like-christmas-official-music-video-2011",
+   "title": "Michael Buble - It's Beginning to Look a Lot Like Christmas (Official Music Video)",
+   "year": 2011,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 3,
+   "description": "The official music video for Michael Bublé's take on the holiday standard.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=0bhsXykXxfg"
+    }
+   ]
+  },
+  {
+   "id": "ariana-grande-santa-tell-me-official-video-2014",
+   "title": "Ariana Grande - Santa Tell Me (Official Video)",
+   "year": 2014,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 6,
+   "description": "Ariana Grande's official video for her 2014 holiday pop single.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=nlR0MkrRklg"
+    }
+   ]
+  },
+  {
+   "id": "kelly-clarkson-underneath-the-tree-official-video-2013",
+   "title": "Kelly Clarkson - Underneath the Tree (Official Video)",
+   "year": 2013,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 4,
+   "description": "Kelly Clarkson's official video for her upbeat, Wall of Sound-style Christmas hit.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=EM2Fnp_qnE8"
+    }
+   ]
+  },
+  {
+   "id": "band-aid-do-they-know-it-s-christmas-1984",
+   "title": "Band Aid - Do They Know It's Christmas?",
+   "year": 1984,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 4,
+   "description": "The 1984 charity single and video featuring a lineup of British and Irish pop stars.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=bmj7KlIut1w"
+    }
+   ]
+  },
+  {
+   "id": "trans-siberian-orchestra-christmas-eve-sarajevo-12-24-official-music-video-1996",
+   "title": "Trans-Siberian Orchestra - Christmas Eve/Sarajevo 12/24 (Official Music Video)",
+   "year": 1996,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 4,
+   "description": "TSO's rock-orchestral medley of Carol of the Bells and God Rest Ye Merry Gentlemen.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=MHioIlbnS_A"
+    }
+   ]
+  },
+  {
+   "id": "bing-crosby-david-bowie-peace-on-earth-little-drummer-boy-official-1977",
+   "title": "Bing Crosby & David Bowie - Peace on Earth / Little Drummer Boy (Official)",
+   "year": 1977,
+   "type": "music",
+   "genres": [
+    "music",
+    "classic"
+   ],
+   "runtimeMinutes": 4,
+   "description": "The famous duet from Bing Crosby's 1977 TV special Merrie Olde Christmas.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=lCpXMy5GalI"
+    }
+   ]
+  },
+  {
+   "id": "bing-crosby-white-christmas-official-video-1942",
+   "title": "Bing Crosby - White Christmas (Official Video)",
+   "year": 1942,
+   "type": "music",
+   "genres": [
+    "music",
+    "classic"
+   ],
+   "runtimeMinutes": 3,
+   "description": "The official video for Bing Crosby's best-selling holiday standard.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=v5ryZdpEHqM"
+    }
+   ]
+  },
+  {
+   "id": "andy-williams-it-s-the-most-wonderful-time-of-the-year-official-music-video-1963",
+   "title": "Andy Williams - It's the Most Wonderful Time of the Year (Official Music Video)",
+   "year": 1963,
+   "type": "music",
+   "genres": [
+    "music",
+    "classic"
+   ],
+   "runtimeMinutes": 3,
+   "description": "The official video for Andy Williams' signature holiday song.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=cbZTfrhcamA"
+    }
+   ]
+  },
+  {
+   "id": "the-pogues-fairytale-of-new-york-official-video-1987",
+   "title": "The Pogues - Fairytale of New York (Official Video)",
+   "year": 1987,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 4,
+   "description": "The Pogues and Kirsty MacColl's bittersweet Christmas duet, in HD.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=j9jbdgZidu8"
+    }
+   ]
+  },
+  {
+   "id": "elton-john-step-into-christmas-1973",
+   "title": "Elton John - Step Into Christmas",
+   "year": 1973,
+   "type": "music",
+   "genres": [
+    "music"
+   ],
+   "runtimeMinutes": 4,
+   "description": "Elton John's original video for his 1973 festive single.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=IbRtGMm96F8"
+    }
+   ]
+  },
+  {
+   "id": "nat-king-cole-king-of-christmas",
+   "title": "Nat King Cole - King of Christmas",
+   "type": "music",
+   "genres": [
+    "music",
+    "classic"
+   ],
+   "runtimeMinutes": 34,
+   "description": "A long-form collection of Nat King Cole's Christmas recordings, including The Christmas Song, from his estate's channel.",
+   "sources": [
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=yzGFPQQj9BQ"
+    }
+   ]
+  },
+  {
+   "id": "meet-me-in-st-louis-1944",
+   "title": "Meet Me in St. Louis",
+   "year": 1944,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "musical",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 112,
+   "description": "Judy Garland stars in the MGM musical about a family facing a move away from St. Louis. It introduced 'Have Yourself a Merry Little Christmas'.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100028499/meet-me-in-st-louis"
+    }
+   ]
+  },
+  {
+   "id": "the-bishop-s-wife-1947",
+   "title": "The Bishop's Wife",
+   "year": 1947,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 110,
+   "description": "Cary Grant plays an angel who comes to help a bishop (David Niven) and his neglected wife (Loretta Young) at Christmas. Tubi lists it as 1948.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/553650/the-bishop-s-wife"
+    }
+   ]
+  },
+  {
+   "id": "scrooge-1951-black-white-version-1951",
+   "title": "Scrooge (1951, black & white version)",
+   "year": 1951,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "drama"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 82,
+   "description": "Alastair Sim's acclaimed performance as Ebenezer Scrooge in this British adaptation of A Christmas Carol.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100011055/scrooge-black-white-version"
+    }
+   ]
+  },
+  {
+   "id": "the-preacher-s-wife-1996",
+   "title": "The Preacher's Wife",
+   "year": 1996,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "drama",
+    "musical"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 123,
+   "description": "Denzel Washington plays an angel sent to help a struggling reverend and his wife (Whitney Houston) at Christmas.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/565095/the-preacher-s-wife"
+    }
+   ]
+  },
+  {
+   "id": "jack-frost-rankin-bass-1979",
+   "title": "Jack Frost (Rankin/Bass)",
+   "year": 1979,
+   "type": "special",
+   "genres": [
+    "animated",
+    "classic",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 48,
+   "description": "Rankin/Bass's stop-motion special about Jack Frost becoming human to help a village and win a young woman's heart.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/545176/jack-frost"
+    }
+   ]
+  },
+  {
+   "id": "pee-wee-s-playhouse-christmas-special-1988",
+   "title": "Pee-wee's Playhouse Christmas Special",
+   "year": 1988,
+   "type": "special",
+   "genres": [
+    "comedy",
+    "kids"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 47,
+   "description": "Pee-wee Herman hosts a Christmas party at the Playhouse with a parade of celebrity guests.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100018928/pee-wee-s-playhouse-christmas-special"
+    }
+   ]
+  },
+  {
+   "id": "kung-fu-panda-holiday-2010",
+   "title": "Kung Fu Panda Holiday",
+   "year": 2010,
+   "type": "special",
+   "genres": [
+    "animated",
+    "kids",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 25,
+   "description": "Po is asked to host the Winter Feast at the Jade Palace, but would rather spend the holiday with his dad.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100065603/kung-fu-panda-holiday"
+    }
+   ]
+  },
+  {
+   "id": "the-smurfs-a-christmas-carol-2011",
+   "title": "The Smurfs: A Christmas Carol",
+   "year": 2011,
+   "type": "special",
+   "genres": [
+    "animated",
+    "kids"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 22,
+   "description": "Grouchy Smurf is the only one not in the holiday spirit until a Dickens-style visit from the spirits.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100065852/the-smurfs-a-christmas-carol"
+    }
+   ]
+  },
+  {
+   "id": "call-me-claus-2001",
+   "title": "Call Me Claus",
+   "year": 2001,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 90,
+   "description": "Whoopi Goldberg plays a TV producer who discovers that the actor she hired to play Santa (Nigel Hawthorne) is the real St. Nick.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100009138/call-me-claus"
+    }
+   ]
+  },
+  {
+   "id": "santa-baby-2006",
+   "title": "Santa Baby",
+   "year": 2006,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "romance"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 89,
+   "description": "Jenny McCarthy plays Santa's business-minded daughter, who has to take over the North Pole when her father falls ill.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100021171/santa-baby"
+    }
+   ]
+  },
+  {
+   "id": "noel-2004",
+   "title": "Noel",
+   "year": 2004,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "romance"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 96,
+   "description": "Five New Yorkers' lives cross on Christmas Eve; Susan Sarandon and Penelope Cruz star.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/706457/noel"
+    }
+   ]
+  },
+  {
+   "id": "a-princess-for-christmas-2011",
+   "title": "A Princess for Christmas",
+   "year": 2011,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 90,
+   "description": "A young woman and her niece and nephew are invited to a European castle for Christmas, where she falls for a prince.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/329434/a-princess-for-christmas"
+    }
+   ]
+  },
+  {
+   "id": "the-man-who-came-to-dinner-1941",
+   "title": "The Man Who Came to Dinner",
+   "year": 1941,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 112,
+   "description": "An acerbic critic injured outside a family's home spends the Christmas season taking over their house.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100046426/the-man-who-came-to-dinner"
+    }
+   ]
+  },
+  {
+   "id": "festive-fireplace-2019",
+   "title": "Festive Fireplace",
+   "year": 2019,
+   "type": "ambience",
+   "genres": [
+    "ambience",
+    "music"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 60,
+   "description": "A cozy Christmas hearth with holiday music, made to play in the background.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/554269/festive-fireplace"
+    }
+   ]
+  },
+  {
+   "id": "pluto-tv-christmas",
+   "title": "Pluto TV Christmas",
+   "type": "channel",
+   "genres": [
+    "family",
+    "romance",
+    "comedy"
+   ],
+   "description": "Pluto TV's free 24/7 Christmas movie channel, streaming holiday films around the clock.",
+   "sources": [
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/live-tv/pluto-tv-christmas-in-july"
+    }
+   ]
+  },
+  {
+   "id": "hallmark-movies-more-holiday-favorites",
+   "title": "Hallmark Movies & More Holiday Favorites",
+   "type": "channel",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "description": "A free 24/7 channel of feel-good Hallmark holiday movies.",
+   "sources": [
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/live-tv/hallmark-movies-and-more"
+    }
+   ]
+  },
+  {
+   "id": "lifetime-holiday-movie-favorites",
+   "title": "Lifetime Holiday Movie Favorites",
+   "type": "channel",
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "description": "A free 24/7 channel of Lifetime holiday movies.",
+   "sources": [
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/live-tv/lifetime-movie-favorites"
+    }
+   ]
+  },
+  {
+   "id": "bet-holiday-movies",
+   "title": "BET Holiday Movies",
+   "type": "channel",
+   "genres": [
+    "comedy",
+    "romance",
+    "drama"
+   ],
+   "description": "A free 24/7 channel of BET holiday films about love, family and laughter.",
+   "sources": [
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/live-tv/bet-holiday-movies"
+    }
+   ]
+  },
+  {
+   "id": "vevo-holiday",
+   "title": "Vevo Holiday",
+   "type": "channel",
+   "genres": [
+    "music"
+   ],
+   "description": "Nonstop current and classic holiday music videos from artists such as Mariah Carey and Wham!.",
+   "sources": [
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/live-tv/vevo-holiday-ptv1"
+    }
+   ]
+  },
+  {
+   "id": "crackling-fireplace",
+   "title": "Crackling Fireplace",
+   "type": "channel",
+   "genres": [
+    "ambience"
+   ],
+   "description": "A 24/7 crackling fireplace channel for cozy holiday background viewing.",
+   "sources": [
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/live-tv/crackling-fireplace"
+    }
+   ]
+  },
+  {
+   "id": "festive-fireplace",
+   "title": "Festive Fireplace",
+   "type": "channel",
+   "genres": [
+    "ambience",
+    "music"
+   ],
+   "description": "A holiday fireplace channel with seasonal songs to play around the fire.",
+   "sources": [
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/live-tv/festive-fireplace"
+    }
+   ]
+  },
+  {
+   "id": "stingray-holidayscapes",
+   "title": "Stingray Holidayscapes",
+   "type": "channel",
+   "genres": [
+    "ambience",
+    "music"
+   ],
+   "description": "Festive scenic backdrops set to holiday music.",
+   "sources": [
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/live-tv/holidayscapes"
+    }
+   ]
+  },
+  {
+   "id": "klaus-2019",
+   "title": "Klaus",
+   "year": 2019,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "family",
+    "comedy"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 98,
+   "description": "A self-centered postman exiled to a frozen island town teams up with a reclusive toymaker, and their deliveries spark the legend of Santa Claus.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/80183187"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "the-christmas-chronicles-2018",
+   "title": "The Christmas Chronicles",
+   "year": 2018,
+   "type": "movie",
+   "genres": [
+    "family",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 104,
+   "description": "Two siblings trying to catch Santa on camera end up stowing away on his sleigh and must help Kurt Russell's Santa rescue Christmas Eve.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/80199682"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "the-christmas-chronicles-part-two-2020",
+   "title": "The Christmas Chronicles: Part Two",
+   "year": 2020,
+   "type": "movie",
+   "genres": [
+    "family",
+    "comedy"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 112,
+   "description": "Kate returns to the North Pole when a mischievous former elf threatens to wipe out Christmas, with Santa and Mrs. Claus leading the fight.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/80988988"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-prince-2017",
+   "title": "A Christmas Prince",
+   "year": 2017,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 92,
+   "description": "A junior magazine reporter goes undercover as a tutor in a European palace to dig up dirt on a playboy prince about to take the throne.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/80160759"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-prince-the-royal-wedding-2018",
+   "title": "A Christmas Prince: The Royal Wedding",
+   "year": 2018,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 92,
+   "description": "A year later, Amber returns to Aldovia to plan her royal Christmas wedding while uncovering trouble in the kingdom's finances.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/80238204"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-prince-the-royal-baby-2019",
+   "title": "A Christmas Prince: The Royal Baby",
+   "year": 2019,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 84,
+   "description": "Expecting their first child at Christmas, Queen Amber and King Richard must recover a missing treaty before an ancient curse comes true.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81029841"
+    }
+   ]
+  },
+  {
+   "id": "the-princess-switch-2018",
+   "title": "The Princess Switch",
+   "year": 2018,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 101,
+   "description": "A Chicago baker and a soon-to-be princess discover they look identical and trade places for the holidays, with romantic results.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/80242926"
+    }
+   ]
+  },
+  {
+   "id": "the-princess-switch-switched-again-2020",
+   "title": "The Princess Switch: Switched Again",
+   "year": 2020,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 96,
+   "description": "Margaret unexpectedly inherits a throne at Christmas, and a third look-alike cousin complicates the latest round of identity swapping.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81084350"
+    }
+   ]
+  },
+  {
+   "id": "the-princess-switch-3-romancing-the-star-2021",
+   "title": "The Princess Switch 3: Romancing the Star",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 106,
+   "description": "When a priceless relic is stolen during the holidays, the look-alike royals enlist their scheming cousin Fiona to pull off a heist.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81262270"
+    }
+   ]
+  },
+  {
+   "id": "jingle-jangle-a-christmas-journey-2020",
+   "title": "Jingle Jangle: A Christmas Journey",
+   "year": 2020,
+   "type": "movie",
+   "genres": [
+    "musical",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 122,
+   "description": "A once-brilliant toymaker who lost his spark is reawakened by his inventive granddaughter in this song-and-dance holiday fantasy.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/80232043"
+    }
+   ]
+  },
+  {
+   "id": "holidate-2020",
+   "title": "Holidate",
+   "year": 2020,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-MA",
+   "runtimeMinutes": 104,
+   "description": "Two singles tired of holiday loneliness agree to be each other's platonic plus-one for every holiday of the year, until feelings get in the way.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81034553"
+    }
+   ]
+  },
+  {
+   "id": "falling-for-christmas-2022",
+   "title": "Falling for Christmas",
+   "year": 2022,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 93,
+   "description": "A spoiled hotel heiress loses her memory in a ski accident and is taken in by a widowed lodge owner and his daughter over Christmas.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81416312"
+    }
+   ]
+  },
+  {
+   "id": "christmas-on-mistletoe-farm-2022",
+   "title": "Christmas on Mistletoe Farm",
+   "year": 2022,
+   "type": "movie",
+   "genres": [
+    "family",
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 102,
+   "description": "A widowed single dad inherits a rundown farm in the Yorkshire countryside and tries to sell it, but his kids and the locals have other plans.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81517419"
+    }
+   ]
+  },
+  {
+   "id": "single-all-the-way-2021",
+   "title": "Single All the Way",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 99,
+   "description": "To dodge family pressure about his love life, Peter brings his best friend Nick home for Christmas, but his mom has already set him up on a blind date.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81148358"
+    }
+   ]
+  },
+  {
+   "id": "love-hard-2021",
+   "title": "Love Hard",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-MA",
+   "runtimeMinutes": 104,
+   "description": "An LA writer flies cross-country at Christmas to surprise her online crush, only to discover she was catfished by his childhood friend.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81086631"
+    }
+   ]
+  },
+  {
+   "id": "family-switch-2023",
+   "title": "Family Switch",
+   "year": 2023,
+   "type": "movie",
+   "genres": [
+    "family",
+    "comedy"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 101,
+   "description": "After a cosmic event, a busy family's parents and kids wake up in each other's bodies just days before Christmas.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81305096"
+    }
+   ]
+  },
+  {
+   "id": "that-christmas-2024",
+   "title": "That Christmas",
+   "year": 2024,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 91,
+   "description": "Interwoven stories of kids in an English seaside town during a snowstorm that threatens to upend Christmas, from the writer of Love Actually.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81309564"
+    }
+   ]
+  },
+  {
+   "id": "our-little-secret-2024",
+   "title": "Our Little Secret",
+   "year": 2024,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 101,
+   "description": "Two exes discover their new partners are siblings and end up spending Christmas under the same roof, hiding their shared past.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81498404"
+    }
+   ]
+  },
+  {
+   "id": "a-boy-called-christmas-2021",
+   "title": "A Boy Called Christmas",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "family",
+    "drama"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 106,
+   "description": "An ordinary boy sets out on a journey to the far north to find a hidden village of elves, in an origin story for Father Christmas.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81029733"
+    }
+   ]
+  },
+  {
+   "id": "the-knight-before-christmas-2019",
+   "title": "The Knight Before Christmas",
+   "year": 2019,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 92,
+   "description": "A medieval knight is magically transported to present-day Ohio, where a skeptical science teacher helps him through the holidays.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81026188"
+    }
+   ]
+  },
+  {
+   "id": "hot-frosty-2024",
+   "title": "Hot Frosty",
+   "year": 2024,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 92,
+   "description": "A lonely widow's scarf brings a snowman to life as a handsome, naive man who stirs up her small town at Christmas.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81764579"
+    }
+   ]
+  },
+  {
+   "id": "the-merry-gentlemen-2024",
+   "title": "The Merry Gentlemen",
+   "year": 2024,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 87,
+   "description": "A dancer returns home to save her parents' struggling venue by staging an all-male Christmas revue.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81766198"
+    }
+   ]
+  },
+  {
+   "id": "a-castle-for-christmas-2021",
+   "title": "A Castle for Christmas",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 98,
+   "description": "A bestselling American author tries to buy a Scottish castle over the holidays and butts heads with its grumpy duke.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81026181"
+    }
+   ]
+  },
+  {
+   "id": "dolly-parton-s-christmas-on-the-square-2020",
+   "title": "Dolly Parton's Christmas on the Square",
+   "year": 2020,
+   "type": "movie",
+   "genres": [
+    "musical",
+    "drama"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 98,
+   "description": "A cold-hearted landlord plans to sell her late father's small town just before Christmas, until an angel intervenes, with songs by Dolly Parton.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81128934"
+    }
+   ]
+  },
+  {
+   "id": "scrooge-a-christmas-carol-2022",
+   "title": "Scrooge: A Christmas Carol",
+   "year": 2022,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "musical",
+    "family"
+   ],
+   "rating": "TV-Y7",
+   "runtimeMinutes": 101,
+   "description": "An animated musical retelling of Dickens's classic, with Ebenezer Scrooge taken on a supernatural journey through his past, present and future.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81028225"
+    }
+   ]
+  },
+  {
+   "id": "champagne-problems-2025",
+   "title": "Champagne Problems",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "description": "A driven American executive races to buy a French champagne house before Christmas, then falls for the heir to the family business.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81628146"
+    }
+   ]
+  },
+  {
+   "id": "my-secret-santa-2025",
+   "title": "My Secret Santa",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 90,
+   "description": "A struggling single mom disguises herself as a man to land a seasonal Santa job at a ski resort, where she falls for the owner's son.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81734567"
+    }
+   ]
+  },
+  {
+   "id": "a-merry-little-ex-mas-2025",
+   "title": "A Merry Little Ex-Mas",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 91,
+   "description": "A divorced couple reunite for one last family Christmas, and the season stirs up unexpected feelings.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81735104"
+    }
+   ]
+  },
+  {
+   "id": "jingle-bell-heist-2025",
+   "title": "Jingle Bell Heist",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "description": "Two broke shift workers team up to rob an upscale London department store on Christmas Eve, and romance complicates the plan.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81928353"
+    }
+   ]
+  },
+  {
+   "id": "a-dog-s-perfect-christmas-2026",
+   "title": "A Dog's Perfect Christmas",
+   "year": 2026,
+   "type": "movie",
+   "genres": [
+    "family",
+    "drama"
+   ],
+   "rating": "TV-14",
+   "description": "A grumpy widowed grandfather and his family, thrown into crisis at Christmas, are brought back together by a lively corgi puppy.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/82090597"
+    }
+   ]
+  },
+  {
+   "id": "tyler-perry-s-the-gospel-of-christmas-2026",
+   "title": "Tyler Perry's The Gospel of Christmas",
+   "year": 2026,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "music"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 104,
+   "description": "A struggling pastor moves his family to a rough New York neighborhood and races to save a failing church before Christmas, with performances from gospel legends.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/82138246"
+    }
+   ]
+  },
+  {
+   "id": "the-christmas-switch-2026",
+   "title": "The Christmas Switch",
+   "year": 2026,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-MA",
+   "description": "Swedish rom-com in which very different twin sisters swap lives in the weeks before Christmas and each finds unexpected love.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81625025"
+    }
+   ]
+  },
+  {
+   "id": "guarding-stars-2026",
+   "title": "Guarding Stars",
+   "year": 2026,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 109,
+   "description": "A bodyguard protecting a famous action star poses as his girlfriend when he heads home to his family's ranch for the holidays.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81749470"
+    }
+   ]
+  },
+  {
+   "id": "in-a-holidaze-2026",
+   "title": "In a Holidaze",
+   "year": 2026,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 107,
+   "description": "A young woman stuck in a time loop keeps reliving her family's holiday cabin trip, and must figure out what she truly wants to break it.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81901411"
+    }
+   ]
+  },
+  {
+   "id": "robin-robin-2021",
+   "title": "Robin Robin",
+   "year": 2021,
+   "type": "special",
+   "genres": [
+    "animated",
+    "kids",
+    "musical"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 32,
+   "description": "Aardman stop-motion short about a robin raised by mice who sets out to prove herself with a daring Christmas heist.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81058433"
+    }
+   ]
+  },
+  {
+   "id": "angela-s-christmas-2018",
+   "title": "Angela's Christmas",
+   "year": 2018,
+   "type": "special",
+   "genres": [
+    "animated",
+    "kids",
+    "family"
+   ],
+   "rating": "TV-Y",
+   "runtimeMinutes": 30,
+   "description": "Based on Frank McCourt's story, a little girl in 1910s Ireland sneaks the baby Jesus from church to keep him warm on Christmas.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/80230507"
+    }
+   ]
+  },
+  {
+   "id": "a-nonsense-christmas-with-sabrina-carpenter-2024",
+   "title": "A Nonsense Christmas with Sabrina Carpenter",
+   "year": 2024,
+   "type": "special",
+   "genres": [
+    "music",
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "description": "Sabrina Carpenter hosts a variety-show style holiday special mixing festive songs, duets with guest stars and comedy sketches.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81912861"
+    }
+   ]
+  },
+  {
+   "id": "the-bad-guys-a-very-bad-holiday-2023",
+   "title": "The Bad Guys: A Very Bad Holiday",
+   "year": 2023,
+   "type": "special",
+   "genres": [
+    "animated",
+    "kids",
+    "comedy"
+   ],
+   "rating": "TV-Y7",
+   "runtimeMinutes": 22,
+   "description": "The reformed animal crooks of The Bad Guys plan a Christmas Eve heist to restore their city's holiday spirit.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81662920"
+    }
+   ]
+  },
+  {
+   "id": "shaun-the-sheep-the-flight-before-christmas-2021",
+   "title": "Shaun the Sheep: The Flight Before Christmas",
+   "year": 2021,
+   "type": "special",
+   "genres": [
+    "animated",
+    "kids",
+    "family"
+   ],
+   "rating": "TV-Y",
+   "runtimeMinutes": 30,
+   "description": "Timmy the lamb ends up lost far from the farm on Christmas Eve, so Shaun and the flock launch a rescue.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81193166"
+    }
+   ]
+  },
+  {
+   "id": "dash-lily-2020",
+   "title": "Dash & Lily",
+   "year": 2020,
+   "type": "series",
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "rating": "TV-14",
+   "description": "Two New York teens with opposite views of the season trade dares and secrets through a red notebook across the city at Christmas.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81037871"
+    }
+   ]
+  },
+  {
+   "id": "the-great-british-baking-show-holidays-2018",
+   "title": "The Great British Baking Show: Holidays",
+   "year": 2018,
+   "type": "series",
+   "genres": [
+    "family"
+   ],
+   "rating": "TV-14",
+   "description": "Former bakers from the tent return for festive holiday-themed bakes and challenges.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81013505"
+    }
+   ]
+  },
+  {
+   "id": "dr-seuss-the-grinch-2018",
+   "title": "Dr. Seuss' The Grinch",
+   "year": 2018,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "family",
+    "comedy"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 86,
+   "description": "Illumination's animated take on the Dr. Seuss story about a cave-dwelling grump who plots to steal Christmas from Whoville.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/80996790"
+    },
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/dr.-seuss-the-grinch/d80c79b0-0934-3e01-9d82-ffea0da42311"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "the-best-christmas-pageant-ever-2024",
+   "title": "The Best Christmas Pageant Ever",
+   "year": 2024,
+   "type": "movie",
+   "genres": [
+    "family",
+    "comedy"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 99,
+   "description": "The unruly Herdman kids take over a small-town church Christmas pageant, with surprising results for the whole community.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/81990440"
+    }
+   ]
+  },
+  {
+   "id": "love-actually-2003",
+   "title": "Love Actually",
+   "year": 2003,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "R",
+   "runtimeMinutes": 135,
+   "description": "Interlinked stories of love and heartache across London during the weeks leading up to Christmas.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/60031262"
+    },
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/love-actually/ba2d27d5-9c07-3115-999d-90b78953c5ac"
+    }
+   ]
+  },
+  {
+   "id": "mistletoe-murders-2024",
+   "title": "Mistletoe Murders",
+   "year": 2024,
+   "type": "series",
+   "genres": [
+    "drama"
+   ],
+   "rating": "TV-PG",
+   "description": "A small-town Christmas shop owner with a hidden past teams up with a local detective to solve murders (Seasons 1-2, Hallmark series).",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/83130704"
+    }
+   ]
+  },
+  {
+   "id": "how-the-grinch-stole-christmas-2000",
+   "title": "How the Grinch Stole Christmas",
+   "year": 2000,
+   "type": "movie",
+   "genres": [
+    "family",
+    "comedy"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 104,
+   "description": "Ron Howard's live-action film starring Jim Carrey as the green grump who sets out to wreck Whoville's over-the-top holiday celebrations.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/dr.-seuss-how-the-grinch-stole-christmas/d173eef1-c9f8-3246-82d4-e74d69265a3c"
+    }
+   ]
+  },
+  {
+   "id": "how-the-grinch-stole-christmas-1966",
+   "title": "How the Grinch Stole Christmas!",
+   "year": 1966,
+   "type": "special",
+   "genres": [
+    "classic",
+    "animated",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 25,
+   "description": "Chuck Jones' original half-hour cartoon, narrated by Boris Karloff, in which the Grinch dresses as Santa to take Christmas away from the Whos.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/how-the-grinch-stole-christmas/2d5a8a3f-4698-319b-9c10-3a6c5424d922"
+    }
+   ]
+  },
+  {
+   "id": "the-family-man-2000",
+   "title": "The Family Man",
+   "year": 2000,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "romance",
+    "comedy"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 125,
+   "description": "Nicolas Cage plays a single Wall Street executive who wakes up on Christmas morning in a different life, as a suburban husband and father married to his college girlfriend.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/the-family-man/59e176c6-750a-33bd-be69-fd6180f90bf9"
+    }
+   ]
+  },
+  {
+   "id": "genie-2023",
+   "title": "Genie",
+   "year": 2023,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 92,
+   "description": "A Peacock original in which a workaholic dad who has let his family down at Christmas accidentally frees a genie, played by Melissa McCarthy, who wants to help him fix things.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/genie/782f8561-fdf5-3d95-b8e2-288241dc63be"
+    }
+   ]
+  },
+  {
+   "id": "krampus-2015",
+   "title": "Krampus",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 97,
+   "description": "A family that can't stop squabbling over the holidays gets a visit from Krampus, the shadowy figure from Alpine folklore who punishes people who have lost the Christmas spirit. It is a horror-comedy.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/krampus/0b5985bc-5df9-314f-8faf-d7da9d04df8c"
+    }
+   ]
+  },
+  {
+   "id": "a-merry-friggin-christmas-2014",
+   "title": "A Merry Friggin' Christmas",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 81,
+   "description": "Stuck at his parents' house for Christmas Eve, a man finds he left his son's presents at home and sets off on an overnight drive with his difficult father, played by Robin Williams, to fetch them.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/a-merry-friggin-christmas/01cb8ca4-0534-343a-aefc-612cebe1b84d"
+    }
+   ]
+  },
+  {
+   "id": "rise-of-the-guardians-2012",
+   "title": "Rise of the Guardians",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 97,
+   "description": "DreamWorks animation in which Jack Frost teams up with Santa, the Easter Bunny and other legendary figures to stop the Boogeyman from destroying children's belief in them.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/rise-of-the-guardians/79384028-8df0-3a1a-b5cf-2aaa942d8441"
+    }
+   ]
+  },
+  {
+   "id": "mr-magoo-s-christmas-carol-1962",
+   "title": "Mr. Magoo's Christmas Carol",
+   "year": 1962,
+   "type": "special",
+   "genres": [
+    "classic",
+    "animated",
+    "musical"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 52,
+   "description": "The near-sighted Mr. Magoo plays Ebenezer Scrooge in this early animated TV musical version of Dickens' story.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/mr.-magoos-christmas-carol/0f9f5749-69aa-31b8-9e94-348afe006c4c"
+    }
+   ]
+  },
+  {
+   "id": "94th-annual-christmas-in-rockefeller-center-2026",
+   "title": "94th Annual Christmas in Rockefeller Center",
+   "year": 2026,
+   "type": "special",
+   "genres": [
+    "music"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 83,
+   "description": "NBC's yearly concert special leading up to the lighting of the Rockefeller Center tree, with performances from Kelly Clarkson, Brad Paisley and the Rockettes, among others.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/94th-annual-christmas-in-rockefeller-center/7e108472-88e3-3ca3-bf3c-276b65814818"
+    }
+   ]
+  },
+  {
+   "id": "christmas-with-snoop-2026",
+   "title": "Christmas with Snoop",
+   "year": 2026,
+   "type": "special",
+   "genres": [
+    "music",
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 39,
+   "description": "Snoop Dogg hosts a holiday party special with friends and family, mixing musical performances with new seasonal traditions.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/christmas-with-snoop/bf05d408-11a3-35a2-9d02-28ebeda319b6"
+    }
+   ]
+  },
+  {
+   "id": "the-housewives-of-the-north-pole-2021",
+   "title": "The Housewives of the North Pole",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 84,
+   "description": "A Peacock original starring Kyle Richards and Betsy Brandt as two best friends whose falling-out turns their town's holiday house-decorating contest into a feud.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/the-housewives-of-the-north-pole/fd83b279-6313-3c1a-ba3b-3a9af9a8207a"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-proposal-2021",
+   "title": "A Christmas Proposal",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 96,
+   "description": "A chef offered a job overseas can only bring his girlfriend along if they marry before Christmas, which puts their relationship to the test.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/a-christmas-proposal/b784d89f-54fa-3181-a079-7ebb7eb66f50"
+    }
+   ]
+  },
+  {
+   "id": "christmas-together-2020",
+   "title": "Christmas Together",
+   "year": 2020,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 86,
+   "description": "After a breakup, a New Yorker moves to Los Angeles, rents the guest house of a single father, and falls for him over the holidays.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/christmas-together/0ac53ead-cc92-3400-91e5-f18d98c12bf4"
+    }
+   ]
+  },
+  {
+   "id": "a-royal-christmas-ball-2017",
+   "title": "A Royal Christmas Ball",
+   "year": 2017,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 87,
+   "description": "A bachelor king goes looking for his college sweetheart in America and learns her son might be his.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/a-royal-christmas-ball/94d4aed6-9a1f-3623-9078-33916a992ca6"
+    }
+   ]
+  },
+  {
+   "id": "the-wiggles-the-sound-of-christmas-2023",
+   "title": "The Wiggles: The Sound of Christmas",
+   "year": 2023,
+   "type": "special",
+   "genres": [
+    "kids",
+    "music"
+   ],
+   "rating": "TV-Y",
+   "runtimeMinutes": 59,
+   "description": "The Wiggles sing more than 20 holiday songs, carols and Wiggles favorites in a concert special for preschoolers.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/the-wiggles-the-sound-of-christmas/1478f819-7293-3f2c-8467-6c090f8fa84d"
+    }
+   ]
+  },
+  {
+   "id": "blippi-s-snowflake-scavenger-hunt-2022",
+   "title": "Blippi's Snowflake Scavenger Hunt",
+   "year": 2022,
+   "type": "special",
+   "genres": [
+    "kids"
+   ],
+   "rating": "TV-Y",
+   "runtimeMinutes": 52,
+   "description": "Blippi visits three wintry places on a scavenger hunt to work out who gave him his Secret Snowflake present.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/blippis-snowflake-scavenger-hunt/dce0555a-1960-3482-a7c6-ce7dd2a0d431"
+    }
+   ]
+  },
+  {
+   "id": "the-office-christmas-party-2005",
+   "title": "The Office: Christmas Party",
+   "year": 2005,
+   "type": "special",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 21,
+   "description": "Season 2 episode in which Michael turns the office Secret Santa into a Yankee Swap and the gifts end up in all the wrong hands.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/2/episodes/christmas-party-episode-10/50d8218a-46f0-30c9-88d9-1cf11222b1ad"
+    }
+   ]
+  },
+  {
+   "id": "santa-claus-is-comin-to-town-1970",
+   "title": "Santa Claus Is Comin' to Town",
+   "year": 1970,
+   "type": "special",
+   "genres": [
+    "classic",
+    "animated",
+    "musical"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 51,
+   "description": "Stop-motion Rankin/Bass special, narrated by Fred Astaire, that tells how Kris Kringle became Santa Claus.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/ALVE01M2HGS0M2ED2SW21Z0ZK8VRQ8/"
+    }
+   ]
+  },
+  {
+   "id": "the-little-drummer-boy-1968",
+   "title": "The Little Drummer Boy",
+   "year": 1968,
+   "type": "special",
+   "genres": [
+    "classic",
+    "animated"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 25,
+   "description": "Rankin/Bass stop-motion special about a bitter orphan drummer whose journey takes him to the manger in Bethlehem.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/ALVE01M2HGG4W2EY3AXVD16EVV3TDB/"
+    }
+   ]
+  },
+  {
+   "id": "scrooged-1988",
+   "title": "Scrooged",
+   "year": 1988,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "classic"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 101,
+   "description": "Bill Murray plays a ruthless TV executive who is visited by three ghosts on Christmas Eve, in a modern comic take on A Christmas Carol.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/t_Qos1uW__kMIQv3ISrYzLo_uSjkTu8T/"
+    }
+   ]
+  },
+  {
+   "id": "it-s-a-wonderful-life-1946",
+   "title": "It's a Wonderful Life",
+   "year": 1946,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "drama"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 130,
+   "description": "Frank Capra's classic: on Christmas Eve, a guardian angel shows a despairing George Bailey what his town would have been like if he had never been born.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/ALVE01M4RCBX0EE61VP6RT7WD3789M/"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "white-christmas-1954",
+   "title": "White Christmas",
+   "year": 1954,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "musical",
+    "romance"
+   ],
+   "runtimeMinutes": 120,
+   "description": "Bing Crosby and Danny Kaye play a song-and-dance team who put on a show to save their former general's struggling Vermont inn.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/ALVE01M4RH7GWCE4HRRY0NGFB94Z8D/"
+    }
+   ]
+  },
+  {
+   "id": "scrooge-1970",
+   "title": "Scrooge",
+   "year": 1970,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "musical"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 114,
+   "description": "Albert Finney stars in this Oscar-nominated musical version of A Christmas Carol.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/t4ZrfFqag2YUtsiGiJ51b_kdMi2zDWXo/"
+    }
+   ]
+  },
+  {
+   "id": "dear-santa-2024",
+   "title": "Dear Santa",
+   "year": 2024,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 107,
+   "description": "A Paramount+ original from the Farrelly brothers: a boy misspells his letter to Santa and summons a mischievous Satan, played by Jack Black, instead.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/LXIS0Y6Dd0D04qRCR_lLx2G6V_4YvV3u/"
+    }
+   ]
+  },
+  {
+   "id": "surviving-christmas-2004",
+   "title": "Surviving Christmas",
+   "year": 2004,
+   "type": "movie",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 90,
+   "description": "A lonely rich executive, played by Ben Affleck, pays the family now living in his childhood home to act as his relatives for the holidays.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/IPNtD1FGDjwlQa79g1ZklKuOfN9zMYZ_/"
+    }
+   ]
+  },
+  {
+   "id": "all-i-want-for-christmas-1991",
+   "title": "All I Want for Christmas",
+   "year": 1991,
+   "type": "movie",
+   "genres": [
+    "family",
+    "comedy"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 92,
+   "description": "A brother and sister scheme to get their divorced parents back together in time for Christmas in New York.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/MB90owUc4EZ4ilTQV1fiZrpMC_WtC2y7/"
+    }
+   ]
+  },
+  {
+   "id": "dolly-parton-s-christmas-of-many-colors-circle-of-love-2016",
+   "title": "Dolly Parton's Christmas of Many Colors: Circle of Love",
+   "year": 2016,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "family",
+    "music"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "Follow-up to Coat of Many Colors in which young Dolly's family faces a harsh Smoky Mountain winter while her father secretly saves for a special gift.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/ALVE01M5FZ56RPE7ZRZK7RJB2VE3CY/"
+    }
+   ]
+  },
+  {
+   "id": "a-paw-patrol-christmas-2025",
+   "title": "A PAW Patrol Christmas",
+   "year": 2025,
+   "type": "special",
+   "genres": [
+    "kids",
+    "animated"
+   ],
+   "rating": "TV-Y",
+   "runtimeMinutes": 44,
+   "description": "Santa comes down with a cold, so Ryder and the pups take on his Christmas Eve job and learn what the holiday is really about.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/IIUCun5rnl2B___JURAiHrrGOOTjdA_H/"
+    }
+   ]
+  },
+  {
+   "id": "spongebob-twas-the-night-before-spongemas-2022",
+   "title": "SpongeBob: 'Twas the Night Before SpongeMas",
+   "year": 2022,
+   "type": "special",
+   "genres": [
+    "kids",
+    "animated",
+    "comedy"
+   ],
+   "rating": "TV-Y7",
+   "runtimeMinutes": 22,
+   "description": "On Christmas Eve, SpongeBob and his Bikini Bottom friends look back at holiday memories, good and disastrous.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/QzxksZcuhcb_5btP6K4qaTBhJZx5FkRA/"
+    }
+   ]
+  },
+  {
+   "id": "merry-christmas-mr-plankton-2026",
+   "title": "Merry Christmas, Mr. Plankton",
+   "year": 2026,
+   "type": "special",
+   "genres": [
+    "kids",
+    "animated",
+    "comedy"
+   ],
+   "rating": "TV-Y7",
+   "runtimeMinutes": 45,
+   "description": "Plankton takes over the North Pole, and SpongeBob, Mr. Krabs and a group of misfits team up to rescue Christmas.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/ALVE01M7TSGKTJEV88DZM72CEK0SYS/"
+    }
+   ]
+  },
+  {
+   "id": "a-garfield-christmas-special-1987",
+   "title": "A Garfield Christmas Special",
+   "year": 1987,
+   "type": "special",
+   "genres": [
+    "classic",
+    "animated",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 23,
+   "description": "Garfield grudgingly spends an old-fashioned Christmas at Jon's family farm and ends up warming to the holiday, with some help from Grandma.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/ALVE01KTT5429ZE08RT5BDXACMRFBG/"
+    }
+   ]
+  },
+  {
+   "id": "a-fairly-odd-christmas-2012",
+   "title": "A Fairly Odd Christmas",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "kids",
+    "comedy",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 67,
+   "description": "In this live-action Nickelodeon movie, Santa gets a knock on the head and thinks he is the Easter Bunny, so Timmy Turner has to save Christmas without fairy magic.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/RfaldFBnxviW95Q6VTcUNfRB4kDtit6F/"
+    }
+   ]
+  },
+  {
+   "id": "a-loud-house-christmas-2021",
+   "title": "A Loud House Christmas",
+   "year": 2021,
+   "type": "movie",
+   "genres": [
+    "kids",
+    "family",
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 64,
+   "description": "In this live-action Nickelodeon movie, Lincoln Loud and his best friend Clyde try to keep the big Loud family together after learning they may be split up for the holidays.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/VZoOesWDjeDqkYY25GjHToFoAbazv7sM/"
+    }
+   ]
+  },
+  {
+   "id": "baby-shark-s-big-fishmas-special-2020",
+   "title": "Baby Shark's Big Fishmas Special",
+   "year": 2020,
+   "type": "special",
+   "genres": [
+    "kids",
+    "animated",
+    "music"
+   ],
+   "rating": "TV-Y",
+   "runtimeMinutes": 22,
+   "description": "When Santa Jaws goes missing, Baby Shark and William must save Fishmas so they can get the season's hottest toy.",
+   "sources": [
+    {
+     "service": "paramount",
+     "url": "https://www.paramountplus.com/movies/video/5_IFmy_NO7kTc65tZBDdEiIJ2Sfx6u1S/"
+    }
+   ]
+  }
+ ]
+}

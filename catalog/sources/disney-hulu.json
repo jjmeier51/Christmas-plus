@@ -1,0 +1,1281 @@
+[
+ {
+  "title": "Home Alone",
+  "year": 1990,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 104,
+  "description": "Eight-year-old Kevin is accidentally left behind when his family flies to Paris for Christmas and has to booby-trap the house against two bumbling burglars.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; legacy URL /movies/home-alone/3v4vqKPG2jSr redirects here"
+ },
+ {
+  "title": "Home Alone 2: Lost in New York",
+  "year": 1992,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 121,
+  "description": "Kevin boards the wrong flight at Christmastime, lands alone in New York City and runs into the same two crooks again.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-86cd0f62-cec4-4426-9e35-9f8263a550a6"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/home-alone-2-lost-in-new-york-86cd0f62-cec4-4426-9e35-9f8263a550a6"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "Home Sweet Home Alone",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 97,
+  "description": "A Disney+ reboot in which a young boy left home over the holidays defends his house from a couple trying to recover a valuable heirloom.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-086c64f7-e241-4faf-bef8-a71854f10b3c"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/home-sweet-home-alone-086c64f7-e241-4faf-bef8-a71854f10b3c"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "The Santa Clause",
+  "year": 1994,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 98,
+  "description": "After an accident on Christmas Eve, divorced dad Scott Calvin finds himself contractually obligated to become the new Santa Claus.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-1216f88d-738f-4ead-b582-87dabb566373"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; linked from D+ US holiday article"
+ },
+ {
+  "title": "The Santa Clause 2",
+  "year": 2002,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 106,
+  "description": "Scott must find a wife before the next Christmas Eve or lose his job as Santa, while a toy duplicate takes over the North Pole.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-13c48bb9-fa21-4c31-bba9-cb452536624f"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/the-santa-clause-2-13c48bb9-fa21-4c31-bba9-cb452536624f"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "The Santa Clause 3: The Escape Clause",
+  "year": 2006,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 95,
+  "description": "Jack Frost schemes to take over Christmas while Santa juggles in-laws and a baby on the way at the North Pole.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-7f3ad8b7-769d-4a74-aa9b-a1c87bb38a1f"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/the-santa-clause-3-the-escape-clause-7f3ad8b7-769d-4a74-aa9b-a1c87bb38a1f"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub"
+ },
+ {
+  "title": "The Santa Clauses",
+  "year": 2022,
+  "type": "series",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": null,
+  "description": "Disney+ series where an aging Scott Calvin looks for a successor to take over as Santa Claus.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-0ccbf639-d816-46ab-84a1-febea81cd203"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified (2 seasons); in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "Noelle",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 107,
+  "description": "Santa's daughter sets out to find her brother, the reluctant heir to the family job, before Christmas is ruined.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-6458da6b-6e9c-4507-87bf-0d8a3e04997d"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "The Muppet Christmas Carol",
+  "year": 1992,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "musical",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 88,
+  "description": "Michael Caine plays Scrooge opposite Kermit, Gonzo and the Muppets in a song-filled version of Dickens' ghost story.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-d005716a-a1c6-4126-b5a0-df5fcd37f186"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; linked from D+ US holiday article"
+ },
+ {
+  "title": "Mickey's Christmas Carol",
+  "year": 1983,
+  "type": "special",
+  "genres": [
+   "classic",
+   "animated",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 26,
+  "description": "Scrooge McDuck takes the Scrooge role in a short animated retelling of A Christmas Carol with Mickey as Bob Cratchit.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-fbac23ec-6c2e-43f5-9250-51e64745324d"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article; legacy URL /movies/mickeys-christmas-carol/7522gHd0GW3X"
+ },
+ {
+  "title": "Mickey's Once Upon a Christmas",
+  "year": 1999,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 69,
+  "description": "Three animated holiday stories starring Huey, Dewey and Louie, Goofy and Max, and Mickey and Minnie.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-04843734-f60a-411c-a11e-ca93225acf22"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; linked from D+ US holiday article"
+ },
+ {
+  "title": "Mickey's Twice Upon a Christmas",
+  "year": 2004,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family",
+   "kids"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 73,
+  "description": "A CGI follow-up anthology of short Christmas tales featuring Mickey and his friends.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-c402b475-c713-41ca-961f-40abe999886a"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article"
+ },
+ {
+  "title": "Tim Burton's The Nightmare Before Christmas",
+  "year": 1993,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "animated",
+   "musical"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 79,
+  "description": "Jack Skellington, the Pumpkin King of Halloween Town, stumbles into Christmas Town and decides to take over the holiday himself.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-4aa190d7-6010-410d-b567-b8be3296b521"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article; legacy ID 5GjwOj5Rkpz2"
+ },
+ {
+  "title": "Miracle on 34th Street",
+  "year": 1947,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "drama",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 97,
+  "description": "The original black-and-white classic about a department-store Santa who insists he is the real Kris Kringle, leading to a court case.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-d26d9cfd-7ba4-4a0b-88db-ceb4630baad0"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article; legacy URL /movies/miracle-on-34th-street/U8eNFUFXUzcV redirects here"
+ },
+ {
+  "title": "Miracle on 34th Street",
+  "year": 1994,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "drama",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 115,
+  "description": "Remake starring Richard Attenborough as a store Santa whose claim to be the genuine article ends up in court.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-a1bab185-9b77-44d8-9572-d601917de732"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/miracle-on-34th-street-a1bab185-9b77-44d8-9572-d601917de732"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article; in Hulu holidays hub; Hulu page verified; legacy /movies/miracle-on-34th-street/nJfsTMhv4jTu redirects here"
+ },
+ {
+  "title": "Jingle All the Way",
+  "year": 1996,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 90,
+  "description": "A workaholic dad races around town on Christmas Eve trying to land the year's sold-out action figure for his son.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-8acc90ea-088e-4366-a7ec-7fbaa55b727d"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/jingle-all-the-way-8acc90ea-088e-4366-a7ec-7fbaa55b727d"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "Ernest Saves Christmas",
+  "year": 1988,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 91,
+  "description": "Cab driver Ernest P. Worrell helps a retiring Santa track down the man chosen to replace him before Christmas Eve.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-3062502b-df4a-4536-b401-1788cfb6be69"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/ernest-saves-christmas-3062502b-df4a-4536-b401-1788cfb6be69"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "I'll Be Home for Christmas",
+  "year": 1998,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 87,
+  "description": "A self-absorbed college student gets stranded in the desert in a Santa suit and must make it home by Christmas Eve to win his dad's car.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-6a389a73-7458-4f98-9761-874da99dfd77"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/ill-be-home-for-christmas-6a389a73-7458-4f98-9761-874da99dfd77"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "One Magic Christmas",
+  "year": 1985,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "drama",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 89,
+  "description": "A struggling mother who has lost her holiday spirit is visited by a guardian angel after a family tragedy.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-66eafd84-a9bb-40ba-b11b-3dc036b609ec"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article"
+ },
+ {
+  "title": "Disney's A Christmas Carol",
+  "year": 2009,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 98,
+  "description": "Robert Zemeckis' motion-capture take on the Dickens story, with Jim Carrey as Scrooge and the ghosts.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-8f498e51-90de-4f5d-8cb9-5b4dd4de81dc"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article"
+ },
+ {
+  "title": "Olaf's Frozen Adventure",
+  "year": 2017,
+  "type": "special",
+  "genres": [
+   "animated",
+   "musical",
+   "kids"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 28,
+  "description": "Olaf travels around Arendelle collecting holiday traditions so Anna and Elsa can have one of their own.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-8ebde131-1ca7-4814-87e6-8adbfae3b987"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "Prep & Landing",
+  "year": 2009,
+  "type": "special",
+  "genres": [
+   "animated",
+   "comedy",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 23,
+  "description": "An elite elf who readies homes for Santa's visit is paired with a rookie on Christmas Eve.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-ad49591e-76cc-4684-af9a-456e96c372f8"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "Prep & Landing: Naughty vs. Nice",
+  "year": 2011,
+  "type": "special",
+  "genres": [
+   "animated",
+   "comedy",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 23,
+  "description": "Wayne and Lanny recruit Wayne's hacker brother to recover a classified gadget that fell into a naughty kid's hands.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-a71ba3cb-545b-4ece-8d34-75617136522a"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "Beauty and the Beast: The Enchanted Christmas",
+  "year": 1997,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "musical",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 75,
+  "description": "A midquel set in the Beast's castle, where Belle tries to bring Christmas back despite opposition from a bitter pipe organ.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-68296821-e59b-429f-b92c-90303f00bc53"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "Winnie the Pooh: A Very Merry Pooh Year",
+  "year": 2002,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "kids",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 69,
+  "description": "Pooh and friends celebrate Christmas and then try to keep their New Year's resolutions.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-4551aef1-9a21-4981-a90c-8ca57470438c"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article"
+ },
+ {
+  "title": "Toy Story That Time Forgot",
+  "year": 2014,
+  "type": "special",
+  "genres": [
+   "animated",
+   "comedy",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 22,
+  "description": "During a post-Christmas playdate, Woody, Buzz and Trixie get trapped among a set of action figures who think they are real warriors.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-bc02a959-b59f-4db9-a330-d9c08396051d"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; legacy ID 4bFkzyVF4870"
+ },
+ {
+  "title": "The Ultimate Christmas Present",
+  "year": 2000,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 81,
+  "description": "Two teenage girls borrow Santa's weather machine to get a snow day, and accidentally bury Los Angeles in snow.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-f002735e-f3ba-4263-bb0b-2ed37e5b0736"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; linked from D+ US holiday article"
+ },
+ {
+  "title": "Dashing Through the Snow",
+  "year": 2023,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 91,
+  "description": "A Christmas-averse social worker (Ludacris) is pulled into a magical holiday adventure with his daughter and a man claiming to be Santa (Lil Rel Howery).",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-5ba6e611-e63d-45fe-bbcc-df5caf5158e3"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; linked from D+ US holiday article"
+ },
+ {
+  "title": "The Naughty Nine",
+  "year": 2023,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "A group of kids on the naughty list plan a heist at Santa's workshop to get the presents they think they deserve.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-c2f6add7-594e-4ac5-afae-eda7a88f90b4"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; linked from D+ US holiday article"
+ },
+ {
+  "title": "A Very Jonas Christmas Movie",
+  "year": 2025,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "music",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 80,
+  "description": "The Jonas Brothers play versions of themselves scrambling to get home to their families in time for Christmas.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-0a35b05e-b39a-4d17-8786-263962268cbe"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "Mickey Saves Christmas",
+  "year": 2022,
+  "type": "special",
+  "genres": [
+   "animated",
+   "kids",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 26,
+  "description": "A stop-motion special in which Mickey and friends must help Santa after Pluto's antics send him off course.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-374bdb93-c924-4449-9845-c2596e4c1825"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/series/mickey-saves-christmas-a251e6b7-de18-4159-be66-537c5d006ebb"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub (Hulu uses its own series ID)"
+ },
+ {
+  "title": "The Guardians of the Galaxy Holiday Special",
+  "year": 2022,
+  "type": "special",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 45,
+  "description": "Mantis and Drax fly to Earth to find the perfect Christmas present for Peter Quill.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-1a15fe60-3236-4242-a699-a4e3392cf112"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "LEGO Star Wars Holiday Special",
+  "year": 2020,
+  "type": "special",
+  "genres": [
+   "animated",
+   "comedy",
+   "kids"
+  ],
+  "rating": "TV-Y7-FV",
+  "runtimeMinutes": 50,
+  "description": "On Life Day, Rey travels through time and space with a mysterious key and runs into heroes and villains from across the saga.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-06af8239-c98c-49ab-bfe0-bd955b928fec"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "Frosty the Snowman",
+  "year": 1969,
+  "type": "special",
+  "genres": [
+   "classic",
+   "animated",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 26,
+  "description": "The Rankin/Bass cartoon about a snowman brought to life by a magic hat, who has to get to the North Pole before he melts.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-d45c7fcd-1b93-4634-bf27-b6d30e3c3ec3"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/frosty-the-snowman-d45c7fcd-1b93-4634-bf27-b6d30e3c3ec3"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "Ice Age: A Mammoth Christmas",
+  "year": 2011,
+  "type": "special",
+  "genres": [
+   "animated",
+   "comedy",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 24,
+  "description": "Sid lands on Santa's naughty list and the herd treks north to set things right.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-8fa9442c-055a-4fe1-b190-6098574b46bc"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/ice-age-a-mammoth-christmas-8fa9442c-055a-4fe1-b190-6098574b46bc"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "National Lampoon's Christmas Vacation",
+  "year": 1989,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 97,
+  "description": "Clark Griswold is determined to throw a perfect old-fashioned family Christmas, and nearly everything goes wrong.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-4b13df4b-d045-4998-8069-377704214c13"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/national-lampoons-christmas-vacation-4b13df4b-d045-4998-8069-377704214c13"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "The Polar Express",
+  "year": 2004,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family",
+   "classic"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 100,
+  "description": "On Christmas Eve, a doubting boy boards a mysterious train bound for the North Pole.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-9f3d33e9-e50e-4603-9218-5654b9982757"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/the-polar-express-9f3d33e9-e50e-4603-9218-5654b9982757"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "A Christmas Story",
+  "year": 1983,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 93,
+  "description": "In 1940s Indiana, young Ralphie campaigns relentlessly for a Red Ryder BB gun for Christmas.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-201b6de7-50c8-46d9-9e2a-d732d9100778"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/a-christmas-story-201b6de7-50c8-46d9-9e2a-d732d9100778"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "The Holiday",
+  "year": 2006,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 136,
+  "description": "Two heartbroken women in England and Los Angeles swap homes over Christmas and each find unexpected romance.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-7af0553f-ae86-49b9-b6a0-d034ad842b49"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/the-holiday-7af0553f-ae86-49b9-b6a0-d034ad842b49"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "Four Christmases",
+  "year": 2008,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "romance"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 88,
+  "description": "A couple's holiday getaway is fogged in, forcing them to visit all four of their divorced parents on Christmas Day.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-18a0b7a5-20df-4b78-ba9c-0f97b7c760b0"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/four-christmases-18a0b7a5-20df-4b78-ba9c-0f97b7c760b0"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "Fred Claus",
+  "year": 2007,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 116,
+  "description": "Santa's resentful older brother shows up at the North Pole needing cash and ends up threatening Christmas.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-fca79459-6502-4416-b6e0-338b02329069"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/fred-claus-fca79459-6502-4416-b6e0-338b02329069"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "Jack Frost",
+  "year": 1998,
+  "type": "movie",
+  "genres": [
+   "family",
+   "drama",
+   "comedy"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 101,
+  "description": "A musician who dies in a car crash returns a year later as a snowman to reconnect with his son.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-48a1a9ca-c5e7-44a8-9fe6-2a2cd1234ded"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/jack-frost-48a1a9ca-c5e7-44a8-9fe6-2a2cd1234ded"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "D+ US entity page verified; in D+ US Happy Holidays collection; in Hulu holidays hub; Hulu page verified"
+ },
+ {
+  "title": "Happiest Season",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 102,
+  "description": "A woman plans to propose to her girlfriend at the family Christmas, only to learn her partner hasn't come out to her parents.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-8bd1884d-b39d-4dc7-9c44-29f07de2f1ef"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/happiest-season-8bd1884d-b39d-4dc7-9c44-29f07de2f1ef"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Hulu Original; in Hulu holidays hub; Hulu page verified (canonical link confirmed); D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "The Family Stone",
+  "year": 2005,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "drama",
+   "romance"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 104,
+  "description": "An uptight New Yorker meets her boyfriend's freewheeling New England family over a tense Christmas visit.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-8c10a451-623d-4290-9c0b-8ba42a406869"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/the-family-stone-8c10a451-623d-4290-9c0b-8ba42a406869"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; D+ US entity page verified"
+ },
+ {
+  "title": "Last Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 103,
+  "description": "A directionless London woman working as a Christmas-shop elf has her outlook changed by a mysterious new acquaintance.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-ee716727-109c-44f9-9a01-7bd68c3d8659"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/last-christmas-ee716727-109c-44f9-9a01-7bd68c3d8659"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; D+ US entity page verified"
+ },
+ {
+  "title": "Almost Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "drama",
+   "family"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 111,
+  "description": "A recently widowed father gathers his squabbling grown children under one roof for five days over the holidays.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-530c95c4-a9a1-45fa-a5bc-e55fcf62c221"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/almost-christmas-530c95c4-a9a1-45fa-a5bc-e55fcf62c221"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; D+ US entity page verified"
+ },
+ {
+  "title": "Christmas Eve in Miller's Point",
+  "year": 2024,
+  "type": "movie",
+  "genres": [
+   "drama"
+  ],
+  "rating": "PG-13",
+  "runtimeMinutes": 107,
+  "description": "A large Italian-American family gathers on Long Island for what may be their last Christmas Eve in the family home.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-c39d7771-d05d-4f48-a635-b9fcbe28422f"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/christmas-eve-in-millers-point-c39d7771-d05d-4f48-a635-b9fcbe28422f"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; D+ US entity page verified"
+ },
+ {
+  "title": "Joy to the World",
+  "year": 2025,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 87,
+  "description": "A lifestyle influencer has to assemble a stand-in family when she's booked to show off her made-up 'perfect family' on a live Christmas Eve broadcast.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-d7e43b41-361e-42bc-87d9-7c4f91d896ca"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/joy-to-the-world-d7e43b41-361e-42bc-87d9-7c4f91d896ca"
+   }
+  ],
+  "confidence": "medium",
+  "evidence": "in Hulu holidays hub; Hulu page verified; D+ US entity page verified"
+ },
+ {
+  "title": "The 12 Dates of Christmas",
+  "year": 2026,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 96,
+  "description": "A shop owner who has put her career ahead of romance goes on twelve dates in the twelve days before Christmas.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-943213d0-6ce3-42c2-9a91-4da0d5b963f3"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/the-12-dates-of-christmas-943213d0-6ce3-42c2-9a91-4da0d5b963f3"
+   }
+  ],
+  "confidence": "medium",
+  "evidence": "in Hulu holidays hub; Hulu page verified; D+ US entity page verified; in D+ US Happy Holidays collection"
+ },
+ {
+  "title": "On the Fort Day of Christmas: A Bob's Burgers Holiday Short",
+  "year": 2026,
+  "type": "special",
+  "genres": [
+   "animated",
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 10,
+  "description": "A record snowstorm inspires the Belcher kids to build a record-breaking snow fort.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-7b83587a-5b8c-449a-8807-1d61b11747dc"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/on-the-fort-day-of-christmas-a-bobs-burgers-holiday-short-7b83587a-5b8c-449a-8807-1d61b11747dc"
+   }
+  ],
+  "confidence": "medium",
+  "evidence": "in Hulu holidays hub; Hulu page verified (premiere 2026-12-07); D+ US entity page verified"
+ },
+ {
+  "title": "Elf",
+  "year": 2003,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 97,
+  "description": "Buddy, a human raised by Santa's elves, travels to New York to find his real father.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/elf-34fdd2c6-dd92-4440-ae64-4c820e476978"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; no playable Disney+ page found; rating/runtime from general knowledge (Hulu page lacks them)"
+ },
+ {
+  "title": "Christmas with the Kranks",
+  "year": 2004,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 99,
+  "description": "A couple's plan to skip Christmas for a cruise sets off their holiday-obsessed neighbors, then their daughter announces she's coming home.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/christmas-with-the-kranks-7e61d7b4-4f6d-4fca-aeba-68a81925ffc7"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; rating/runtime from general knowledge (Hulu page lacks them)"
+ },
+ {
+  "title": "8-Bit Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 97,
+  "description": "In late-1980s suburban Chicago, a ten-year-old schemes to get the hottest video game system for Christmas.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/8-bit-christmas-75acef95-6594-4347-97ff-dcb98faa8142"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; Disney+ entity 404; rating/runtime from general knowledge (Hulu page lacks them)"
+ },
+ {
+  "title": "A Christmas Story Christmas",
+  "year": 2022,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 98,
+  "description": "A grown-up Ralphie brings his own family back to his childhood home in Indiana for Christmas.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/a-christmas-story-christmas-766587a3-1824-4b06-9d46-c6194131fad5"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; rating/runtime from general knowledge (Hulu page lacks them)"
+ },
+ {
+  "title": "Black Nativity",
+  "year": 2013,
+  "type": "movie",
+  "genres": [
+   "musical",
+   "drama",
+   "music"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 93,
+  "description": "A Baltimore teen is sent to spend Christmas with estranged relatives in Harlem in this musical adaptation of Langston Hughes' play.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/black-nativity-94a80c62-cb85-45d8-a54f-9cf965891ae8"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; rating/runtime from general knowledge (Hulu page lacks them)"
+ },
+ {
+  "title": "A Christmas Carol",
+  "year": 2019,
+  "type": "series",
+  "genres": [
+   "drama"
+  ],
+  "rating": "TV-MA",
+  "runtimeMinutes": null,
+  "description": "A dark three-part FX/BBC miniseries reimagining of Dickens with Guy Pearce as Scrooge.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-47003839-f88e-4ea9-94a5-7cc247bf9c73"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/series/a-christmas-carol-2019-47003839-f88e-4ea9-94a5-7cc247bf9c73"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; D+ US entity page verified"
+ },
+ {
+  "title": "The Great Christmas Light Fight",
+  "year": 2013,
+  "type": "series",
+  "genres": [
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": null,
+  "description": "ABC competition series where families battle over the most elaborate holiday light displays.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-08671001-3106-480d-9c94-d20a9934b44f"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/series/the-great-christmas-light-fight-08671001-3106-480d-9c94-d20a9934b44f"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "in Hulu holidays hub; Hulu page verified; D+ US entity page verified"
+ }
+]

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Christmas tree -->
+    <path android:fillColor="#FF0E5A36"
+        android:pathData="M54,30 L72,58 L64,58 L78,78 L30,78 L44,58 L36,58 Z" />
+    <path android:fillColor="#FF6B3F1D" android:pathData="M49,78 h10 v8 h-10 z" />
+    <!-- star -->
+    <path android:fillColor="#FFF2C14E"
+        android:pathData="M54,20 L56.6,26.6 L63.5,26.9 L58.1,31.3 L59.9,38 L54,34.2 L48.1,38 L49.9,31.3 L44.5,26.9 L51.4,26.6 Z" />
+    <!-- plus sign ornament -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M51,56 h6 v-6 h4 v6 h6 v4 h-6 v6 h-4 v-6 h-6 z" />
+</vector>
