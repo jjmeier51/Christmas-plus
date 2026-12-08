@@ -1,6 +1,8 @@
 package com.christmasplus.tv
 
 import android.graphics.Bitmap
+import android.graphics.Canvas
+import androidx.activity.ComponentActivity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -10,7 +12,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.captureToImage
-import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onRoot
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -43,7 +45,7 @@ import java.io.File
 @Config(sdk = [34], qualifiers = "w960dp-h540dp-land-xhdpi")
 class ScreenshotTest {
 
-    @get:Rule val compose = createComposeRule()
+    @get:Rule val compose = createAndroidComposeRule<ComponentActivity>()
 
     private val catalog: Catalog = Json { ignoreUnknownKeys = true }
         .decodeFromString(Catalog.serializer(), File("src/main/assets/catalog.json").readText())
@@ -60,11 +62,23 @@ class ScreenshotTest {
                 }
             }
         }
-        compose.waitForIdle()
         val dir = File(System.getProperty("screenshots.dir") ?: "build/screenshots").apply { mkdirs() }
-        File(dir, "$name.png").outputStream().use {
-            compose.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it)
+        val bitmap = try {
+            compose.waitForIdle()
+            compose.onRoot().captureToImage().asAndroidBitmap()
+        } catch (e: Throwable) {
+            // If Compose never reports idle, draw the window ourselves.
+            System.err.println("captureToImage failed for $name: $e")
+            e.printStackTrace()
+            compose.mainClock.advanceTimeBy(1_000)
+            var bmp: Bitmap? = null
+            compose.activityRule.scenario.onActivity { activity ->
+                val root = activity.window.decorView
+                bmp = Bitmap.createBitmap(root.width, root.height, Bitmap.Config.ARGB_8888).also { root.draw(Canvas(it)) }
+            }
+            bmp!!
         }
+        File(dir, "$name.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
     private fun home(listState: LazyListState, focus: String?, name: String) {

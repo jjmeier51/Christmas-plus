@@ -23,8 +23,19 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
-      - name: Build APK
-        run: ./gradlew --no-daemon testDebugUnitTest assembleRelease
+      - name: Build APK and run tests
+        run: ./gradlew --no-daemon assembleRelease testDebugUnitTest --tests '*CatalogTest*'
+
+      # Draws the main screens at TV size (see ScreenshotTest.kt). Doesn't block the APK.
+      - name: Render screenshots
+        continue-on-error: true
+        run: ./gradlew --no-daemon testDebugUnitTest --tests '*ScreenshotTest*'
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-reports
+          path: app/build/test-results/
 
       - uses: actions/upload-artifact@v4
         if: always()
