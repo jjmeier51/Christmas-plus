@@ -13,7 +13,7 @@ enum class Section(val label: String) {
     Movies("Movies"),
     Shows("TV & Specials"),
     Free("Free"),
-    Music("Music & Yule Logs"),
+    Music("Music"),
     MyList("My List"),
 }
 

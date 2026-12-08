@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
@@ -61,22 +62,22 @@ fun DetailScreen(
         verticalArrangement = Arrangement.spacedBy(28.dp),
     ) {
         item(key = "header") {
-            Box(Modifier.fillMaxWidth().height(470.dp)) {
-                TitleArt(title, large = true, modifier = Modifier.fillMaxSize())
+            Box(Modifier.fillMaxWidth().heightIn(min = 470.dp)) {
+                TitleArt(title, large = true, modifier = Modifier.matchParentSize())
                 Box(
-                    Modifier.fillMaxSize().background(
+                    Modifier.matchParentSize().background(
                         Brush.horizontalGradient(0f to Color(0xFA050D0A), 0.55f to Color(0xCC050D0A), 1f to Color(0x33050D0A))
                     )
                 )
                 Box(
-                    Modifier.fillMaxSize().background(
+                    Modifier.matchParentSize().background(
                         Brush.verticalGradient(0.7f to Color.Transparent, 1f to Holiday.Evergreen)
                     )
                 )
                 Column(
                     Modifier
                         .align(Alignment.CenterStart)
-                        .padding(start = 56.dp, top = 24.dp)
+                        .padding(start = 56.dp, top = 28.dp, bottom = 24.dp)
                         .width(760.dp)
                 ) {
                     Logo(Modifier.padding(bottom = 18.dp))

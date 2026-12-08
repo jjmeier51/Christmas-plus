@@ -297,6 +297,10 @@
     {
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-d26d9cfd-7ba4-4a0b-88db-ceb4630baad0"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0PM8PYU683HSTWGUX4SGQ61T4K"
     }
    ]
   },
@@ -348,6 +352,10 @@
     {
      "service": "tubi",
      "url": "https://tubitv.com/movies/633088/jingle-all-the-way"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0L8EYVGHJ0U4AYBIWJSYP11ELZ"
     }
    ]
   },
@@ -778,6 +786,10 @@
     {
      "service": "hulu",
      "url": "https://www.hulu.com/movie/national-lampoons-christmas-vacation-4b13df4b-d045-4998-8069-377704214c13"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/16f0162f-b7d8-4ff6-ac08-f291425f7cab"
     }
    ],
    "featured": true
@@ -803,6 +815,10 @@
     {
      "service": "hulu",
      "url": "https://www.hulu.com/movie/the-polar-express-9f3d33e9-e50e-4603-9218-5654b9982757"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/f98c234d-660a-417e-9732-0d920d4b40f8"
     }
    ],
    "featured": true
@@ -828,6 +844,10 @@
     {
      "service": "hulu",
      "url": "https://www.hulu.com/movie/a-christmas-story-201b6de7-50c8-46d9-9e2a-d732d9100778"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/9b260ac6-ea89-453d-ac06-9a7c688763ef"
     }
    ],
    "featured": true
@@ -875,6 +895,10 @@
     {
      "service": "hulu",
      "url": "https://www.hulu.com/movie/four-christmases-18a0b7a5-20df-4b78-ba9c-0f97b7c760b0"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/ac61604a-3831-4f32-b6c2-8f70cdedb216"
     }
    ]
   },
@@ -969,6 +993,10 @@
     {
      "service": "hulu",
      "url": "https://www.hulu.com/movie/the-family-stone-8c10a451-623d-4290-9c0b-8ba42a406869"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0O2PU0BVKQRW5UWQP770AG0SC1"
     }
    ]
   },
@@ -1131,6 +1159,14 @@
     {
      "service": "hulu",
      "url": "https://www.hulu.com/movie/elf-34fdd2c6-dd92-4440-ae64-4c820e476978"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/2d36a447-3586-40ab-a584-8309ef05dd38"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0LUSPO7CRMNGACJONCVX0A6PD0"
     }
    ],
    "featured": true
@@ -1151,6 +1187,10 @@
     {
      "service": "hulu",
      "url": "https://www.hulu.com/movie/christmas-with-the-kranks-7e61d7b4-4f6d-4fca-aeba-68a81925ffc7"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/870a4ba2-728e-4b43-9436-8b75ad99e72d"
     }
    ]
   },
@@ -1170,6 +1210,10 @@
     {
      "service": "hulu",
      "url": "https://www.hulu.com/movie/8-bit-christmas-75acef95-6594-4347-97ff-dcb98faa8142"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/01d3fe24-a0ec-432f-bdd5-4c513472b528"
     }
    ]
   },
@@ -1189,6 +1233,10 @@
     {
      "service": "hulu",
      "url": "https://www.hulu.com/movie/a-christmas-story-christmas-766587a3-1824-4b06-9d46-c6194131fad5"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/4b7839b1-4ff5-4d69-8fee-b0f6798abf89"
     }
    ]
   },
@@ -2112,6 +2160,10 @@
     {
      "service": "tubi",
      "url": "https://tubitv.com/movies/100028499/meet-me-in-st-louis"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/3ff3dce4-dbfa-4289-9b62-220e5659c990"
     }
    ]
   },
@@ -3452,6 +3504,10 @@
     {
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/krampus/0b5985bc-5df9-314f-8faf-d7da9d04df8c"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0SC69IKD26KP82MBXI2T75LDMR"
     }
    ]
   },
@@ -3489,6 +3545,10 @@
     {
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/rise-of-the-guardians/79384028-8df0-3a1a-b5cf-2aaa942d8441"
+    },
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/5f2b7879-8300-437e-981d-5fedabf32cfd"
     }
    ]
   },
@@ -3827,6 +3887,10 @@
     {
      "service": "paramount",
      "url": "https://www.paramountplus.com/movies/video/IPNtD1FGDjwlQa79g1ZklKuOfN9zMYZ_/"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0QXG29T3FC069VVPQN74LL4PEJ"
     }
    ]
   },
@@ -4005,6 +4069,769 @@
     {
      "service": "paramount",
      "url": "https://www.paramountplus.com/movies/video/5_IFmy_NO7kTc65tZBDdEiIJ2Sfx6u1S/"
+    }
+   ]
+  },
+  {
+   "id": "a-charlie-brown-christmas-1965",
+   "title": "A Charlie Brown Christmas",
+   "year": 1965,
+   "type": "special",
+   "genres": [
+    "classic",
+    "animated",
+    "family"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 25,
+   "description": "Charlie Brown is let down by how commercial Christmas has become. He tries to find its real meaning by directing the school play and picking out a scrawny little tree.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/a-charlie-brown-christmas/umc.cmc.mbxalimrwrtq72wj4h601pyf"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "snoopy-presents-12-days-of-snoopy-2026",
+   "title": "Snoopy Presents: 12 Days of Snoopy",
+   "year": 2026,
+   "type": "special",
+   "genres": [
+    "animated",
+    "family",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 32,
+   "description": "Snoopy lands on Santa's naughty list and has twelve days before Christmas to prove he is a good dog after all.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/12-days-of-snoopy/umc.cmc.7js98w9pfzw394wpm8da3cuzq"
+    }
+   ]
+  },
+  {
+   "id": "fraggle-rock-a-holiday-gift-2026",
+   "title": "Fraggle Rock: A Holiday Gift",
+   "year": 2026,
+   "type": "special",
+   "genres": [
+    "family",
+    "musical",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 35,
+   "description": "Wembley is named the Rock's Spirit Captain. Then the Fraggles accidentally take a snow globe from Doc's workshop, and the holiday spirit starts to fade.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/fraggle-rock-a-holiday-gift/umc.cmc.1w4haw75eryfelk71js2doeog"
+    }
+   ]
+  },
+  {
+   "id": "the-first-snow-of-fraggle-rock-2025",
+   "title": "The First Snow of Fraggle Rock",
+   "year": 2025,
+   "type": "special",
+   "genres": [
+    "family",
+    "musical",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 34,
+   "description": "The Fraggles set off on a wintry adventure outside their cave to see their very first snowfall.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/the-first-snow-of-fraggle-rock/umc.cmc.53j5hly8hazx7k256whpn1w64"
+    }
+   ]
+  },
+  {
+   "id": "spirited-2022",
+   "title": "Spirited",
+   "year": 2022,
+   "type": "movie",
+   "genres": [
+    "musical",
+    "comedy",
+    "family"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 127,
+   "description": "A musical retelling of A Christmas Carol. The Ghost of Christmas Present tries to reform a cynical media consultant (Ryan Reynolds), who turns the tables on him (Will Ferrell).",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/spirited/umc.cmc.3lp7wqowerzdbej98tveildi3"
+    }
+   ]
+  },
+  {
+   "id": "the-velveteen-rabbit-2023",
+   "title": "The Velveteen Rabbit",
+   "year": 2023,
+   "type": "special",
+   "genres": [
+    "family",
+    "kids"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 44,
+   "description": "A live-action and animated version of the classic story, in which a boy's love for a stuffed rabbit he got for Christmas brings it to life.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/the-velveteen-rabbit/umc.cmc.7kjdwwm5m1cnk7t080steajqz"
+    }
+   ]
+  },
+  {
+   "id": "i-want-a-dog-for-christmas-charlie-brown-2003",
+   "title": "I Want a Dog for Christmas, Charlie Brown",
+   "year": 2003,
+   "type": "special",
+   "genres": [
+    "animated",
+    "family",
+    "classic"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 41,
+   "description": "Rerun van Pelt wants a dog of his own for Christmas, so he tries to borrow Snoopy for the season.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/i-want-a-dog-for-christmas-charlie-brown/umc.cmc.39d349kfxr4sevo0fkv1uurhj"
+    }
+   ]
+  },
+  {
+   "id": "it-s-christmastime-again-charlie-brown-1992",
+   "title": "It's Christmastime Again, Charlie Brown",
+   "year": 1992,
+   "type": "special",
+   "genres": [
+    "animated",
+    "family",
+    "classic"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 22,
+   "description": "Short holiday vignettes with the Peanuts gang: a Christmas pageant, last-minute shopping, and Snoopy causing trouble.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/its-christmastime-again-charlie-brown/umc.cmc.4k47h7cte42k5kzw8ltnks1f7"
+    }
+   ]
+  },
+  {
+   "id": "charlie-brown-s-christmas-tales-2002",
+   "title": "Charlie Brown's Christmas Tales",
+   "year": 2002,
+   "type": "special",
+   "genres": [
+    "animated",
+    "family",
+    "classic"
+   ],
+   "rating": "G",
+   "runtimeMinutes": 17,
+   "description": "A short collection of Peanuts holiday stories, including Linus's letter to Santa and Snoopy's misadventures.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/charlie-browns-christmas-tales/umc.cmc.3kzb220yzo1iz1oy11kpu498x"
+    }
+   ]
+  },
+  {
+   "id": "snoopy-presents-for-auld-lang-syne-2021",
+   "title": "Snoopy Presents: For Auld Lang Syne",
+   "year": 2021,
+   "type": "special",
+   "genres": [
+    "animated",
+    "family",
+    "kids"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 38,
+   "description": "Lucy decides to throw the best New Year's Eve party ever, while the gang tries to keep the resolutions they made.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/for-auld-lang-syne/umc.cmc.5xuo4simneuqt8ibn2kyskonu"
+    }
+   ]
+  },
+  {
+   "id": "mariah-carey-s-magical-christmas-special-2020",
+   "title": "Mariah Carey's Magical Christmas Special",
+   "year": 2020,
+   "type": "special",
+   "genres": [
+    "music",
+    "musical",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 43,
+   "description": "Mariah Carey sets out to rescue Christmas at the North Pole with a variety show full of guest stars and holiday songs.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/mariah-careys-magical-christmas-special/umc.cmc.4dmcdxw4vbu5smkk8f44a1l3h"
+    }
+   ]
+  },
+  {
+   "id": "mariah-s-christmas-the-magic-continues-2021",
+   "title": "Mariah's Christmas: The Magic Continues",
+   "year": 2021,
+   "type": "special",
+   "genres": [
+    "music"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 18,
+   "description": "Mariah Carey returns with festive performances and celebrity friends.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/mariahs-christmas-the-magic-continues/umc.cmc.227bl4rudf84e4pwouml1lss0"
+    }
+   ]
+  },
+  {
+   "id": "hannah-waddingham-home-for-christmas-2023",
+   "title": "Hannah Waddingham: Home for Christmas",
+   "year": 2023,
+   "type": "special",
+   "genres": [
+    "music",
+    "musical"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 44,
+   "description": "Hannah Waddingham hosts a holiday concert at the London Coliseum with a big band and special guests singing festive classics.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/hannah-waddingham-home-for-christmas/umc.cmc.1mzq8kys0zfx8kl7fmam7kuku"
+    }
+   ]
+  },
+  {
+   "id": "a-carpool-karaoke-christmas-2024",
+   "title": "A Carpool Karaoke Christmas",
+   "year": 2024,
+   "type": "special",
+   "genres": [
+    "music"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 59,
+   "description": "A festive Carpool Karaoke in which pop stars sing Christmas favorites and their own hits on a drive.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/a-carpool-karaoke-christmas/umc.cmc.750u3qv5wz0d41pn1v2rvn7oe"
+    }
+   ]
+  },
+  {
+   "id": "the-boy-the-mole-the-fox-and-the-horse-2022",
+   "title": "The Boy, the Mole, the Fox and the Horse",
+   "year": 2022,
+   "type": "special",
+   "genres": [
+    "animated",
+    "family",
+    "drama"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 34,
+   "description": "A hand-drawn animated film about a lost boy who makes three unlikely friends on a snowy journey home. Based on Charlie Mackesy's book.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/the-boy-the-mole-the-fox-and-the-horse/umc.cmc.2aenzye90tqkj7iy0131oom9x"
+    }
+   ]
+  },
+  {
+   "id": "the-family-plan-2-2025",
+   "title": "The Family Plan 2",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 106,
+   "description": "Dan takes his family on a Christmas trip to Europe, and an enemy from his old life drags them into a chase full of heists and car stunts.",
+   "sources": [
+    {
+     "service": "appletv",
+     "url": "https://tv.apple.com/us/movie/the-family-plan-2/umc.cmc.1wj0ab94s7t1wy7sqv5dt6bfy"
+    }
+   ]
+  },
+  {
+   "id": "the-man-who-invented-christmas-2017",
+   "title": "The Man Who Invented Christmas",
+   "year": 2017,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 105,
+   "description": "Charles Dickens, broke and short on ideas, races to write A Christmas Carol while the characters he invents come to life around him.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/5fa6eab6-c61f-4db4-906e-ec525655adad"
+    }
+   ]
+  },
+  {
+   "id": "a-christmas-carol-1938",
+   "title": "A Christmas Carol",
+   "year": 1938,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "drama",
+    "family"
+   ],
+   "runtimeMinutes": 70,
+   "description": "MGM's version of Dickens's story. The miser Ebenezer Scrooge is visited by three spirits on Christmas Eve.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/ed832923-1687-471e-a40c-fbc24e05d0ce"
+    }
+   ]
+  },
+  {
+   "id": "the-shop-around-the-corner-1940",
+   "title": "The Shop Around the Corner",
+   "year": 1940,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 99,
+   "description": "Two bickering coworkers at a Budapest gift shop, played by James Stewart and Margaret Sullavan, don't realize they are falling for each other as anonymous pen pals during the Christmas rush.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/2081897c-fd42-452c-90b3-edddc5f18a1e"
+    }
+   ]
+  },
+  {
+   "id": "gremlins-1984",
+   "title": "Gremlins",
+   "year": 1984,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "classic"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 107,
+   "description": "A boy gets a cute creature called a mogwai as a Christmas gift. When the rules for caring for it are broken, a horde of mischievous monsters overruns his town.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/cecf016e-db71-42fc-95f8-409e4c8d152a"
+    }
+   ]
+  },
+  {
+   "id": "holiday-harmony-2022",
+   "title": "Holiday Harmony",
+   "year": 2022,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "music",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 111,
+   "description": "An aspiring singer's van breaks down in a friendly small town just before Christmas, and she ends up leading the local kids' holiday choir.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/96211448-5436-4047-b067-cad059edfc1a"
+    }
+   ]
+  },
+  {
+   "id": "a-hollywood-christmas-2022",
+   "title": "A Hollywood Christmas",
+   "year": 2022,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 91,
+   "description": "A director known for Christmas movies suddenly finds her own life playing out like one of her films.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/f3fcc6df-5bc8-49c1-8a34-e01334b71aa9"
+    }
+   ]
+  },
+  {
+   "id": "my-gift-a-christmas-special-from-carrie-underwood-2020",
+   "title": "My Gift: A Christmas Special from Carrie Underwood",
+   "year": 2020,
+   "type": "special",
+   "genres": [
+    "music"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 54,
+   "description": "Carrie Underwood performs songs from her first Christmas album in a concert special.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/241a79ab-cb7c-48a0-b5e0-0ba2ee4e268e"
+    }
+   ]
+  },
+  {
+   "id": "sesame-street-s-the-nutcracker-2022",
+   "title": "Sesame Street's The Nutcracker",
+   "year": 2022,
+   "type": "special",
+   "genres": [
+    "kids",
+    "family",
+    "musical"
+   ],
+   "rating": "TV-Y",
+   "runtimeMinutes": 26,
+   "description": "Elmo and his Sesame Street friends put on their own playful version of The Nutcracker.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/movie/099443d9-4c48-4e78-b5a6-d9274f1c4aa9"
+    }
+   ]
+  },
+  {
+   "id": "holiday-baking-championship-2014",
+   "title": "Holiday Baking Championship",
+   "year": 2014,
+   "type": "series",
+   "genres": [
+    "family"
+   ],
+   "rating": "TV-G",
+   "description": "A competition series in which bakers take on festive challenges to win the holiday baking title.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/e69982e5-8cca-4d16-8be8-b78125cb7a43"
+    }
+   ]
+  },
+  {
+   "id": "red-one-2024",
+   "title": "Red One",
+   "year": 2024,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 111,
+   "description": "Santa is kidnapped right before Christmas. The North Pole's head of security teams up with a cynical bounty hunter to rescue him.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0RNA7FGRLKHSV1BNM01TY8Q33T"
+    }
+   ],
+   "featured": true
+  },
+  {
+   "id": "candy-cane-lane-2023",
+   "title": "Candy Cane Lane",
+   "year": 2023,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 112,
+   "description": "A dad (Eddie Murphy) is set on winning his neighborhood's Christmas decorating contest. He makes a deal with a mischievous elf that unleashes magical chaos.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0HRQ67NQZWBZNAJCML7WX8VXYY"
+    }
+   ]
+  },
+  {
+   "id": "your-christmas-or-mine-2022",
+   "title": "Your Christmas or Mine?",
+   "year": 2022,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 94,
+   "description": "Two young lovers each secretly board the other's train home for Christmas, and each gets stranded with the other's very different family.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0O688UQ6KEWJW4E7SIPKI24L68"
+    }
+   ]
+  },
+  {
+   "id": "your-christmas-or-mine-2-2023",
+   "title": "Your Christmas or Mine 2",
+   "year": 2023,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 101,
+   "description": "The couple's two families end up sharing a Christmas ski holiday in the Austrian Alps, and it gets chaotic.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0MSEIPXISZDJ94ZWFW866B7GHK"
+    }
+   ]
+  },
+  {
+   "id": "oh-what-fun-2025",
+   "title": "Oh. What. Fun.",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "runtimeMinutes": 107,
+   "description": "A mother (Michelle Pfeiffer) always does the work of making Christmas perfect for her family. When they accidentally leave her home alone, she sets off on her own holiday adventure.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0N6B8ETAPVIVT2P07E4I33QMVP"
+    }
+   ]
+  },
+  {
+   "id": "the-man-with-the-bag-2026",
+   "title": "The Man with the Bag",
+   "year": 2026,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "runtimeMinutes": 113,
+   "description": "A rogue elf steals Santa's magic bag. Santa (Arnold Schwarzenegger) recruits a thief from the Naughty List and a crew of misfits to pull off a heist and save Christmas.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0KNW7EGFPTSTAD0R3T05LT9JVU"
+    }
+   ]
+  },
+  {
+   "id": "clashing-through-the-snow-2026",
+   "title": "Clashing Through the Snow",
+   "year": 2026,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 109,
+   "description": "A holiday snowstorm strands two rival publishing editors, and they have to share a rental car to New York while a career-making deal hangs in the balance.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0TWROLY7CIQMYP2WBPM7XKZI6E"
+    }
+   ]
+  },
+  {
+   "id": "merv-2025",
+   "title": "Merv",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 106,
+   "description": "After a breakup leaves their dog Merv in a funk, two exes stuck co-parenting him both end up on the same Florida getaway to cheer him up.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0Q49X1W9LOQKCWLSOIJJ0RI2BG"
+    }
+   ]
+  },
+  {
+   "id": "tyler-perry-s-finding-joy-2025",
+   "title": "Tyler Perry's Finding Joy",
+   "year": 2025,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 107,
+   "description": "A struggling New York fashion designer follows her crush to Colorado for the holidays, and her plans go sideways.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0RMEJYEL5IHSSEO1VNI0DV5S1G"
+    }
+   ]
+  },
+  {
+   "id": "merry-little-batman-2023",
+   "title": "Merry Little Batman",
+   "year": 2023,
+   "type": "movie",
+   "genres": [
+    "animated",
+    "family",
+    "kids"
+   ],
+   "runtimeMinutes": 91,
+   "description": "Batman's young son Damian is left home alone on Christmas Eve and has to defend Gotham from a gang of villains.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0KYDPP5NDJRGZNX6HAOY50I2F2"
+    }
+   ]
+  },
+  {
+   "id": "exmas-2023",
+   "title": "EXmas",
+   "year": 2023,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 93,
+   "description": "A man comes home early for Christmas and finds that his family has invited his ex-fiancée to stay for the holidays.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0LSRJ4A2OR0QNSCTDDMT15IZ1Z"
+    }
+   ]
+  },
+  {
+   "id": "holiday-inn-1942",
+   "title": "Holiday Inn",
+   "year": 1942,
+   "type": "movie",
+   "genres": [
+    "classic",
+    "musical",
+    "romance"
+   ],
+   "runtimeMinutes": 101,
+   "description": "Bing Crosby and Fred Astaire star as rivals in a musical about an inn that opens only on holidays. The film introduced 'White Christmas'.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0SKP193FZJGMMWM136MM9KF1HS"
+    }
+   ]
+  },
+  {
+   "id": "nothing-like-the-holidays-2008",
+   "title": "Nothing Like the Holidays",
+   "year": 2008,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "drama",
+    "family"
+   ],
+   "rating": "PG-13",
+   "runtimeMinutes": 96,
+   "description": "A Puerto Rican family in Chicago gathers for what may be their last Christmas together in the family home.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0JJGSVYTT0UCHZFJ0NBJCSPA1C"
+    }
+   ]
+  },
+  {
+   "id": "elf-buddy-s-musical-christmas-2014",
+   "title": "Elf: Buddy's Musical Christmas",
+   "year": 2014,
+   "type": "special",
+   "genres": [
+    "animated",
+    "musical",
+    "family"
+   ],
+   "runtimeMinutes": 42,
+   "description": "An animated stop-motion musical version of Elf, in which Buddy travels from the North Pole to New York to find his dad.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0H384JMN81E67OVDA7BO88XJNQ"
+    }
+   ]
+  },
+  {
+   "id": "rudolph-s-shiny-new-year-1976",
+   "title": "Rudolph's Shiny New Year",
+   "year": 1976,
+   "type": "special",
+   "genres": [
+    "animated",
+    "classic",
+    "kids"
+   ],
+   "runtimeMinutes": 50,
+   "description": "In this Rankin/Bass special, Rudolph searches through time for Happy, the missing Baby New Year, so the new year can begin.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0J7Y9VAOCD07GME9VAMDDH5WJF"
     }
    ]
   }

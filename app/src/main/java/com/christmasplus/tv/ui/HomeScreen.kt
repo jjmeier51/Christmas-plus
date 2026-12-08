@@ -1,6 +1,8 @@
 package com.christmasplus.tv.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -111,18 +113,24 @@ private fun TopBar(
     onSearch: () -> Unit,
     onSettings: () -> Unit,
 ) {
-    Row(
-        Modifier
-            .fillMaxWidth()
-            .padding(start = 48.dp, end = 48.dp, top = 28.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Column {
+    Column(Modifier.fillMaxWidth().padding(top = 24.dp)) {
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 48.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
             Logo()
-            Text(Shelves.countdown(), color = Holiday.Gold, fontSize = 15.sp)
+            Spacer(Modifier.weight(1f))
+            Text("🎄 " + Shelves.countdown(), color = Holiday.Gold, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
         }
-        Spacer(Modifier.width(36.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        Spacer(Modifier.height(12.dp))
+        // Scrolls sideways if the buttons don't fit; focus moves keep the focused one on screen.
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState())
+                .padding(horizontal = 48.dp, vertical = 6.dp),
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
             Section.entries.forEach { s ->
                 HolidayButton(
                     text = s.label,

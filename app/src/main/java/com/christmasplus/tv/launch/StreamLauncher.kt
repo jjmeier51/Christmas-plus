@@ -29,9 +29,17 @@ class StreamLauncher(private val context: Context) {
     private val pm: PackageManager get() = context.packageManager
 
     fun installedPackage(service: StreamingService): String? =
-        service.packages.firstOrNull { isInstalled(it) }
+        service.packages.firstOrNull { isPackageInstalled(it) }
 
     fun isInstalled(service: StreamingService): Boolean = installedPackage(service) != null
+
+    private fun isPackageInstalled(pkg: String): Boolean = try {
+        @Suppress("DEPRECATION")
+        pm.getPackageInfo(pkg, 0)
+        true
+    } catch (e: PackageManager.NameNotFoundException) {
+        false
+    }
 
     fun launch(source: Source): LaunchResult {
         val service = Services[source.service]
