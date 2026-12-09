@@ -38,6 +38,27 @@ The app isn't in the Amazon Appstore, so it's installed ("sideloaded") as an APK
 
 Each new build installs over the old one, and your settings and My List are kept.
 
+## Apple TV version
+
+The `appletv/` folder holds the same app for Apple TV (SwiftUI, tvOS 17 or newer). It reads the
+same `catalog.json`, so new titles show up on both. GitHub builds it on every change and saves
+screenshots from the Apple TV simulator (Actions → "Build Apple TV app").
+
+Apple doesn't allow installing apps from a link the way Fire TV does, so there are two ways in:
+
+- **From a Mac (free):** install Xcode and XcodeGen (`brew install xcodegen`), then run
+  `cd appletv && xcodegen && open ChristmasPlus.xcodeproj`. On the Apple TV, open
+  **Settings → Remotes and Devices → Remote App and Devices** so the Mac can pair with it, pick the
+  Apple TV as the run destination in Xcode, sign in with your Apple ID under *Signing &
+  Capabilities*, and press Run. With a free Apple ID the app stops opening after 7 days and needs
+  to be run from Xcode again; with a paid Apple Developer account it lasts a year.
+- **TestFlight (best for family, needs a paid Apple Developer account):** upload a build to App
+  Store Connect and invite family members by email. They install Apple's free **TestFlight** app
+  on their Apple TV, accept the invite, and get updates automatically. Each build lasts 90 days.
+
+Opening titles: the app tries each service's own link first, then its Apple TV app. Some apps
+only open to their home screen, in which case Christmas+ shows which title to search for.
+
 ## Updating the content
 
 The titles live in `app/src/main/assets/catalog.json`, which is generated from the research files
