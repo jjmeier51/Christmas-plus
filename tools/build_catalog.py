@@ -41,7 +41,7 @@ URL_RULES = {
     "youtube": r"^https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}$",
     "tubi": r"^https://tubitv\.com/(movies|series)/\d+",
     "pluto": r"^https://pluto\.tv/",
-    "hallmark": r"^https://",
+    "hallmark": r"^https://www\.hallmarkplus\.com/details/",
     "roku": r"^https://therokuchannel\.roku\.com/",
     "plex": r"^https://(watch|app)\.plex\.tv/",
 }

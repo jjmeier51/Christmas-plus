@@ -121,10 +121,10 @@ fun BrowseScreen(
                 )
             } else {
                 // Keep the focused row's cards just under the spotlight (label stays visible).
-                PivotScrolling(pivot = 34.dp) {
+                Box(Modifier.fillMaxWidth().weight(1f)) { PivotScrolling(pivot = 34.dp) {
                     LazyColumn(
                         state = listState,
-                        modifier = Modifier.fillMaxWidth().weight(1f),
+                        modifier = Modifier.fillMaxSize(),
                         contentPadding = PaddingValues(bottom = 140.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp),
                     ) {
@@ -142,7 +142,7 @@ fun BrowseScreen(
                             )
                         }
                     }
-                }
+                } }
             }
         }
     }

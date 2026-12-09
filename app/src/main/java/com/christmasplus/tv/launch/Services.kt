@@ -31,7 +31,7 @@ object Services {
         StreamingService("youtube", "YouTube", Color(0xFFFF0033), listOf("com.amazon.firetv.youtube", "com.google.android.youtube.tv", "com.google.android.youtube"), free = true),
         StreamingService("tubi", "Tubi", Color(0xFFFF5E1A), listOf("com.tubitv", "com.tubitv.ott"), free = true),
         StreamingService("pluto", "Pluto TV", Color(0xFFFFE01A), listOf("tv.pluto.android"), free = true),
-        StreamingService("hallmark", "Hallmark+", Color(0xFFB08D57), listOf("com.crownmedia.hallmarkplus")),
+        StreamingService("hallmark", "Hallmark+", Color(0xFFB08D57), listOf("com.feeln.androidapp", "com.feeln.android")),
         StreamingService("roku", "The Roku Channel", Color(0xFF6C3C97), listOf("com.roku.web.trc"), free = true),
         StreamingService("plex", "Plex", Color(0xFFE5A00D), listOf("com.plexapp.android"), free = true),
     )
