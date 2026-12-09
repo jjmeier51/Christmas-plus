@@ -30,9 +30,9 @@ The app isn't in the Amazon Appstore, so it's installed ("sideloaded") as an APK
    - Turn on **Apps from Unknown Sources** (or, on newer models, **Install unknown apps** →
      allow **Downloader**).
 2. Install the free **Downloader** app (by AFTVnews) from the Appstore.
-3. Open Downloader and enter this address:
-   `https://github.com/jjmeier51/Christmas-plus/releases/download/latest/ChristmasPlus.apk`
-   (this link works once the code is on the `main` branch, which publishes a release automatically.)
+3. Open Downloader and enter the code **2675612** (or the address
+   `https://github.com/jjmeier51/Christmas-plus/releases/download/latest/ChristmasPlus.apk`).
+   It always downloads the newest build from the `main` branch.
 4. Choose **Install**. Christmas+ then appears under **Your Apps & Channels**; you can move it to
    the front of the home row.
 

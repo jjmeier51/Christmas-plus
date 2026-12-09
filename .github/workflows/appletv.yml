@@ -1,0 +1,63 @@
+name: Build Apple TV app
+
+on:
+  push:
+    paths:
+      - "appletv/**"
+      - "app/src/main/assets/catalog.json"
+      - "app/src/main/res/font/**"
+      - ".github/workflows/appletv.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Xcode project
+        run: |
+          brew install xcodegen
+          cd appletv && xcodegen
+
+      - name: Build for the Apple TV simulator
+        run: |
+          cd appletv
+          xcodebuild -project ChristmasPlus.xcodeproj -scheme ChristmasPlus \
+            -sdk appletvsimulator -destination 'generic/platform=tvOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -n 80
+          test "${PIPESTATUS[0]}" -eq 0
+
+      # Runs the app in the simulator and takes a picture of each main screen.
+      - name: Take screenshots
+        continue-on-error: true
+        run: |
+          set -x
+          APP=appletv/build/Build/Products/Debug-appletvsimulator/ChristmasPlus.app
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          d = json.load(sys.stdin)["devices"]
+          tv = [x for k, v in d.items() if "tvOS" in k for x in v if "4K" in x["name"]]
+          print(tv[-1]["udid"])')
+          xcrun simctl boot "$UDID"
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" "$APP"
+          mkdir -p appletv-screenshots
+          shoot() {
+            name=$1; shift
+            xcrun simctl launch --terminate-running-process "$UDID" com.christmasplus.tv "$@"
+            sleep 14
+            xcrun simctl io "$UDID" screenshot "appletv-screenshots/$name.png"
+          }
+          shoot 1-home -tab home
+          shoot 2-tv-shows -tab shows
+          shoot 3-hallmark -tab hallmark
+          shoot 4-title-page -tab home -detail home-alone-1990
+          shoot 5-episode -tab shows -detail friends-s7e10
+          shoot 6-settings -tab settings
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: appletv-screenshots
+          path: appletv-screenshots/
