@@ -12,7 +12,8 @@ Each file in catalog/sources/ is a JSON list of entries like:
    "confidence": "high", "evidence": "where it was checked"}
 
 The same film found on several services (e.g. Disney+ and Hulu) is merged into one
-title with several sources. Titles listed in catalog/featured.txt get featured=true.
+title with several sources. Titles listed in catalog/featured.txt get featured=true;
+catalog/picks.txt sets pick=1, 2, 3... in the order listed (the "Your Picks" row).
 The catalog version is a timestamp, so the app knows a downloaded copy is newer.
 """
 import json
@@ -24,13 +25,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "catalog" / "sources"
 FEATURED = ROOT / "catalog" / "featured.txt"
+PICKS = ROOT / "catalog" / "picks.txt"
+ARTWORK = ROOT / "catalog" / "artwork.json"
 OUT = ROOT / "app" / "src" / "main" / "assets" / "catalog.json"
 
 URL_RULES = {
-    "netflix": r"^https://www\.netflix\.com/title/\d+$",
+    "netflix": r"^https://www\.netflix\.com/(title|watch)/\d+$",
     "prime": r"^https://(www\.amazon\.com/(dp|gp/video/detail)/[A-Z0-9]+|www\.primevideo\.com/detail/[^ ]+|app\.primevideo\.com/detail\?gti=[^ ]+)",
     "disney": r"^https://www\.disneyplus\.com/",
-    "hulu": r"^https://www\.hulu\.com/(movie|series)/",
+    "hulu": r"^https://www\.hulu\.com/(movie|series|watch)/",
     "max": r"^https://play\.(max|hbomax)\.com/",
     "peacock": r"^https://www\.peacocktv\.com/watch/asset/",
     "paramount": r"^https://www\.paramountplus\.com/",
@@ -38,8 +41,11 @@ URL_RULES = {
     "youtube": r"^https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}$",
     "tubi": r"^https://tubitv\.com/(movies|series)/\d+",
     "pluto": r"^https://pluto\.tv/",
+    "hallmark": r"^https://",
+    "roku": r"^https://therokuchannel\.roku\.com/",
+    "plex": r"^https://(watch|app)\.plex\.tv/",
 }
-TYPES = {"movie", "series", "special", "short", "music", "ambience", "channel"}
+TYPES = {"movie", "series", "special", "short", "music", "ambience", "channel", "episode"}
 GENRES = {"classic", "animated", "family", "comedy", "romance", "drama", "musical", "kids", "music", "ambience"}
 
 # Prefixes that differ between services for the same film.
@@ -55,6 +61,12 @@ def norm(title: str) -> str:
         if t.startswith(p):
             t = t[len(p):]
     return t
+
+
+def key_of(e) -> str:
+    if e.get("type") == "episode":
+        return f"{norm(e.get('show', ''))}|s{e.get('season')}e{e.get('episode')}"
+    return f"{norm(e['title'])}|{e.get('year')}"
 
 
 def slug(title: str, year) -> str:
@@ -83,7 +95,9 @@ def main() -> int:
                 elif not re.match(rule, s.get("url", "")):
                     errors.append(f"{where}: URL doesn't look like a {s['service']} link: {s.get('url')}")
 
-            key = (norm(e["title"]), e.get("year"))
+            if not e.get("sources"):
+                continue  # not streaming anywhere right now; kept in the source file for later
+            key = key_of(e)
             if key in merged:
                 m = merged[key]
                 known = {s["url"] for s in m["sources"]}
@@ -93,8 +107,11 @@ def main() -> int:
                     if m.get(f) is None and e.get(f) is not None:
                         m[f] = e[f]
             else:
+                ident = slug(e["title"], e.get("year"))
+                if e.get("type") == "episode":
+                    ident = slug(f"{e.get('show')} s{e.get('season')}e{e.get('episode')}", None)
                 merged[key] = {
-                    "id": slug(e["title"], e.get("year")),
+                    "id": ident,
                     "title": e["title"],
                     "year": e.get("year"),
                     "type": e["type"],
@@ -102,23 +119,42 @@ def main() -> int:
                     "rating": e.get("rating"),
                     "runtimeMinutes": e.get("runtimeMinutes"),
                     "description": e.get("description", ""),
-                    "sources": [{"service": s["service"], "url": s["url"]} for s in e.get("sources", [])],
+                    "sources": [
+                        {k: v for k, v in (("service", s["service"]), ("url", s["url"]), ("note", s.get("note"))) if v}
+                        for s in e.get("sources", [])
+                    ],
+                    "show": e.get("show"),
+                    "season": e.get("season"),
+                    "episode": e.get("episode"),
+                    "network": e.get("network"),
                 }
                 order.append(key)
 
     titles = [merged[k] for k in order]
+    # Keep the user's picks and episodes grouped by show in a stable order.
+    titles.sort(key=lambda t: (t.get("show") or "", t.get("season") or 0, t.get("episode") or 0) if t["type"] == "episode" else ("",))
     ids = {}
     for t in titles:
         if t["id"] in ids:
             errors.append(f"duplicate id {t['id']}")
         ids[t["id"]] = t
 
-    featured = [l.strip() for l in FEATURED.read_text().splitlines() if l.strip() and not l.startswith("#")] if FEATURED.exists() else []
-    for fid in featured:
-        if fid in ids:
-            ids[fid]["featured"] = True
-        else:
-            errors.append(f"featured.txt: no title with id {fid!r}")
+    def id_list(path):
+        return [l.strip() for l in path.read_text().splitlines() if l.strip() and not l.startswith("#")] if path.exists() else []
+
+    for flag, path in (("featured", FEATURED), ("pick", PICKS)):
+        for rank, fid in enumerate(id_list(path), start=1):
+            if fid in ids:
+                # featured is a flag; pick is the position in the user's own list
+                ids[fid][flag] = True if flag == "featured" else rank
+            else:
+                errors.append(f"{path.name}: no title with id {fid!r}")
+
+    art = json.loads(ARTWORK.read_text()) if ARTWORK.exists() else {}
+    for k in order:
+        img = art.get(f"{k[0]}|{k[1]}") if isinstance(k, tuple) else art.get(k)
+        if img:
+            merged[k]["image"] = img
 
     if errors:
         print("Problems found:\n  " + "\n  ".join(errors))

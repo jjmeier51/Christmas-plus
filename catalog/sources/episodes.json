@@ -1,0 +1,761 @@
+[
+ {
+  "title": "Xtreme Xmas",
+  "show": "Lizzie McGuire",
+  "season": 2,
+  "episode": 20,
+  "year": 2002,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 23,
+  "description": "Lizzie sets her heart on building the best float in the town's Christmas parade, but her helpers keep getting pulled away by a plumbing emergency at a retirement home.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-a5525471-bb5a-4367-b7a3-52a69dbfbad8",
+    "note": "Season 2, Episode 20"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia List of Lizzie McGuire episodes (S2E20, aired 2002-12-06) and Wikipedia's US Christmas TV episodes list; Disney+ US series page (entity-a5525471...) lists 'S2:E20 Xtreme Xmas' (Christmas parade float). Public page exposes no episode deep link (episode card id 8ccf78ee-e49a-4a1c-9734-9bfb9310a028 only canonicalizes to the series page), so series link used."
+ },
+ {
+  "title": "Heck of a Hanukkah",
+  "show": "Even Stevens",
+  "season": 1,
+  "episode": 15,
+  "year": 2000,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 23,
+  "description": "After Louis accidentally wrecks his family's Hanukkah, a ghostly ancestor shows him what the Stevens household would look like if he had never been born.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-3c3870e1-2b3b-4069-9f40-078529d833e4",
+    "note": "Season 1, Episode 15"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia List of Even Stevens episodes (S1E15, aired 2000-12-01); Disney+ US series page (entity-3c3870e1...) lists 'S1:E15 Heck of a Hanukkah'. No public episode-level link; series link used. Only holiday episode of the series."
+ },
+ {
+  "title": "The One with the Monkey",
+  "show": "Friends",
+  "season": 1,
+  "episode": 10,
+  "year": 1994,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "The gang vows to ring in New Year's Eve without dates, a pact that falls apart fast, while Ross adopts a capuchin monkey named Marcel.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 1, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id 021e3c0a-c705-469e-aa24-4c5e2212467b (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s1/.../021e3c0a-c705-469e-aa24-4c5e2212467b), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used. New Year's Eve/holiday-season episode."
+ },
+ {
+  "title": "The One with Phoebe's Dad",
+  "show": "Friends",
+  "season": 2,
+  "episode": 9,
+  "year": 1995,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Phoebe sets out to finally meet her father at Christmastime, while Monica's holiday party goes sideways as the gang tries to stay cool in a broken-thermostat heat wave.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 2, Episode 9"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id 4d7e544f-16fb-4a58-b582-935dd53bd04b (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s2/.../4d7e544f-16fb-4a58-b582-935dd53bd04b), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used."
+ },
+ {
+  "title": "The One Where Rachel Quits",
+  "show": "Friends",
+  "season": 3,
+  "episode": 10,
+  "year": 1996,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Rachel quits Central Perk to chase a real career, and Joey's seasonal job selling Christmas trees has Phoebe worried about the unsold trees.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 3, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id a6649ec0-fcc0-41bc-ad44-3f2bda8b2243 (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s3/.../a6649ec0-fcc0-41bc-ad44-3f2bda8b2243), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used."
+ },
+ {
+  "title": "The One with the Girl from Poughkeepsie",
+  "show": "Friends",
+  "season": 4,
+  "episode": 10,
+  "year": 1997,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "During the holidays, Ross juggles a long-distance romance, Chandler hunts for a date for Rachel, and Phoebe struggles to write a happy Christmas song.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 4, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id 02b8c9f9-7d65-429b-94a2-114f09bcc899 (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s4/.../02b8c9f9-7d65-429b-94a2-114f09bcc899), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used."
+ },
+ {
+  "title": "The One with the Inappropriate Sister",
+  "show": "Friends",
+  "season": 5,
+  "episode": 10,
+  "year": 1998,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Phoebe rings a bell collecting for charity outside at Christmastime, Rachel's date is a little too close with his sister, and a bored Ross meddles with Joey and Chandler.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 5, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id 8a9cd1f4-4a73-4e2b-8800-9a1b148732c2 (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s5/.../8a9cd1f4-4a73-4e2b-8800-9a1b148732c2), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used."
+ },
+ {
+  "title": "The One with All the Resolutions",
+  "show": "Friends",
+  "season": 5,
+  "episode": 11,
+  "year": 1999,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "On New Year's Eve the friends each make a resolution for the year ahead, and keeping them turns out to be harder than expected.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 5, Episode 11"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id 210b1bbd-2f52-43de-8523-39cf62a3ae59 (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s5/.../210b1bbd-2f52-43de-8523-39cf62a3ae59), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used. New Year's Eve episode (aired 1999-01-07)."
+ },
+ {
+  "title": "The One with the Routine",
+  "show": "Friends",
+  "season": 6,
+  "episode": 10,
+  "year": 1999,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Monica and Ross revive their goofy dance routine for a New Year's TV taping, while Joey angles for a midnight kiss with Janine and Rachel snoops for her Christmas presents.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 6, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id 8676cc7b-c366-45d4-9436-2d5539a027d6 (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s6/.../8676cc7b-c366-45d4-9436-2d5539a027d6), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used."
+ },
+ {
+  "title": "The One with the Holiday Armadillo",
+  "show": "Friends",
+  "season": 7,
+  "episode": 10,
+  "year": 2000,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "When no Santa suit is left to rent, Ross dresses as the 'Holiday Armadillo' to teach his son Ben about Hanukkah.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 7, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id 27896330-ae43-42bb-90ff-2e13cffb78cb (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s7/.../27896330-ae43-42bb-90ff-2e13cffb78cb), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used."
+ },
+ {
+  "title": "The One with Ross's Step Forward",
+  "show": "Friends",
+  "season": 8,
+  "episode": 11,
+  "year": 2001,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Ross's new girlfriend wants to send a holiday card with a photo of the two of them, forcing an awkward talk about where their relationship stands.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 8, Episode 11"
+   }
+  ],
+  "confidence": "medium",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id 6a75c197-821a-409d-a6e6-2579df58fa31 (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s8/.../6a75c197-821a-409d-a6e6-2579df58fa31), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used. Holiday element is a Christmas card subplot (HBO Max summary mentions Christmas cards); aired 2001-12-13 — borderline holiday episode."
+ },
+ {
+  "title": "The One with Christmas in Tulsa",
+  "show": "Friends",
+  "season": 9,
+  "episode": 10,
+  "year": 2002,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Chandler is stuck working in Tulsa over Christmas with an attractive co-worker, and Monica worries about what that means.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+    "note": "Season 9, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Episode listed on Wikipedia's US Christmas TV episodes list and on HBO Max's public Friends page (hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9, all 10 seasons, US window 2024-09-22 to 2029-12-31). HBO Max episode id 5f0d1ef5-03bc-4007-8995-0d98a7a4ba34 (public page www.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9/s9/.../5f0d1ef5-03bc-4007-8995-0d98a7a4ba34), but the player edit id needed for a play.hbomax.com/video/watch link is not public, so the series link is used."
+ },
+ {
+  "title": "The Red Dot",
+  "show": "Seinfeld",
+  "season": 3,
+  "episode": 12,
+  "year": 1991,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 23,
+  "description": "George gets Elaine's recovering-alcoholic boyfriend into trouble at the office Christmas party, and a cashmere sweater with a tiny flaw becomes a gift problem.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/70153373",
+    "note": "Season 3, Episode 12"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia US Christmas TV episodes list + episode article (S3E12, aired 1991-12-11; office Christmas party). Netflix US title 70153373 confirmed; Netflix's public title page only embeds the first 10 episodes of each season, so no episode id could be verified and the show link is used."
+ },
+ {
+  "title": "The Pick",
+  "show": "Seinfeld",
+  "season": 4,
+  "episode": 13,
+  "year": 1992,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 23,
+  "description": "Elaine's holiday card photo reveals more than she intended, and Jerry's girlfriend thinks she saw him doing something unseemly in his car.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/70153373",
+    "note": "Season 4, Episode 12 (Netflix numbering; originally S4E13)"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia US Christmas TV episodes list (S4E13, aired 1992-12-16; Christmas card plot). Netflix combines 'The Pitch'/'The Ticket' into one episode, so Netflix numbers this Season 4, Episode 12 (also listed so by What's on Netflix). Episode id not exposed on the public title page; show link used."
+ },
+ {
+  "title": "The Race",
+  "show": "Seinfeld",
+  "season": 6,
+  "episode": 10,
+  "year": 1994,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 24,
+  "description": "An old rival claims Jerry cheated in a high-school race, Elaine dates a communist, and Kramer takes a job as a department-store Santa.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/watch/80132927",
+    "note": "Season 6, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix's public US title page for Seinfeld (70153373) embeds Season 6 episode 10 'The Race' with videoId 80132927 (runtime 1439s). Listed as a Christmas episode (Kramer as Santa) on Wikipedia's US Christmas TV episodes list."
+ },
+ {
+  "title": "The Strike",
+  "show": "Seinfeld",
+  "season": 9,
+  "episode": 10,
+  "year": 1997,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 23,
+  "description": "Frank Costanza revives Festivus, his homemade alternative to Christmas, and George invents a fake charity to dodge buying gifts.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/watch/80133024",
+    "note": "Season 9, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Netflix's public US title page for Seinfeld (70153373) embeds Season 9 episode 10 'The Strike' with videoId 80133024 and synopsis mentioning Festivus. Wikipedia lists it as a Christmas episode (aired 1997-12-18)."
+ },
+ {
+  "title": "The Miracle Song",
+  "show": "Desperate Housewives",
+  "season": 3,
+  "episode": 10,
+  "year": 2006,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 43,
+  "description": "Wisteria Lane gathers for its annual holiday block party, where Gabrielle takes an interest in a new man and a neighbor's arrival as Santa causes an awkward stir.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/watch/a488c787-9bb8-4683-b2a3-f24fca43b956",
+    "note": "Season 3, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Hulu public series page hulu.com/series/desperate-housewives-38846006-4365-4005-9ec2-64b910b5d683 embeds this episode id with season/episode number and description; logged-out /watch/<id> redirects to that series page. Wikipedia's US Christmas TV episodes list includes it (holiday block party)."
+ },
+ {
+  "title": "Boom Crunch",
+  "show": "Desperate Housewives",
+  "season": 6,
+  "episode": 10,
+  "year": 2009,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 43,
+  "description": "Wisteria Lane gathers for its Christmas celebration while tensions between neighbors simmer and Susan tries to help a struggling Katherine.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/watch/32401685-15d7-403c-99fd-cf88709fd986",
+    "note": "Season 6, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Hulu public series page hulu.com/series/desperate-housewives-38846006-4365-4005-9ec2-64b910b5d683 embeds this episode id with season/episode number and description; logged-out /watch/<id> redirects to that series page. Wikipedia's US Christmas TV episodes list includes it (Christmas-set episode)."
+ },
+ {
+  "title": "The Limo",
+  "show": "How I Met Your Mother",
+  "season": 1,
+  "episode": 11,
+  "year": 2005,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Ted rents a limo to hit five parties on New Year's Eve, determined to make it the best night of the year.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/watch/6c7702d4-8b1a-43ee-9d46-be8c685aa154",
+    "note": "Season 1, Episode 11"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Hulu public series page hulu.com/series/how-i-met-your-mother-bc68ac79-3ace-4427-9ec0-5ee6f314d194 embeds this episode id with season/episode number and description; logged-out /watch/<id> verified to redirect to the HIMYM series page. New Year's Eve episode."
+ },
+ {
+  "title": "How Lily Stole Christmas",
+  "show": "How I Met Your Mother",
+  "season": 2,
+  "episode": 11,
+  "year": 2006,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Lily learns of an old insult Ted made about her and responds by taking down his Christmas decorations, putting the gang's holiday at risk.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/watch/e883a0a3-c188-4f63-bd96-4252cccb754f",
+    "note": "Season 2, Episode 11"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Hulu public series page hulu.com/series/how-i-met-your-mother-bc68ac79-3ace-4427-9ec0-5ee6f314d194 embeds this episode id with season/episode number and description; logged-out /watch/<id> verified to redirect to the HIMYM series page. Wikipedia US Christmas TV episodes list."
+ },
+ {
+  "title": "Little Minnesota",
+  "show": "How I Met Your Mother",
+  "season": 4,
+  "episode": 11,
+  "year": 2008,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Ted's younger sister visits New York at Christmastime and Ted tries to keep her away from Barney, while Marshall misses his family's Minnesota holiday.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/watch/d7e6b573-68b2-428b-b276-a107cb1e14c3",
+    "note": "Season 4, Episode 11"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Hulu public series page hulu.com/series/how-i-met-your-mother-bc68ac79-3ace-4427-9ec0-5ee6f314d194 embeds this episode id with season/episode number and description; logged-out /watch/<id> verified to redirect to the HIMYM series page. Wikipedia US Christmas TV episodes list (aired 2008-12-15; Hulu shows a wrong 2012 date)."
+ },
+ {
+  "title": "False Positive",
+  "show": "How I Met Your Mother",
+  "season": 6,
+  "episode": 12,
+  "year": 2010,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "A possible pregnancy announcement inspires Robin and Barney to vow to become better people during the holiday season.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/watch/58ad185f-8900-4302-b667-beb557c41b25",
+    "note": "Season 6, Episode 12"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Hulu public series page hulu.com/series/how-i-met-your-mother-bc68ac79-3ace-4427-9ec0-5ee6f314d194 embeds this episode id with season/episode number and description; logged-out /watch/<id> verified to redirect to the HIMYM series page. Wikipedia US Christmas TV episodes list (aired 2010-12-13)."
+ },
+ {
+  "title": "Symphony of Illumination",
+  "show": "How I Met Your Mother",
+  "season": 7,
+  "episode": 12,
+  "year": 2011,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Robin receives unexpected news and keeps it from the gang, while Marshall goes overboard on holiday lights.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/watch/abcc7256-2100-4db6-a7f6-4d71c71a0fdb",
+    "note": "Season 7, Episode 12"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Hulu public series page hulu.com/series/how-i-met-your-mother-bc68ac79-3ace-4427-9ec0-5ee6f314d194 embeds this episode id with season/episode number and description; logged-out /watch/<id> verified to redirect to the HIMYM series page. Wikipedia US Christmas TV episodes list (aired 2011-12-05)."
+ },
+ {
+  "title": "Tailgate",
+  "show": "How I Met Your Mother",
+  "season": 7,
+  "episode": 13,
+  "year": 2012,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 22,
+  "description": "Marshall keeps up a tailgating tradition at his father's grave and tells him about the gang's eventful New Year's Eve.",
+  "sources": [
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/watch/f6282fd1-6d5a-43fd-8d7b-159b34450591",
+    "note": "Season 7, Episode 13"
+   }
+  ],
+  "confidence": "medium",
+  "evidence": "Hulu public series page hulu.com/series/how-i-met-your-mother-bc68ac79-3ace-4427-9ec0-5ee6f314d194 embeds this episode id with season/episode number and description; logged-out /watch/<id> verified to redirect to the HIMYM series page. New Year's Eve episode (Hulu description mentions NYE); aired 2012-01-02."
+ },
+ {
+  "title": "Christmas Party",
+  "show": "The Office",
+  "season": 2,
+  "episode": 10,
+  "year": 2005,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 21,
+  "description": "Michael's Secret Santa turns into a cutthroat Yankee Swap, and Jim's carefully chosen gift for Pam ends up in the wrong hands.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/2/episodes/christmas-party-episode-10/50d8218a-46f0-30c9-88d9-1cf11222b1ad",
+    "note": "Season 2, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock public page peacocktv.com/stream-tv/the-office embeds this episode (ASSET/EPISODE slug, season/episode number, TV14, duration); URL built as /watch/asset + slug, same form as the verified S2E10 link. Wikipedia US Christmas TV episodes list includes it."
+ },
+ {
+  "title": "A Benihana Christmas (Part 1)",
+  "show": "The Office",
+  "season": 3,
+  "episode": 10,
+  "year": 2006,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 21,
+  "description": "Heartbroken after a breakup, Michael is cheered up by a trip to Benihana while the office splits into rival Christmas parties.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/3/episodes/a-benihana-christmas-part-1-episode-10/842e3772-b01b-303c-9843-4a15930419b8",
+    "note": "Season 3, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock public page peacocktv.com/stream-tv/the-office embeds this episode (ASSET/EPISODE slug, season/episode number, TV14, duration); URL built as /watch/asset + slug, same form as the verified S2E10 link. Wikipedia US Christmas TV episodes list includes it."
+ },
+ {
+  "title": "A Benihana Christmas (Part 2)",
+  "show": "The Office",
+  "season": 3,
+  "episode": 11,
+  "year": 2006,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 21,
+  "description": "Karen and Pam's karaoke party competes with Angela's strict Christmas celebration as Michael brings guests back from Benihana.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/3/episodes/a-benihana-christmas-part-2-episode-11/ed6025de-b9e6-3e4d-b131-5edbd86ca780",
+    "note": "Season 3, Episode 11"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock public page peacocktv.com/stream-tv/the-office embeds this episode (ASSET/EPISODE slug, season/episode number, TV14, duration); URL built as /watch/asset + slug, same form as the verified S2E10 link. Wikipedia US Christmas TV episodes list includes it."
+ },
+ {
+  "title": "Moroccan Christmas",
+  "show": "The Office",
+  "season": 5,
+  "episode": 11,
+  "year": 2008,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 21,
+  "description": "Phyllis's Moroccan-themed Christmas party goes off the rails, and Dwight corners the market on the season's must-have doll.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/5/episodes/moroccan-christmas-episode-11/e836da65-1106-3593-84e2-7cf49a913c0a",
+    "note": "Season 5, Episode 11"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock public page peacocktv.com/stream-tv/the-office embeds this episode (ASSET/EPISODE slug, season/episode number, TV14, duration); URL built as /watch/asset + slug, same form as the verified S2E10 link. Wikipedia US Christmas TV episodes list includes it."
+ },
+ {
+  "title": "Secret Santa",
+  "show": "The Office",
+  "season": 6,
+  "episode": 13,
+  "year": 2009,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 22,
+  "description": "Michael and Phyllis both want to be Santa at the office party, and Andy's escalating twelve-days-of-Christmas gifts for Erin get out of hand.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/6/episodes/secret-santa-episode-13/b6808016-9702-346d-b9f9-d88a30a8fa41",
+    "note": "Season 6, Episode 13"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock public page peacocktv.com/stream-tv/the-office embeds this episode (ASSET/EPISODE slug, season/episode number, TV14, duration); URL built as /watch/asset + slug, same form as the verified S2E10 link. Wikipedia US Christmas TV episodes list includes it."
+ },
+ {
+  "title": "Classy Christmas (Part 1)",
+  "show": "The Office",
+  "season": 7,
+  "episode": 11,
+  "year": 2010,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 22,
+  "description": "Michael postpones the office Christmas party so Holly can attend, while Jim and Dwight's snowball fight escalates.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/7/episodes/classy-christmas-part-1-episode-11/a971ef84-fc48-31f6-a97a-fb1b8757d9e1",
+    "note": "Season 7, Episode 11"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock public page peacocktv.com/stream-tv/the-office embeds this episode (ASSET/EPISODE slug, season/episode number, TV14, duration); URL built as /watch/asset + slug, same form as the verified S2E10 link. Wikipedia US Christmas TV episodes list includes it."
+ },
+ {
+  "title": "Classy Christmas (Part 2)",
+  "show": "The Office",
+  "season": 7,
+  "episode": 12,
+  "year": 2010,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 22,
+  "description": "The classy Christmas party finally happens, Holly gets a surprise visitor, and Oscar learns something about Angela's boyfriend.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/7/episodes/classy-christmas-part-2-episode-12/d86e3540-2137-33ce-9ef3-076e00e7a351",
+    "note": "Season 7, Episode 12"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock public page peacocktv.com/stream-tv/the-office embeds this episode (ASSET/EPISODE slug, season/episode number, TV14, duration); URL built as /watch/asset + slug, same form as the verified S2E10 link. Wikipedia US Christmas TV episodes list includes it."
+ },
+ {
+  "title": "Christmas Wishes",
+  "show": "The Office",
+  "season": 8,
+  "episode": 10,
+  "year": 2011,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 22,
+  "description": "Andy wants everyone to have a happy Christmas, but Erin's jealousy of his new girlfriend and Robert's meddling make that difficult.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/8/episodes/christmas-wishes-episode-10/b431b130-1b5b-301e-9cb6-15b0b4dcd4fc",
+    "note": "Season 8, Episode 10"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock public page peacocktv.com/stream-tv/the-office embeds this episode (ASSET/EPISODE slug, season/episode number, TV14, duration); URL built as /watch/asset + slug, same form as the verified S2E10 link. Wikipedia US Christmas TV episodes list includes it."
+ },
+ {
+  "title": "Dwight Christmas",
+  "show": "The Office",
+  "season": 9,
+  "episode": 9,
+  "year": 2012,
+  "type": "episode",
+  "genres": [
+   "comedy"
+  ],
+  "rating": "TV-14",
+  "runtimeMinutes": 22,
+  "description": "When nobody plans a party, Dwight throws a traditional Pennsylvania Dutch Christmas complete with the fearsome Belsnickel.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/9/episodes/dwight-christmas-episode-9/52dfa30e-e805-3228-a252-3f24b465da8c",
+    "note": "Season 9, Episode 9"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock public page peacocktv.com/stream-tv/the-office embeds this episode (ASSET/EPISODE slug, season/episode number, TV14, duration); URL built as /watch/asset + slug, same form as the verified S2E10 link. Wikipedia US Christmas TV episodes list includes it."
+ }
+]

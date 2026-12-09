@@ -18,11 +18,11 @@ private class Flake(rnd: Random) {
     val x0 = rnd.nextFloat()
     val y0 = rnd.nextFloat() * 1.1f
     val speed = 0.025f + rnd.nextFloat() * 0.05f      // screen heights per second
-    val radius = 1.2f + rnd.nextFloat() * 2.8f        // dp
+    val radius = 1f + rnd.nextFloat() * 2.2f        // dp
     val sway = 0.004f + rnd.nextFloat() * 0.012f
     val swayFreq = 0.4f + rnd.nextFloat() * 0.9f
     val phase = rnd.nextFloat() * 6.28f
-    val alpha = 0.25f + rnd.nextFloat() * 0.55f
+    val alpha = 0.12f + rnd.nextFloat() * 0.33f
 }
 
 /**
@@ -30,7 +30,7 @@ private class Flake(rnd: Random) {
  * so it stays light enough for a Fire TV Stick. [animate] = false draws still snow (screenshots).
  */
 @Composable
-fun Snowfall(modifier: Modifier = Modifier, flakeCount: Int = 60, animate: Boolean = true) {
+fun Snowfall(modifier: Modifier = Modifier, flakeCount: Int = 40, animate: Boolean = true) {
     val flakes = remember { val r = Random(25); List(flakeCount) { Flake(r) } }
     var time by remember { mutableFloatStateOf(3f) }
     if (animate) LaunchedEffect(Unit) {

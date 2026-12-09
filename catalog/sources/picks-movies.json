@@ -1,0 +1,453 @@
+[
+ {
+  "title": "Elf",
+  "year": 2003,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 97,
+  "description": "Buddy, a human raised among Santa's elves at the North Pole, heads to New York City to find his real father and spread some Christmas cheer.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/movie/2d36a447-3586-40ab-a584-8309ef05dd38"
+   },
+   {
+    "service": "prime",
+    "url": "https://www.primevideo.com/detail/0LUSPO7CRMNGACJONCVX0A6PD0"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/elf-34fdd2c6-dd92-4440-ae64-4c820e476978"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "HBO Max: US page loads ('Watch Elf | HBO Max'), offering window 2026-11-01 to 2027-01-01, JustWatch agrees. Prime: primevideo.com detail page offer reads 'Subscribe to Prime or HBO Max' (included with Prime), JustWatch lists amazonprime. Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv) and Elf is in Hulu's holidays hub (JustWatch does not list Hulu, so Hulu is the least certain of the three). No Disney+ catalog page."
+ },
+ {
+  "title": "Elf: Buddy's Musical Christmas",
+  "year": 2014,
+  "type": "special",
+  "genres": [
+   "animated",
+   "musical",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 42,
+  "description": "A stop-motion animated musical retelling of Elf, made for TV, following Buddy from the North Pole to New York in search of his dad.",
+  "sources": [
+   {
+    "service": "prime",
+    "url": "https://www.primevideo.com/detail/0H384JMN81E67OVDA7BO88XJNQ"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Prime: primevideo.com detail page fetched 2026-12-09, offer reads 'Join Prime' (included with Prime); JustWatch US lists only Prime/Prime with ads."
+ },
+ {
+  "title": "The Santa Clause",
+  "year": 1994,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 98,
+  "description": "When divorced dad Scott Calvin accidentally causes Santa's fall on Christmas Eve, he puts on the suit and finds he has contractually become the new Santa Claus.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-1216f88d-738f-4ead-b582-87dabb566373"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ US entity page fetched 2026-12-09 (real title page with metadata; non-catalog ids return a generic shell); listed by JustWatch US and TV Guide/Hulu guide as on Disney+. Not on Hulu (Hulu URL redirects to /live-tv). Prime Video is rent/buy only."
+ },
+ {
+  "title": "The Santa Clause 2",
+  "year": 2002,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 106,
+  "description": "Scott Calvin learns he must find a wife before next Christmas Eve or stop being Santa, while a toy stand-in runs the North Pole like a tyrant.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-13c48bb9-fa21-4c31-bba9-cb452536624f"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/the-santa-clause-2-13c48bb9-fa21-4c31-bba9-cb452536624f"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ US entity page fetched 2026-12-09 (real title page with metadata; non-catalog ids return a generic shell); listed by JustWatch US and TV Guide/Hulu guide as on Disney+. Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv); also in Hulu holidays hub and JustWatch."
+ },
+ {
+  "title": "The Santa Clause 3: The Escape Clause",
+  "year": 2006,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "G",
+  "runtimeMinutes": 95,
+  "description": "With a baby on the way and the in-laws visiting the North Pole, Santa has to stop Jack Frost from taking over Christmas.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-7f3ad8b7-769d-4a74-aa9b-a1c87bb38a1f"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/the-santa-clause-3-the-escape-clause-7f3ad8b7-769d-4a74-aa9b-a1c87bb38a1f"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ US entity page fetched 2026-12-09 (real title page with metadata; non-catalog ids return a generic shell); listed by JustWatch US and TV Guide/Hulu guide as on Disney+. Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv); JustWatch lists Hulu."
+ },
+ {
+  "title": "The Santa Clauses",
+  "year": 2022,
+  "type": "series",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": null,
+  "description": "Disney+ series in which an aging Scott Calvin, losing his Santa powers, searches for a successor to take over Christmas.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-0ccbf639-d816-46ab-84a1-febea81cd203"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ US entity page fetched 2026-12-09 (real title page with metadata; non-catalog ids return a generic shell); listed by JustWatch US and TV Guide/Hulu guide as on Disney+ (2 seasons). Hulu series URL returns 404; JustWatch lists Disney+ only."
+ },
+ {
+  "title": "How the Grinch Stole Christmas!",
+  "year": 1966,
+  "type": "special",
+  "genres": [
+   "classic",
+   "animated",
+   "kids"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 26,
+  "description": "Chuck Jones's original half-hour cartoon, narrated by Boris Karloff, in which the Grinch disguises himself as Santa to steal Christmas from Whoville.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/how-the-grinch-stole-christmas/2d5a8a3f-4698-319b-9c10-3a6c5424d922"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock: asset id is in Peacock's own US sitemap; Peacock watch-online page loads; JustWatch lists Peacock with the same id; Prime Video offers it only via a Peacock Premium Plus channel trial (not included with Prime)."
+ },
+ {
+  "title": "How the Grinch Stole Christmas",
+  "year": 2000,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 104,
+  "description": "Ron Howard's live-action version with Jim Carrey as the green grump who sets out to ruin Whoville's over-the-top Christmas.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/dr.-seuss-how-the-grinch-stole-christmas/d173eef1-c9f8-3246-82d4-e74d69265a3c"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock: asset id is in Peacock's US sitemap; Peacock's title page says 'Available Now on Peacock'; JustWatch lists Peacock with the same id; Prime offers it only via a Peacock channel trial or rent/buy."
+ },
+ {
+  "title": "Dr. Seuss' The Grinch",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "animated",
+   "family",
+   "comedy"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 86,
+  "description": "Illumination's animated take on the Seuss story: a grouchy loner on Mount Crumpit plots to steal Christmas until Cindy-Lou Who changes his heart.",
+  "sources": [
+   {
+    "service": "netflix",
+    "url": "https://www.netflix.com/title/80996790"
+   },
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/dr.-seuss-the-grinch/d80c79b0-0934-3e01-9d82-ffea0da42311"
+   }
+  ],
+  "confidence": "medium",
+  "evidence": "Netflix: title 80996790 resolves on Netflix US and is in What's on Netflix's US Christmas list (Dec 2026); JustWatch lists Netflix (high confidence). Peacock: Peacock's own title page (/stream-movies/dr-seuss-the-grinch-2018) says 'Available Now on Peacock', but the asset is not in Peacock's sitemap, JustWatch does not list Peacock, and Prime has no Peacock-channel offer for it, so the Peacock link is the uncertain one. Prime Video is rent/buy only."
+ },
+ {
+  "title": "Home Alone",
+  "year": 1990,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 104,
+  "description": "Eight-year-old Kevin is accidentally left behind when his family flies to Paris for Christmas and booby-traps the house against two bumbling burglars.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ US entity page fetched 2026-12-09 (real title page with metadata; non-catalog ids return a generic shell); listed by JustWatch US and TV Guide/Hulu guide as on Disney+. Not on Hulu right now (Hulu URL redirects to /live-tv). Prime Video is rent/buy only."
+ },
+ {
+  "title": "Home Alone 2: Lost in New York",
+  "year": 1992,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 121,
+  "description": "Kevin boards the wrong flight at Christmastime, ends up alone in New York City and runs into the same two crooks again.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-86cd0f62-cec4-4426-9e35-9f8263a550a6"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/home-alone-2-lost-in-new-york-86cd0f62-cec4-4426-9e35-9f8263a550a6"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ US entity page fetched 2026-12-09 (real title page with metadata; non-catalog ids return a generic shell); listed by JustWatch US and TV Guide/Hulu guide as on Disney+. Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv); also in Hulu holidays hub and JustWatch."
+ },
+ {
+  "title": "Home Alone 3",
+  "year": 1997,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 103,
+  "description": "Home sick with chickenpox, eight-year-old Alex defends his house from international spies hunting a stolen microchip hidden in a toy car.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-beacfe9b-79fb-495e-8860-b1ed3f4f56fe"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/home-alone-3-beacfe9b-79fb-495e-8860-b1ed3f4f56fe"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ US entity page fetched 2026-12-09 (real title page) and in Disney+ holiday collection; TV Guide and Hulu's guide list all six films on Disney+ (JustWatch lists Hulu only). Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv)."
+ },
+ {
+  "title": "Home Alone 4",
+  "year": 2002,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 84,
+  "description": "In this TV movie, Kevin spends Christmas at his dad's high-tech mansion and has to fend off Marv and his new partner once again.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-bee227b3-18f7-4fdf-be71-bb3e98237435"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/home-alone-4-bee227b3-18f7-4fdf-be71-bb3e98237435"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ US entity page fetched 2026-12-09 (real title page) and in Disney+ holiday collection; TV Guide and Hulu's guide list it on Disney+. Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv); JustWatch lists Hulu. Prime only via AMC+ channel trial or rent/buy."
+ },
+ {
+  "title": "Home Alone: The Holiday Heist",
+  "year": 2012,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 91,
+  "description": "After moving to Maine, young Finn is left home alone over the holidays and must outwit a trio of thieves searching the house for a hidden painting.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-3ccfc6cf-9583-4996-a4a0-92d395fed909"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/home-alone-the-holiday-heist-3ccfc6cf-9583-4996-a4a0-92d395fed909"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ US entity page fetched 2026-12-09 (real title page) and in Disney+ holiday collection; TV Guide and Hulu's guide list it on Disney+. Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv); JustWatch lists Hulu. Prime Video is rent/buy only."
+ },
+ {
+  "title": "Home Sweet Home Alone",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 97,
+  "description": "A Disney+ reboot in which a boy accidentally left home for the holidays defends the house from a couple trying to recover a valuable heirloom.",
+  "sources": [
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-086c64f7-e241-4faf-bef8-a71854f10b3c"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/home-sweet-home-alone-086c64f7-e241-4faf-bef8-a71854f10b3c"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Disney+ original; US entity page fetched 2026-12-09. Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv); JustWatch lists Hulu."
+ },
+ {
+  "title": "A Christmas Story",
+  "year": 1983,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 93,
+  "description": "In 1940s Indiana, young Ralphie will do anything to get a Red Ryder BB gun for Christmas, despite everyone warning he'll shoot his eye out.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/movie/9b260ac6-ea89-453d-ac06-9a7c688763ef"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/a-christmas-story-201b6de7-50c8-46d9-9e2a-d732d9100778"
+   },
+   {
+    "service": "disney",
+    "url": "https://www.disneyplus.com/browse/entity-201b6de7-50c8-46d9-9e2a-d732d9100778"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "HBO Max: US page in HBO Max sitemap, offering window 2026-11-01 to 2027-01-01, JustWatch agrees. Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv); in Hulu holidays hub; JustWatch lists Hulu. Disney+: real US entity page fetched 2026-12-09 and in Disney+ holiday collection, but JustWatch does not list Disney+, so the Disney+ link is less certain than the other two. Prime: HBO Max channel or rent/buy only."
+ },
+ {
+  "title": "A Christmas Story 2",
+  "year": 2012,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 85,
+  "description": "A direct-to-video sequel in which a teenage Ralphie wrecks a car he wanted for Christmas and has to scramble to pay for the damage.",
+  "sources": [],
+  "confidence": "high",
+  "evidence": "Not included on any of the 14 checked services. JustWatch US lists only AMC+ (incl. AMC+ channels on Prime/Apple/Roku) and Philo; Prime Video detail page reads 'Free trial of AMC+, rent, or buy' (checked 2026-12-09)."
+ },
+ {
+  "title": "A Christmas Story Christmas",
+  "year": 2022,
+  "type": "movie",
+  "genres": [
+   "comedy",
+   "family"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 102,
+  "description": "A grown-up Ralphie brings his own family back to his childhood home on Cleveland Street to give his kids a memorable Christmas.",
+  "sources": [
+   {
+    "service": "max",
+    "url": "https://play.hbomax.com/movie/4b7839b1-4ff5-4d69-8fee-b0f6798abf89"
+   },
+   {
+    "service": "hulu",
+    "url": "https://www.hulu.com/movie/a-christmas-story-christmas-766587a3-1824-4b06-9d46-c6194131fad5"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "HBO Max: US page in sitemap, offering window 2023-11-06 to 2032-11-17; JustWatch agrees. Hulu: Hulu US title page fetched 2026-12-09 returns the title (titles not on Hulu redirect to /live-tv); in Hulu holidays hub (JustWatch does not list Hulu). No Disney+ catalog page. Prime: subscription channel (HBO Max) or buy only."
+ },
+ {
+  "title": "It's a Wonderful Life",
+  "year": 1946,
+  "type": "movie",
+  "genres": [
+   "classic",
+   "drama"
+  ],
+  "rating": "PG",
+  "runtimeMinutes": 130,
+  "description": "On Christmas Eve, a guardian angel shows despairing George Bailey what his hometown of Bedford Falls would have been like if he had never been born.",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/its-a-wonderful-life/e42835e4-2706-315a-9e5f-7ed82a64fee1"
+   },
+   {
+    "service": "paramount",
+    "url": "https://www.paramountplus.com/movies/video/ALVE01M4RCBX0EE61VP6RT7WD3789M/"
+   },
+   {
+    "service": "prime",
+    "url": "https://www.primevideo.com/detail/0OZLMYJ9TMEW24CCPHL5L2KY9V"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/its-a-wonderful-life-1946"
+   },
+   {
+    "service": "roku",
+    "url": "https://therokuchannel.roku.com/details/666b3fb306d255b8940ce6c3b16211aa/its-a-wonderful-life"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Peacock: asset id in Peacock's US sitemap, watch-online page loads, JustWatch lists Peacock with same id, and Prime offers it via a Peacock channel. Paramount+: title page loads ('It's A Wonderful Life - Watch Full Movie on Paramount Plus'); JustWatch lists Paramount+. Prime: B&W version detail page reads 'Join Prime' (included); a colorized version (0HGXAKPX8KHF5RQLL754K90KAC) reads 'Subscribe to Prime or Paramount+'. Plex: watch.plex.tv page shows 'Watch Free' (1h46m - a shorter cut). Roku Channel: id from JustWatch (free with ads); URL redirects to app.roku.com, which is a client-rendered page I could not read, so medium certainty. Roku community users report the Roku/Plex/Pluto version has replaced music. Pluto not linked (no verified URL)."
+ }
+]

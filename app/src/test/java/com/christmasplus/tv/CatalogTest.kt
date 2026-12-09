@@ -37,6 +37,21 @@ class CatalogTest {
         assertTrue(catalog.titles.any { it.featured })
     }
 
+    @Test fun picksComeFirstInOrder() {
+        val first = Shelves.build(Section.Home, catalog.titles, emptySet(), emptySet()).first()
+        assertEquals("picks", first.key)
+        assertEquals("elf-2003", first.titles.first().id)
+        assertEquals(first.titles.map { it.pick }, first.titles.map { it.pick }.sorted())
+    }
+
+    @Test fun everyRequestedShowHasEpisodes() {
+        val shows = catalog.titles.filter { it.isEpisode }.mapNotNull { it.show }.toSet()
+        listOf("Friends", "Seinfeld", "The Office", "How I Met Your Mother", "Desperate Housewives", "Lizzie McGuire", "Even Stevens")
+            .forEach { assertTrue("no episodes for $it", it in shows) }
+        val tv = Shelves.build(Section.Shows, catalog.titles, emptySet(), emptySet())
+        assertTrue(tv.any { it.label.startsWith("Friends") })
+    }
+
     @Test fun searchFindsByTitle() {
         val results = Shelves.search(catalog.titles, "grinch")
         assertTrue(results.isNotEmpty())

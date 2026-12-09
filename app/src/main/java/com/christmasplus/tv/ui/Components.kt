@@ -1,7 +1,10 @@
 package com.christmasplus.tv.ui
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
+import androidx.compose.foundation.gestures.BringIntoViewSpec
+import androidx.compose.foundation.gestures.LocalBringIntoViewSpec
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -16,9 +19,9 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -33,12 +36,17 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.focusRestorer
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.tv.material3.Border
@@ -47,8 +55,9 @@ import androidx.tv.material3.MaterialTheme
 import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
 import coil.compose.AsyncImage
+import coil.request.ImageRequest
+import androidx.compose.ui.platform.LocalContext
 import com.christmasplus.tv.data.Title
-import com.christmasplus.tv.launch.Services
 import kotlin.math.abs
 
 /**
@@ -75,100 +84,128 @@ fun Modifier.restoreFocus(key: String): Modifier {
     return this.focusRequester(fr)
 }
 
-val CardWidth = 240.dp
-val CardHeight = 135.dp
+/**
+ * Keeps the focused item at a fixed spot instead of scrolling the minimum amount, the way
+ * TV apps do: rows snap so the focused row sits under the spotlight, cards keep to the left.
+ */
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+fun PivotScrolling(pivot: Dp, content: @Composable () -> Unit) {
+    val px = with(LocalDensity.current) { pivot.toPx() }
+    val spec = remember(px) {
+        object : BringIntoViewSpec {
+            override fun calculateScrollDistance(offset: Float, size: Float, containerSize: Float): Float =
+                offset - px
+        }
+    }
+    CompositionLocalProvider(LocalBringIntoViewSpec provides spec, content = content)
+}
 
-private val ornaments = listOf("❄", "★", "✦", "❅", "✧", "❆")
+val CardWidth = 216.dp
+val CardHeight = 122.dp
+const val RailCollapsed = 76
+
+private val ornaments = listOf("❄", "✦", "❅", "✧", "❆")
 
 fun paletteFor(title: Title): List<Color> =
     Holiday.cardPalettes[abs(title.id.hashCode()) % Holiday.cardPalettes.size]
 
-/** Artwork for a title: its thumbnail if it has one, otherwise a generated festive card. */
+/** CHRISTMAS+ wordmark in the display face. */
 @Composable
-fun TitleArt(title: Title, modifier: Modifier = Modifier, large: Boolean = false) {
+fun Wordmark(modifier: Modifier = Modifier, size: Int = 34) {
+    Text(
+        text = buildAnnotatedString {
+            withStyle(SpanStyle(color = Holiday.Crimson)) { append("CHRISTMAS") }
+            withStyle(SpanStyle(color = Holiday.Gold)) { append("+") }
+        },
+        fontFamily = Bebas,
+        fontSize = size.sp,
+        letterSpacing = 1.sp,
+        modifier = modifier,
+    )
+}
+
+/** Artwork for a title: its image if it has one, otherwise a designed title card. */
+@Composable
+fun TitleArt(title: Title, modifier: Modifier = Modifier, showTitle: Boolean = true, crossfade: Boolean = false) {
     val colors = paletteFor(title)
     Box(modifier.background(Brush.linearGradient(colors))) {
         val img = title.imageUrl
         if (img != null) {
             AsyncImage(
-                model = img,
+                model = ImageRequest.Builder(LocalContext.current).data(img).crossfade(crossfade).build(),
                 contentDescription = null,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.fillMaxSize(),
             )
-            Box(
-                Modifier.fillMaxSize().background(
-                    Brush.verticalGradient(0.45f to Color.Transparent, 1f to Color(0xE6000000))
-                )
-            )
         } else {
             Text(
                 text = ornaments[abs(title.id.hashCode() / 7) % ornaments.size],
-                fontSize = if (large) 220.sp else 96.sp,
+                fontSize = 120.sp,
                 color = Color.White,
-                modifier = Modifier
-                    .align(Alignment.TopEnd)
-                    .padding(end = if (large) 24.dp else 8.dp)
-                    .alpha(0.12f),
+                modifier = Modifier.align(Alignment.CenterEnd).padding(end = 6.dp).alpha(0.08f),
             )
-        }
-        if (!large) {
-            Column(
-                Modifier
-                    .align(Alignment.BottomStart)
-                    .padding(horizontal = 12.dp, vertical = 10.dp)
-            ) {
-                Text(
-                    text = title.title,
-                    style = MaterialTheme.typography.titleMedium.copy(
-                        fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold,
-                    ),
-                    color = Holiday.Snow,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis,
-                )
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    title.year?.let {
-                        Text("$it", fontSize = 12.sp, color = Holiday.Frost)
-                        Spacer(Modifier.width(8.dp))
+            if (showTitle) {
+                Column(Modifier.align(Alignment.BottomStart).padding(12.dp)) {
+                    title.kicker?.let {
+                        Text(it.uppercase(), style = MaterialTheme.typography.labelSmall, color = Holiday.Gold, maxLines = 1)
                     }
-                    title.sources.map { it.service }.distinct().take(4).forEach { key ->
-                        Box(
-                            Modifier
-                                .padding(end = 4.dp)
-                                .size(8.dp)
-                                .background(Services[key].color, CircleShape)
-                        )
-                    }
+                    Text(
+                        text = title.title.uppercase(),
+                        fontFamily = Bebas,
+                        fontSize = 30.sp,
+                        lineHeight = 28.sp,
+                        color = Holiday.Snow,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                    )
                 }
             }
         }
     }
 }
 
+/** A 16:9 card with the title underneath, like a streaming app row. */
 @Composable
 fun TitleCard(
     title: Title,
     onClick: () -> Unit,
     focusId: String,
     modifier: Modifier = Modifier,
+    onFocused: (Title) -> Unit = {},
 ) {
-    Surface(
-        onClick = onClick,
-        modifier = modifier
-            .size(CardWidth, CardHeight)
-            .restoreFocus(focusId),
-        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(10.dp)),
-        scale = ClickableSurfaceDefaults.scale(focusedScale = 1.08f),
-        border = ClickableSurfaceDefaults.border(
-            focusedBorder = Border(BorderStroke(3.dp, Holiday.Gold), shape = RoundedCornerShape(10.dp)),
-        ),
-        colors = ClickableSurfaceDefaults.colors(
-            containerColor = Holiday.Pine,
-            focusedContainerColor = Holiday.Pine,
-        ),
-    ) {
-        TitleArt(title, Modifier.fillMaxSize())
+    var focused by remember { mutableStateOf(false) }
+    Column(modifier.width(CardWidth)) {
+        Surface(
+            onClick = onClick,
+            modifier = Modifier
+                .size(CardWidth, CardHeight)
+                .restoreFocus(focusId)
+                .onFocusChanged {
+                    focused = it.isFocused
+                    if (it.isFocused) onFocused(title)
+                },
+            shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(8.dp)),
+            scale = ClickableSurfaceDefaults.scale(focusedScale = 1.08f),
+            border = ClickableSurfaceDefaults.border(
+                focusedBorder = Border(BorderStroke(2.5.dp, Holiday.Snow), shape = RoundedCornerShape(8.dp)),
+            ),
+            colors = ClickableSurfaceDefaults.colors(
+                containerColor = Holiday.Surface,
+                focusedContainerColor = Holiday.Surface,
+            ),
+            glow = ClickableSurfaceDefaults.glow(),
+        ) {
+            TitleArt(title, Modifier.fillMaxSize())
+        }
+        Spacer(Modifier.height(if (focused) 12.dp else 8.dp))
+        Text(
+            text = if (title.isEpisode) listOfNotNull(title.episodeCode, title.title).joinToString("  ·  ") else title.title,
+            style = MaterialTheme.typography.labelMedium,
+            color = if (focused) Holiday.Snow else Holiday.Mist,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
     }
 }
 
@@ -181,74 +218,92 @@ fun TitleRow(
     rowKey: String,
     onOpen: (Title, String) -> Unit,
     modifier: Modifier = Modifier,
+    startPadding: Dp = 40.dp,
+    onFocused: (Title, String) -> Unit = { _, _ -> },
 ) {
     Column(modifier.fillMaxWidth()) {
         Text(
             text = label,
-            style = MaterialTheme.typography.titleLarge.copy(fontFamily = FontFamily.Serif),
+            style = MaterialTheme.typography.titleMedium,
             color = Holiday.Snow,
-            modifier = Modifier.padding(start = 48.dp, bottom = 10.dp),
+            modifier = Modifier.padding(start = startPadding, bottom = 2.dp),
         )
-        LazyRow(
-            modifier = Modifier.focusRestorer(),
-            contentPadding = PaddingValues(horizontal = 48.dp, vertical = 10.dp),
-            horizontalArrangement = Arrangement.spacedBy(18.dp),
-        ) {
-            items(titles, key = { it.id }) { t ->
-                val key = "$rowKey/${t.id}"
-                TitleCard(
-                    title = t,
-                    onClick = { onOpen(t, key) },
-                    focusId = key,
-                )
+        PivotScrolling(pivot = startPadding) {
+            LazyRow(
+                modifier = Modifier.focusRestorer(),
+                contentPadding = PaddingValues(start = startPadding, end = 80.dp, top = 10.dp, bottom = 6.dp),
+                horizontalArrangement = Arrangement.spacedBy(14.dp),
+            ) {
+                items(titles, key = { it.id }) { t ->
+                    val key = "$rowKey/${t.id}"
+                    TitleCard(title = t, onClick = { onOpen(t, key) }, focusId = key, onFocused = { onFocused(it, key) })
+                }
             }
         }
     }
 }
 
-/** Small rounded label, e.g. a genre or a service name. */
+/** Small rounded label, e.g. a rating or "Free". */
 @Composable
-fun Pill(text: String, color: Color = Holiday.PineLight, textColor: Color = Holiday.Snow) {
+fun Tag(text: String, color: Color = Color.White.copy(alpha = 0.12f), textColor: Color = Holiday.Snow) {
     Box(
         Modifier
-            .background(color, RoundedCornerShape(50))
-            .padding(horizontal = 12.dp, vertical = 4.dp)
+            .background(color, RoundedCornerShape(4.dp))
+            .padding(horizontal = 8.dp, vertical = 3.dp)
     ) {
-        Text(text, fontSize = 13.sp, color = textColor, fontWeight = FontWeight.Medium)
+        Text(text, style = MaterialTheme.typography.labelMedium, color = textColor)
     }
 }
 
-/** A pill-shaped button for menus and actions, styled for the TV remote. */
+/** Primary (white) or secondary (glass) action button, Netflix-style. */
 @Composable
-fun HolidayButton(
+fun ActionButton(
     text: String,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    selected: Boolean = false,
-    accent: Color = Holiday.Cranberry,
+    primary: Boolean = false,
     leading: String? = null,
 ) {
     Surface(
         onClick = onClick,
-        modifier = modifier.height(44.dp),
-        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50)),
-        scale = ClickableSurfaceDefaults.scale(focusedScale = 1.06f),
+        modifier = modifier.height(46.dp),
+        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(6.dp)),
+        scale = ClickableSurfaceDefaults.scale(focusedScale = 1.05f),
         colors = ClickableSurfaceDefaults.colors(
-            containerColor = if (selected) accent.copy(alpha = 0.85f) else Color.White.copy(alpha = 0.08f),
-            contentColor = Holiday.Snow,
-            focusedContainerColor = Holiday.Snow,
-            focusedContentColor = Holiday.Evergreen,
+            containerColor = if (primary) Holiday.Snow.copy(alpha = 0.92f) else Color.White.copy(alpha = 0.14f),
+            contentColor = if (primary) Holiday.Ink else Holiday.Snow,
+            focusedContainerColor = if (primary) Holiday.Snow else Holiday.Snow,
+            focusedContentColor = Holiday.Ink,
         ),
     ) {
         Row(
-            Modifier.align(Alignment.Center).padding(horizontal = 20.dp),
+            Modifier.align(Alignment.Center).padding(horizontal = 22.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             if (leading != null) {
-                Text(leading, fontSize = 16.sp)
-                Spacer(Modifier.width(8.dp))
+                Text(leading, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                Spacer(Modifier.width(10.dp))
             }
-            Text(text, fontSize = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+            Text(text, style = MaterialTheme.typography.labelLarge, maxLines = 1)
         }
+    }
+}
+
+/** Pill-shaped chip for quick filters (search). */
+@Composable
+fun Chip(text: String, selected: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    Surface(
+        onClick = onClick,
+        modifier = modifier.height(38.dp),
+        shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(50)),
+        scale = ClickableSurfaceDefaults.scale(focusedScale = 1.05f),
+        colors = ClickableSurfaceDefaults.colors(
+            containerColor = if (selected) Holiday.Crimson else Color.White.copy(alpha = 0.10f),
+            contentColor = Holiday.Snow,
+            focusedContainerColor = Holiday.Snow,
+            focusedContentColor = Holiday.Ink,
+        ),
+    ) {
+        Text(text, style = MaterialTheme.typography.labelLarge, modifier = Modifier.align(Alignment.Center).padding(horizontal = 18.dp))
     }
 }

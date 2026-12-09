@@ -27,7 +27,22 @@ data class Title(
     /** Optional poster/thumbnail URL. YouTube titles get a thumbnail automatically. */
     val image: String? = null,
     val featured: Boolean = false,
+    /** Position in the user's own picks list (1 = first); 0 if not a pick. */
+    val pick: Int = 0,
+    /** For type "episode": the show and episode number. */
+    val show: String? = null,
+    val season: Int? = null,
+    val episode: Int? = null,
+    /** Original network, e.g. "Hallmark Channel". */
+    val network: String? = null,
 ) {
+    val isEpisode: Boolean get() = type == "episode"
+    val isHallmark: Boolean get() = network?.contains("Hallmark", ignoreCase = true) == true
+
+    /** "S7 E10", for episodes. */
+    val episodeCode: String?
+        get() = if (season != null && episode != null) "S$season E$episode" else null
+
     val isFree: Boolean get() = sources.any { it.service in FREE_SERVICES }
 
     /** Best image to show for this title, if any. */
@@ -41,11 +56,19 @@ data class Title(
             year?.let { add(it.toString()) }
             rating?.let { add(it) }
             runtimeMinutes?.let { m -> add(if (m >= 60) "${m / 60}h ${m % 60}m" else "${m}m") }
-            add(TYPE_LABELS[type] ?: type.replaceFirstChar { it.uppercase() })
+            if (!isEpisode) add(TYPE_LABELS[type] ?: type.replaceFirstChar { it.uppercase() })
         }.joinToString("  •  ")
 
+    /** Short label shown above a title, e.g. "FRIENDS · S7 E10" or "HALLMARK CHANNEL". */
+    val kicker: String?
+        get() = when {
+            isEpisode -> listOfNotNull(show, episodeCode).joinToString("  ·  ")
+            network != null -> network
+            else -> null
+        }
+
     companion object {
-        val FREE_SERVICES = setOf("youtube", "tubi", "pluto")
+        val FREE_SERVICES = setOf("youtube", "tubi", "pluto", "roku", "plex")
         val TYPE_LABELS = mapOf(
             "movie" to "Movie",
             "series" to "Series",
@@ -54,6 +77,7 @@ data class Title(
             "music" to "Music",
             "ambience" to "Ambience",
             "channel" to "Live Channel",
+            "episode" to "Episode",
         )
     }
 }

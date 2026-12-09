@@ -1,6 +1,6 @@
 {
- "version": 2026120822,
- "updated": "2026-12-08",
+ "version": 2026120900,
+ "updated": "2026-12-09",
  "titles": [
   {
    "id": "home-alone-1990",
@@ -21,7 +21,9 @@
      "url": "https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9"
     }
    ],
-   "featured": true
+   "featured": true,
+   "pick": 10,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/056a00d8-bee7-49d6-86f3-3818d1ff992f/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "home-alone-2-lost-in-new-york-1992",
@@ -45,7 +47,9 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/home-alone-2-lost-in-new-york-86cd0f62-cec4-4426-9e35-9f8263a550a6"
     }
-   ]
+   ],
+   "pick": 11,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/00b68a7b-8db2-4a5b-8f04-1ce92f9191f9/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "home-sweet-home-alone-2021",
@@ -68,7 +72,9 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/home-sweet-home-alone-086c64f7-e241-4faf-bef8-a71854f10b3c"
     }
-   ]
+   ],
+   "pick": 15,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/cb099cb7-6c05-4a3f-89ba-9cb4e2146395/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-santa-clause-1994",
@@ -89,7 +95,9 @@
      "url": "https://www.disneyplus.com/browse/entity-1216f88d-738f-4ead-b582-87dabb566373"
     }
    ],
-   "featured": true
+   "featured": true,
+   "pick": 3,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019b2541-9b82-754b-8365-697e1bcdccf3/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-santa-clause-2-2002",
@@ -112,7 +120,9 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/the-santa-clause-2-13c48bb9-fa21-4c31-bba9-cb452536624f"
     }
-   ]
+   ],
+   "pick": 4,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/83dde6e7-a431-4efc-8cef-bf93b21e1957/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-santa-clause-3-the-escape-clause-2006",
@@ -135,7 +145,9 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/the-santa-clause-3-the-escape-clause-7f3ad8b7-769d-4a74-aa9b-a1c87bb38a1f"
     }
-   ]
+   ],
+   "pick": 5,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019b2f2e-1d89-72fd-bac8-5e74954cdef9/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-santa-clauses-2022",
@@ -153,7 +165,9 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-0ccbf639-d816-46ab-84a1-febea81cd203"
     }
-   ]
+   ],
+   "pick": 6,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/36ee0a57-4826-4401-a525-d055bdf013be/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "noelle-2019",
@@ -172,7 +186,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-6458da6b-6e9c-4507-87bf-0d8a3e04997d"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/e34d6453-ca60-470d-bc48-2759347b202c/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-muppet-christmas-carol-1992",
@@ -193,7 +208,8 @@
      "url": "https://www.disneyplus.com/browse/entity-d005716a-a1c6-4126-b5a0-df5fcd37f186"
     }
    ],
-   "featured": true
+   "featured": true,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019b2efe-7698-7f87-b2a7-4c136cd347b4/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "mickey-s-christmas-carol-1983",
@@ -218,7 +234,8 @@
      "service": "youtube",
      "url": "https://www.youtube.com/watch?v=dTM-eT5HICI"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019b39d8-dfa4-7ff4-b0af-df27877b1c0d/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "mickey-s-once-upon-a-christmas-1999",
@@ -238,7 +255,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-04843734-f60a-411c-a11e-ca93225acf22"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/11384a5a-1520-4008-8d8d-11b192a0b294/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "mickey-s-twice-upon-a-christmas-2004",
@@ -258,7 +276,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-c402b475-c713-41ca-961f-40abe999886a"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/090e8941-9ca8-48dc-9d2e-7c70200a2d62/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "tim-burton-s-the-nightmare-before-christmas-1993",
@@ -278,7 +297,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-4aa190d7-6010-410d-b567-b8be3296b521"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/418c45be-4b17-431f-8797-6c3f966e2ca6/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "miracle-on-34th-street-1947",
@@ -302,7 +322,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0PM8PYU683HSTWGUX4SGQ61T4K"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/09de44d7-9267-4f3f-be0a-fba3bcb54aad/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "miracle-on-34th-street-1994",
@@ -326,7 +347,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/miracle-on-34th-street-a1bab185-9b77-44d8-9572-d601917de732"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/a9a48faf-ef6f-42c1-9368-0b2e95e045fa/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "jingle-all-the-way-1996",
@@ -357,7 +379,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0L8EYVGHJ0U4AYBIWJSYP11ELZ"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019b2812-7963-7221-8e16-ef56fce49f62/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "ernest-saves-christmas-1988",
@@ -384,7 +407,8 @@
      "service": "paramount",
      "url": "https://www.paramountplus.com/movies/video/n1IA_dMn9AlDT0bNmBO0GB1wbzwxnGSC/"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/20833678-0b15-45c5-a903-0f56934215ee/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "i-ll-be-home-for-christmas-1998",
@@ -407,7 +431,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/ill-be-home-for-christmas-6a389a73-7458-4f98-9761-874da99dfd77"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/4b884a25-dda6-4ebb-a5b6-017d45b11e76/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "one-magic-christmas-1985",
@@ -431,7 +456,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/100066337/one-magic-christmas"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/25f29c46-54d2-4ed7-9035-a9a17ea11e23/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "disney-s-a-christmas-carol-2009",
@@ -450,7 +476,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-8f498e51-90de-4f5d-8cb9-5b4dd4de81dc"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/cd328fb7-0c12-4cc5-a0f0-6786c1f80052/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "olaf-s-frozen-adventure-2017",
@@ -470,7 +497,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-8ebde131-1ca7-4814-87e6-8adbfae3b987"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/6ba98da3-6f38-464b-b64a-2e3cc429ea2b/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "prep-landing-2009",
@@ -490,7 +518,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-ad49591e-76cc-4684-af9a-456e96c372f8"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/ce01e91f-3f69-49e1-bbc0-52040fe44ae7/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "prep-landing-naughty-vs-nice-2011",
@@ -510,7 +539,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-a71ba3cb-545b-4ece-8d34-75617136522a"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/3f1884e0-7065-4032-ad78-9534841c0c96/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "beauty-and-the-beast-the-enchanted-christmas-1997",
@@ -530,7 +560,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-68296821-e59b-429f-b92c-90303f00bc53"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019b2eab-7daf-73cd-a566-400dc453cd3b/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "winnie-the-pooh-a-very-merry-pooh-year-2002",
@@ -550,7 +581,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-4551aef1-9a21-4981-a90c-8ca57470438c"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019b25d7-757a-7f97-9d4b-db7f7d7db276/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "toy-story-that-time-forgot-2014",
@@ -570,7 +602,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-bc02a959-b59f-4db9-a330-d9c08396051d"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019d68da-24b7-7250-9868-62569b13a1f3/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-ultimate-christmas-present-2000",
@@ -590,7 +623,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-f002735e-f3ba-4263-bb0b-2ed37e5b0736"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/21c629b8-d355-4668-bcc2-c6b10badf1a3/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "dashing-through-the-snow-2023",
@@ -609,7 +643,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-5ba6e611-e63d-45fe-bbcc-df5caf5158e3"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/de9df11e-f20e-4738-81d5-fb73a9b24644/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-naughty-nine-2023",
@@ -629,7 +664,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-c2f6add7-594e-4ac5-afae-eda7a88f90b4"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019a98ff-95d9-7d02-9ae3-b865cdf040b5/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "a-very-jonas-christmas-movie-2025",
@@ -649,7 +685,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-0a35b05e-b39a-4d17-8786-263962268cbe"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019afe61-bca8-74d7-b680-c00c69c49300/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "mickey-saves-christmas-2022",
@@ -673,7 +710,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/series/mickey-saves-christmas-a251e6b7-de18-4159-be66-537c5d006ebb"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019a9905-193b-7c36-92e3-a511c78a428c/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-guardians-of-the-galaxy-holiday-special-2022",
@@ -691,7 +729,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-1a15fe60-3236-4242-a699-a4e3392cf112"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019adaf8-fbc9-7da6-aff5-9f3c398cf782/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "lego-star-wars-holiday-special-2020",
@@ -711,7 +750,8 @@
      "service": "disney",
      "url": "https://www.disneyplus.com/browse/entity-06af8239-c98c-49ab-bfe0-bd955b928fec"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1f426801-ea47-45b4-a7b6-9651ab586202/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "frosty-the-snowman-1969",
@@ -740,7 +780,8 @@
      "url": "https://www.paramountplus.com/movies/video/ALVE01M2GMYD3EERWV1WVYGG7F1GCB/"
     }
    ],
-   "featured": true
+   "featured": true,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/b0abcc42-ba85-4648-951d-90fd493bf844/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "ice-age-a-mammoth-christmas-2011",
@@ -764,7 +805,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/ice-age-a-mammoth-christmas-8fa9442c-055a-4fe1-b190-6098574b46bc"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/36c5b9e2-d7e2-4dfd-934c-53f13cd6a908/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "national-lampoon-s-christmas-vacation-1989",
@@ -792,7 +834,8 @@
      "url": "https://play.hbomax.com/movie/16f0162f-b7d8-4ff6-ac08-f291425f7cab"
     }
    ],
-   "featured": true
+   "featured": true,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019aa1b0-e718-789b-856f-86cf3c1e84b6/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-polar-express-2004",
@@ -821,7 +864,8 @@
      "url": "https://play.hbomax.com/movie/f98c234d-660a-417e-9732-0d920d4b40f8"
     }
    ],
-   "featured": true
+   "featured": true,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a1557e-1f5b-7c1e-a6fe-97cf41fbb745/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "a-christmas-story-1983",
@@ -850,7 +894,9 @@
      "url": "https://play.hbomax.com/movie/9b260ac6-ea89-453d-ac06-9a7c688763ef"
     }
    ],
-   "featured": true
+   "featured": true,
+   "pick": 16,
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019a9993-2996-7ee3-b87e-0994f8c25154/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-holiday-2006",
@@ -873,7 +919,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/the-holiday-7af0553f-ae86-49b9-b6a0-d034ad842b49"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/1d39b211-4068-4c92-984e-81a083fcec60/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "four-christmases-2008",
@@ -900,7 +947,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/ac61604a-3831-4f32-b6c2-8f70cdedb216"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a15f9f-ef56-7796-a565-0c6cb2a23803/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "fred-claus-2007",
@@ -923,7 +971,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/fred-claus-fca79459-6502-4416-b6e0-338b02329069"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/2c39569f-301c-458d-b8e8-919bbef0e96f/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "jack-frost-1998",
@@ -947,7 +996,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/jack-frost-48a1a9ca-c5e7-44a8-9fe6-2a2cd1234ded"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/cc997ad5-5869-47e8-9e5d-07373748af19/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "happiest-season-2020",
@@ -970,7 +1020,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/happiest-season-8bd1884d-b39d-4dc7-9c44-29f07de2f1ef"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/eeb836f4-2ede-4f3f-988f-34ebc4950722/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-family-stone-2005",
@@ -998,7 +1049,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0O2PU0BVKQRW5UWQP770AG0SC1"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/9d8c54b0-e97f-4eec-b81c-1edbd22f5894/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "last-christmas-2019",
@@ -1021,7 +1073,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/last-christmas-ee716727-109c-44f9-9a01-7bd68c3d8659"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/68ba0081-63d4-4834-ab1b-7cba2584c5e0/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "almost-christmas-2016",
@@ -1049,7 +1102,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/almost-christmas/687be867-f058-3a16-8375-927bb68eabca"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019b285d-1e5f-74db-9303-7487f4115013/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "christmas-eve-in-miller-s-point-2024",
@@ -1071,7 +1125,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/christmas-eve-in-millers-point-c39d7771-d05d-4f48-a635-b9fcbe28422f"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019a1358-e442-7337-a5ac-8b4f5163da29/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "joy-to-the-world-2025",
@@ -1094,7 +1149,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/joy-to-the-world-d7e43b41-361e-42bc-87d9-7c4f91d896ca"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/62f935d1-6c26-44b4-920a-c024dd4bd10e/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-12-dates-of-christmas-2026",
@@ -1117,7 +1173,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/the-12-dates-of-christmas-943213d0-6ce3-42c2-9a91-4da0d5b963f3"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a17eaa-c5be-7b90-8f67-1610639f03a5/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "on-the-fort-day-of-christmas-a-bob-s-burgers-holiday-short-2026",
@@ -1140,7 +1197,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/on-the-fort-day-of-christmas-a-bobs-burgers-holiday-short-7b83587a-5b8c-449a-8807-1d61b11747dc"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/01a22dd4-148c-71f4-945c-7d2c7cdaed28/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "elf-2003",
@@ -1169,7 +1227,9 @@
      "url": "https://www.primevideo.com/detail/0LUSPO7CRMNGACJONCVX0A6PD0"
     }
    ],
-   "featured": true
+   "featured": true,
+   "pick": 1,
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/2d36a447-3586-40ab-a584-8309ef05dd38/e68541f9-cef8-11f1-8a51-02ffda0838e3.jpeg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "christmas-with-the-kranks-2004",
@@ -1192,7 +1252,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/870a4ba2-728e-4b43-9436-8b75ad99e72d"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/870a4ba2-728e-4b43-9436-8b75ad99e72d/a12171d2-3d2f-429d-8fef-a0c58758eeb0.jpeg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "8-bit-christmas-2021",
@@ -1215,7 +1276,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/01d3fe24-a0ec-432f-bdd5-4c513472b528"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/01d3fe24-a0ec-432f-bdd5-4c513472b528/96037a32-60ed-11ee-a42d-12adcdd08855?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "a-christmas-story-christmas-2022",
@@ -1238,7 +1300,9 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/4b7839b1-4ff5-4d69-8fee-b0f6798abf89"
     }
-   ]
+   ],
+   "pick": 17,
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/4b7839b1-4ff5-4d69-8fee-b0f6798abf89/3a266255906161d6856e54034fd26fd89f63bdfa.jpg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "black-nativity-2013",
@@ -1258,7 +1322,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/movie/black-nativity-94a80c62-cb85-45d8-a54f-9cf965891ae8"
     }
-   ]
+   ],
+   "image": "https://img4.hulu.com/user/v3/artwork/94a80c62-cb85-45d8-a54f-9cf965891ae8?base_image_bucket_name=image_manager&base_image=0360ac14-f6c5-47f5-aecd-e21681ffa265&size=1200x630&format=webp&operations=%5B%7B%22gradient_vector%22%3A%22(0%2C0%2C0%2C0.5)%7C(0%2C0%2C0%2C0)%7C(0%2C600)%7C(0%2C240)%22%7D%2C%7B%22overlay%22%3A%7B%22position%22%3A%22SouthEast%7C(30%2C30)%22%2C%22operations%22%3A%5B%7B%22image%22%3A%22image_manager%7C374e9314-e3c5-4a41-afa7-ef655997563c%22%7D%2C%7B%22resize%22%3A%22204x204%7Cmax%22%7D%2C%7B%22extent%22%3A%22204x204%22%7D%5D%7D%7D%2C%5D"
   },
   {
    "id": "a-christmas-carol-2019",
@@ -1279,7 +1344,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/series/a-christmas-carol-2019-47003839-f88e-4ea9-94a5-7cc247bf9c73"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/019a7d4c-902c-7bb8-951d-0b7e4bdf8efe/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "the-great-christmas-light-fight-2013",
@@ -1300,7 +1366,8 @@
      "service": "hulu",
      "url": "https://www.hulu.com/series/the-great-christmas-light-fight-08671001-3106-480d-9c94-d20a9934b44f"
     }
-   ]
+   ],
+   "image": "https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/f9c6d686-032a-4bad-b283-e723867645d3/compose?aspectRatio=1.78&format=webp&width=1200"
   },
   {
    "id": "rudolph-the-red-nosed-reindeer-1948-fleischer-cartoon-1948",
@@ -2165,7 +2232,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/3ff3dce4-dbfa-4289-9b62-220e5659c990"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/3ff3dce4-dbfa-4289-9b62-220e5659c990/a0e72cbc-efc8-47ab-8a0d-b86e4a6a6110?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "the-bishop-s-wife-1947",
@@ -2185,7 +2253,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/553650/the-bishop-s-wife"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/7s7-dNAMLobJwA==/163c32e1-9794-4754-a81a-83139835039f/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "scrooge-1951-black-white-version-1951",
@@ -2204,7 +2273,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/100011055/scrooge-black-white-version"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/B8XACdvNR2TcYQ==/7cbd9ec7-86e1-4f99-8fc8-906ccc533776/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "the-preacher-s-wife-1996",
@@ -2224,7 +2294,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/565095/the-preacher-s-wife"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/tB3ugTs0ZWcZ1A==/6f9a9a9c-fe1c-4faf-9c32-2471a3f99f63/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "jack-frost-rankin-bass-1979",
@@ -2244,7 +2315,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/545176/jack-frost"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/1CYThe_oc_yFCA==/468e8b1b-b523-40af-a8c3-5b1ab09d11b5/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "pee-wee-s-playhouse-christmas-special-1988",
@@ -2263,7 +2335,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/100018928/pee-wee-s-playhouse-christmas-special"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/_BDumgHVR_AmdQ==/810ce2e9-8680-4364-91f4-565701fac47b/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "kung-fu-panda-holiday-2010",
@@ -2283,7 +2356,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/100065603/kung-fu-panda-holiday"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/k90rtP-LTMgp_g==/bb343050-cde4-48dc-9b30-df636899aaae/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "the-smurfs-a-christmas-carol-2011",
@@ -2302,7 +2376,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/100065852/the-smurfs-a-christmas-carol"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/ehNIS4nPuMMUtg==/f837d64e-3fb5-463b-9a8a-d13de5ba8242/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "call-me-claus-2001",
@@ -2321,7 +2396,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/100009138/call-me-claus"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/x07UQ7DiMxNdKQ==/f57aa210-09e5-4ee3-9588-4ad0a34da669/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "santa-baby-2006",
@@ -2340,7 +2416,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/100021171/santa-baby"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/G5jwQUr9qn__6Q==/0fd36a81-c10a-4bec-94da-c6508a3c3715/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "noel-2004",
@@ -2359,7 +2436,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/706457/noel"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/ibV2pEVD7BzLzA==/6fdf8a2a-a054-43a6-9827-fb28dbb14dae/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "a-princess-for-christmas-2011",
@@ -2378,7 +2456,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/329434/a-princess-for-christmas"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/O8lqycqoc3woLw==/1c675f82-71fd-4c83-b4ac-0be5869cc419/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "the-man-who-came-to-dinner-1941",
@@ -2397,7 +2476,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/100046426/the-man-who-came-to-dinner"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/9P6XrHHPWF3AMw==/3ac0097a-4c20-42d0-bcec-bc5dbae9b45f/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "festive-fireplace-2019",
@@ -2416,7 +2496,8 @@
      "service": "tubi",
      "url": "https://tubitv.com/movies/554269/festive-fireplace"
     }
-   ]
+   ],
+   "image": "https://canvas-lb.tubitv.com/opts/nf6mZuMoEg_YwQ==/3185b720-556d-4c27-a28c-676e8f7ad38f/CNcHEKgEOgUxLjEuOQ=="
   },
   {
    "id": "pluto-tv-christmas",
@@ -3349,7 +3430,9 @@
      "url": "https://www.peacocktv.com/watch/asset/movies/dr.-seuss-the-grinch/d80c79b0-0934-3e01-9d82-ffea0da42311"
     }
    ],
-   "featured": true
+   "featured": true,
+   "pick": 9,
+   "image": "https://www.peacocktv.com/dam/growth/assets/Library/grinch-2018/grinch-social.jpg"
   },
   {
    "id": "the-best-christmas-pageant-ever-2024",
@@ -3391,7 +3474,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/love-actually/ba2d27d5-9c07-3115-999d-90b78953c5ac"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/79a4c1ee-8d0d-3482-9115-031591b9ef85/LAND_16_9?language=eng&proposition=NBCUOTT&version=0e560fcc-e089-3f0b-b782-fcb791c88411"
   },
   {
    "id": "mistletoe-murders-2024",
@@ -3427,7 +3511,9 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/dr.-seuss-how-the-grinch-stole-christmas/d173eef1-c9f8-3246-82d4-e74d69265a3c"
     }
-   ]
+   ],
+   "pick": 8,
+   "image": "https://www.peacocktv.com/dam/growth/assets/Library/grinch2000/social.jpg"
   },
   {
    "id": "how-the-grinch-stole-christmas-1966",
@@ -3447,7 +3533,9 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/how-the-grinch-stole-christmas/2d5a8a3f-4698-319b-9c10-3a6c5424d922"
     }
-   ]
+   ],
+   "pick": 7,
+   "image": "https://imageservice.disco.peacocktv.com/uuid/cb4a5f16-9672-30ca-956a-3e4d888b02f8/LAND_16_9?language=eng&proposition=NBCUOTT&version=5361ecc5-d5be-3d62-931e-a032fdb8b2c5"
   },
   {
    "id": "the-family-man-2000",
@@ -3467,7 +3555,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/the-family-man/59e176c6-750a-33bd-be69-fd6180f90bf9"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/ad536dc3-eec2-3d08-b97b-6ebeba1c567d/LAND_16_9?language=eng&proposition=NBCUOTT&version=2c6c17ce-ce08-3976-9c80-2c62a10e5565"
   },
   {
    "id": "genie-2023",
@@ -3486,7 +3575,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/genie/782f8561-fdf5-3d95-b8e2-288241dc63be"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/26e662e6-e2f9-3d7d-a6b9-a63ccf676f66/LAND_16_9?language=eng&proposition=NBCUOTT&version=e1d53a34-a5f2-361e-82eb-daca7c40fa4f"
   },
   {
    "id": "krampus-2015",
@@ -3509,7 +3599,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0SC69IKD26KP82MBXI2T75LDMR"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/5f91e1c133a869e3ac4fd4f64df1ecd704a9f9a95f3ff7dbb41bf82487063862.jpg"
   },
   {
    "id": "a-merry-friggin-christmas-2014",
@@ -3527,7 +3618,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/a-merry-friggin-christmas/01cb8ca4-0534-343a-aefc-612cebe1b84d"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/2e79ea62-ad93-371c-b71a-cfe2cfad630a/LAND_16_9?language=eng&proposition=NBCUOTT&version=93d5e618-707f-3d65-aada-6c702d32912b"
   },
   {
    "id": "rise-of-the-guardians-2012",
@@ -3550,7 +3642,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/5f2b7879-8300-437e-981d-5fedabf32cfd"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/5f2b7879-8300-437e-981d-5fedabf32cfd/13feb749-9de9-4b67-9d67-bd9bbd8a0394.jpeg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "mr-magoo-s-christmas-carol-1962",
@@ -3570,7 +3663,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/mr.-magoos-christmas-carol/0f9f5749-69aa-31b8-9e94-348afe006c4c"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/f0059d09-b0e2-3b97-89f9-6ec1a06a8b19/LAND_16_9?language=eng&proposition=NBCUOTT&version=edc5f395-eefc-3e80-bcf2-c2a5f0886153"
   },
   {
    "id": "94th-annual-christmas-in-rockefeller-center-2026",
@@ -3626,7 +3720,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/the-housewives-of-the-north-pole/fd83b279-6313-3c1a-ba3b-3a9af9a8207a"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/245e17d1-940b-32bf-8240-73a5ea663c9a/LAND_16_9?language=eng&proposition=NBCUOTT&version=fd57b7ae-33c4-30f0-aef7-195b834254c6"
   },
   {
    "id": "a-christmas-proposal-2021",
@@ -3644,7 +3739,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/a-christmas-proposal/b784d89f-54fa-3181-a079-7ebb7eb66f50"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/cdf7989e-3538-318d-a527-7306e3191ccc/LAND_16_9?language=eng&proposition=NBCUOTT&version=b23499f0-05ab-3499-8d3c-99abec1b42d2"
   },
   {
    "id": "christmas-together-2020",
@@ -3662,7 +3758,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/christmas-together/0ac53ead-cc92-3400-91e5-f18d98c12bf4"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/2e9b4ea6-d489-34e5-9733-ba04af6d8ee9/LAND_16_9?language=eng&proposition=NBCUOTT&version=a416ab6f-03c8-3bdd-9fc8-24927c43ea58"
   },
   {
    "id": "a-royal-christmas-ball-2017",
@@ -3680,7 +3777,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/a-royal-christmas-ball/94d4aed6-9a1f-3623-9078-33916a992ca6"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/125e8739-4861-33c1-856e-b9e4e07f38cf/LAND_16_9?language=eng&proposition=NBCUOTT&version=99fe9b8a-5b3b-38ed-8ae4-7e0de2a49076"
   },
   {
    "id": "the-wiggles-the-sound-of-christmas-2023",
@@ -3699,7 +3797,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/the-wiggles-the-sound-of-christmas/1478f819-7293-3f2c-8467-6c090f8fa84d"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/71f93e86-f572-3d12-852c-b177fda68594/LAND_16_9?language=eng&proposition=NBCUOTT&version=d9ad00b6-4101-346b-82ac-3930b596574f"
   },
   {
    "id": "blippi-s-snowflake-scavenger-hunt-2022",
@@ -3717,7 +3816,8 @@
      "service": "peacock",
      "url": "https://www.peacocktv.com/watch/asset/movies/blippis-snowflake-scavenger-hunt/dce0555a-1960-3482-a7c6-ce7dd2a0d431"
     }
-   ]
+   ],
+   "image": "https://imageservice.disco.peacocktv.com/uuid/e7b1654c-d8fa-3a03-bdba-39c8cc5c7ef9/LAND_16_9?language=eng&proposition=NBCUOTT&version=2d6d4730-43b9-31e1-8b61-7563f924d388"
   },
   {
    "id": "the-office-christmas-party-2005",
@@ -3811,9 +3911,26 @@
     {
      "service": "paramount",
      "url": "https://www.paramountplus.com/movies/video/ALVE01M4RCBX0EE61VP6RT7WD3789M/"
+    },
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/its-a-wonderful-life/e42835e4-2706-315a-9e5f-7ed82a64fee1"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0OZLMYJ9TMEW24CCPHL5L2KY9V"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/its-a-wonderful-life-1946"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/666b3fb306d255b8940ce6c3b16211aa/its-a-wonderful-life"
     }
    ],
-   "featured": true
+   "featured": true,
+   "pick": 18
   },
   {
    "id": "white-christmas-1954",
@@ -3892,7 +4009,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0QXG29T3FC069VVPQN74LL4PEJ"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/a5fb3d862b2f6cc18c709156ddc0084ef72646dc74d69ae66336cb05152a1572.jpg"
   },
   {
    "id": "all-i-want-for-christmas-1991",
@@ -4073,6 +4191,99 @@
    ]
   },
   {
+   "id": "elf-buddy-s-musical-christmas-2014",
+   "title": "Elf: Buddy's Musical Christmas",
+   "year": 2014,
+   "type": "special",
+   "genres": [
+    "animated",
+    "musical",
+    "family"
+   ],
+   "runtimeMinutes": 42,
+   "description": "A stop-motion animated musical retelling of Elf, made for TV, following Buddy from the North Pole to New York in search of his dad.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/0H384JMN81E67OVDA7BO88XJNQ"
+    }
+   ],
+   "pick": 2,
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/a6c5f32f77bf93d6a1bbb97ef225fc52c7f195544126e26948386b87c4023831.jpg"
+  },
+  {
+   "id": "home-alone-3-1997",
+   "title": "Home Alone 3",
+   "year": 1997,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "PG",
+   "runtimeMinutes": 103,
+   "description": "Home sick with chickenpox, eight-year-old Alex defends his house from international spies hunting a stolen microchip hidden in a toy car.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-beacfe9b-79fb-495e-8860-b1ed3f4f56fe"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/home-alone-3-beacfe9b-79fb-495e-8860-b1ed3f4f56fe"
+    }
+   ],
+   "pick": 12
+  },
+  {
+   "id": "home-alone-4-2002",
+   "title": "Home Alone 4",
+   "year": 2002,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 84,
+   "description": "In this TV movie, Kevin spends Christmas at his dad's high-tech mansion and has to fend off Marv and his new partner once again.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-bee227b3-18f7-4fdf-be71-bb3e98237435"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/home-alone-4-bee227b3-18f7-4fdf-be71-bb3e98237435"
+    }
+   ],
+   "pick": 13
+  },
+  {
+   "id": "home-alone-the-holiday-heist-2012",
+   "title": "Home Alone: The Holiday Heist",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 91,
+   "description": "After moving to Maine, young Finn is left home alone over the holidays and must outwit a trio of thieves searching the house for a hidden painting.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-3ccfc6cf-9583-4996-a4a0-92d395fed909"
+    },
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/movie/home-alone-the-holiday-heist-3ccfc6cf-9583-4996-a4a0-92d395fed909"
+    }
+   ],
+   "pick": 14
+  },
+  {
    "id": "a-charlie-brown-christmas-1965",
    "title": "A Charlie Brown Christmas",
    "year": 1965,
@@ -4091,7 +4302,8 @@
      "url": "https://tv.apple.com/us/movie/a-charlie-brown-christmas/umc.cmc.mbxalimrwrtq72wj4h601pyf"
     }
    ],
-   "featured": true
+   "featured": true,
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/IZLh7W9XMi2iYTPqqFwRYg/1200x675.jpg"
   },
   {
    "id": "snoopy-presents-12-days-of-snoopy-2026",
@@ -4111,7 +4323,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/12-days-of-snoopy/umc.cmc.7js98w9pfzw394wpm8da3cuzq"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/WFR5NhBxW9q_HXrM7SzSQA/1200x675.jpg"
   },
   {
    "id": "fraggle-rock-a-holiday-gift-2026",
@@ -4131,7 +4344,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/fraggle-rock-a-holiday-gift/umc.cmc.1w4haw75eryfelk71js2doeog"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/_9Ndfauu5_vINc0_Q_EMew/1200x675.jpg"
   },
   {
    "id": "the-first-snow-of-fraggle-rock-2025",
@@ -4151,7 +4365,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/the-first-snow-of-fraggle-rock/umc.cmc.53j5hly8hazx7k256whpn1w64"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Bmc1RDjVTSOP_bZfc8m_Mg/1200x675.jpg"
   },
   {
    "id": "spirited-2022",
@@ -4171,7 +4386,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/spirited/umc.cmc.3lp7wqowerzdbej98tveildi3"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/Jvb-ERaz0yv0n2pjRR0kjQ/1200x675.jpg"
   },
   {
    "id": "the-velveteen-rabbit-2023",
@@ -4190,7 +4406,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/the-velveteen-rabbit/umc.cmc.7kjdwwm5m1cnk7t080steajqz"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/tAegYhA_FY2avmtzCtlNPw/1200x675.jpg"
   },
   {
    "id": "i-want-a-dog-for-christmas-charlie-brown-2003",
@@ -4210,7 +4427,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/i-want-a-dog-for-christmas-charlie-brown/umc.cmc.39d349kfxr4sevo0fkv1uurhj"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/GmziWjeS3qIQd7Pv4jR75g/1200x675.jpg"
   },
   {
    "id": "it-s-christmastime-again-charlie-brown-1992",
@@ -4230,7 +4448,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/its-christmastime-again-charlie-brown/umc.cmc.4k47h7cte42k5kzw8ltnks1f7"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/n2S3A7xaoY_tP8wngoLBTw/1200x675.jpg"
   },
   {
    "id": "charlie-brown-s-christmas-tales-2002",
@@ -4250,7 +4469,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/charlie-browns-christmas-tales/umc.cmc.3kzb220yzo1iz1oy11kpu498x"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/NQ3iLo0ntcmwt6K25LTqtQ/1200x675.jpg"
   },
   {
    "id": "snoopy-presents-for-auld-lang-syne-2021",
@@ -4270,7 +4490,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/for-auld-lang-syne/umc.cmc.5xuo4simneuqt8ibn2kyskonu"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/cMn1PLjd3lzyVCpUlBrD9g/1200x675.jpg"
   },
   {
    "id": "mariah-carey-s-magical-christmas-special-2020",
@@ -4290,7 +4511,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/mariah-careys-magical-christmas-special/umc.cmc.4dmcdxw4vbu5smkk8f44a1l3h"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/bSOOAFk2C01lpvBYacWJ3Q/1200x675.jpg"
   },
   {
    "id": "mariah-s-christmas-the-magic-continues-2021",
@@ -4308,7 +4530,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/mariahs-christmas-the-magic-continues/umc.cmc.227bl4rudf84e4pwouml1lss0"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/sTuxX1rSGAq6gKrH72m2ug/1200x675.jpg"
   },
   {
    "id": "hannah-waddingham-home-for-christmas-2023",
@@ -4327,7 +4550,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/hannah-waddingham-home-for-christmas/umc.cmc.1mzq8kys0zfx8kl7fmam7kuku"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/QYE0F7nFwjlvduOl5V44Ag/1200x675.jpg"
   },
   {
    "id": "a-carpool-karaoke-christmas-2024",
@@ -4345,7 +4569,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/a-carpool-karaoke-christmas/umc.cmc.750u3qv5wz0d41pn1v2rvn7oe"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/sj4mv1fmsxY30VcF6J92ig/1200x675.jpg"
   },
   {
    "id": "the-boy-the-mole-the-fox-and-the-horse-2022",
@@ -4365,7 +4590,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/the-boy-the-mole-the-fox-and-the-horse/umc.cmc.2aenzye90tqkj7iy0131oom9x"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/jyNn4GYDLfbB6a8NRpRYCA/1200x675.jpg"
   },
   {
    "id": "the-family-plan-2-2025",
@@ -4384,7 +4610,8 @@
      "service": "appletv",
      "url": "https://tv.apple.com/us/movie/the-family-plan-2/umc.cmc.1wj0ab94s7t1wy7sqv5dt6bfy"
     }
-   ]
+   ],
+   "image": "https://is1-ssl.mzstatic.com/image/thumb/8rF8s5lmPuF1fmRHAMrzKQ/1200x675.jpg"
   },
   {
    "id": "the-man-who-invented-christmas-2017",
@@ -4403,7 +4630,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/5fa6eab6-c61f-4db4-906e-ec525655adad"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/5fa6eab6-c61f-4db4-906e-ec525655adad/41f6c656-a2aa-4229-9767-4befc4e36a58.jpeg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "a-christmas-carol-1938",
@@ -4422,7 +4650,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/ed832923-1687-471e-a40c-fbc24e05d0ce"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/ed832923-1687-471e-a40c-fbc24e05d0ce/b90c5970-774f-11ee-b9e4-0a30cb4e95d7?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "the-shop-around-the-corner-1940",
@@ -4441,7 +4670,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/2081897c-fd42-452c-90b3-edddc5f18a1e"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/2081897c-fd42-452c-90b3-edddc5f18a1e/5f01ccea-b00d-4d4d-8ede-ecea397a93b4.jpeg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "gremlins-1984",
@@ -4460,7 +4690,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/cecf016e-db71-42fc-95f8-409e4c8d152a"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/cecf016e-db71-42fc-95f8-409e4c8d152a/8fa284c8-3841-424e-a6d2-88ca01d964e2.jpeg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "holiday-harmony-2022",
@@ -4480,7 +4711,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/96211448-5436-4047-b067-cad059edfc1a"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/96211448-5436-4047-b067-cad059edfc1a/bec7530180be0e3f446221935e72fce5a73cd416.jpg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "a-hollywood-christmas-2022",
@@ -4499,7 +4731,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/f3fcc6df-5bc8-49c1-8a34-e01334b71aa9"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/f3fcc6df-5bc8-49c1-8a34-e01334b71aa9/3a6a22db681d435e5e2b9d16afa2a77ac1b45378.jpg?submitted=1684675490633&host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "my-gift-a-christmas-special-from-carrie-underwood-2020",
@@ -4517,7 +4750,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/241a79ab-cb7c-48a0-b5e0-0ba2ee4e268e"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/241a79ab-cb7c-48a0-b5e0-0ba2ee4e268e/3c39d05f-5343-11ee-a666-0a509673f275?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "sesame-street-s-the-nutcracker-2022",
@@ -4537,7 +4771,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/movie/099443d9-4c48-4e78-b5a6-d9274f1c4aa9"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/099443d9-4c48-4e78-b5a6-d9274f1c4aa9/326ad30ad6f15d206422de2b03cc21f334f57be8.jpg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "holiday-baking-championship-2014",
@@ -4554,7 +4789,8 @@
      "service": "max",
      "url": "https://play.hbomax.com/show/e69982e5-8cca-4d16-8be8-b78125cb7a43"
     }
-   ]
+   ],
+   "image": "https://beam-images.warnermediacdn.com/BEAM_LWM_DELIVERABLES/e69982e5-8cca-4d16-8be8-b78125cb7a43/f631c35b-00fe-4425-a472-5e8b23f2469e.jpeg?host=wbd-images.prod-vod.h264.io&partner=beamcom&w=500"
   },
   {
    "id": "red-one-2024",
@@ -4574,7 +4810,8 @@
      "url": "https://www.primevideo.com/detail/0RNA7FGRLKHSV1BNM01TY8Q33T"
     }
    ],
-   "featured": true
+   "featured": true,
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/115800d972e291ce343fea1f88af9bc27fdb2c437d82608ce183b86c66b70de2.jpg"
   },
   {
    "id": "candy-cane-lane-2023",
@@ -4593,7 +4830,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0HRQ67NQZWBZNAJCML7WX8VXYY"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/5e0e0a724b9dcfd5f5383a95192f3b75b55dd7a428c29886d49d2b085ba31f77.png"
   },
   {
    "id": "your-christmas-or-mine-2022",
@@ -4611,7 +4849,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0O688UQ6KEWJW4E7SIPKI24L68"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/4be252cf99253194f1ea47d875c76acde89278aafa2b8d6920d5bc9547c1acae.jpg"
   },
   {
    "id": "your-christmas-or-mine-2-2023",
@@ -4629,7 +4868,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0MSEIPXISZDJ94ZWFW866B7GHK"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/dbcbaf73b8c7b3fe451bd3def4666444b2b3847dbe2fd2aeba814f2be2454da6.png"
   },
   {
    "id": "oh-what-fun-2025",
@@ -4647,7 +4887,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0N6B8ETAPVIVT2P07E4I33QMVP"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/7ab5bee1672f107bd14a2048605936235d0535ae1e4496b30276182e6efedca6.png"
   },
   {
    "id": "the-man-with-the-bag-2026",
@@ -4665,7 +4906,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0KNW7EGFPTSTAD0R3T05LT9JVU"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/e5a121c2d53062f997060b0dbe247fa99ec2abdad13156ff7680cff403340381.jpg"
   },
   {
    "id": "clashing-through-the-snow-2026",
@@ -4683,7 +4925,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0TWROLY7CIQMYP2WBPM7XKZI6E"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/341fa891ed6ca131ec4fe7120008df58c0f35c1521951dc90d0ec834393d96e0.jpg"
   },
   {
    "id": "merv-2025",
@@ -4701,7 +4944,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0Q49X1W9LOQKCWLSOIJJ0RI2BG"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/48a26622d77df76ef922b923a7466861d8e28f0326694e0e499034dac91627b6.png"
   },
   {
    "id": "tyler-perry-s-finding-joy-2025",
@@ -4719,7 +4963,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0RMEJYEL5IHSSEO1VNI0DV5S1G"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/4d1934f4bdf73315a6c62b1ca0bd6ffab29e4c266e508b4483daaab373a14d0d.jpg"
   },
   {
    "id": "merry-little-batman-2023",
@@ -4738,7 +4983,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0KYDPP5NDJRGZNX6HAOY50I2F2"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/902338147f8c1855b0067a4f020e4126812d7c14f51d9829abd1c9f697bd167b.jpg"
   },
   {
    "id": "exmas-2023",
@@ -4756,7 +5002,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0LSRJ4A2OR0QNSCTDDMT15IZ1Z"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/8957671fe1438f0a26d9f37d22b72dcfd0dd335996de73b2893fc7510f6c59d7.png"
   },
   {
    "id": "holiday-inn-1942",
@@ -4775,7 +5022,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0SKP193FZJGMMWM136MM9KF1HS"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/80d6ffbe2ec8dc60637c00c8ad274fd5d001d52d843f615d79ea907f7929b443.jpg"
   },
   {
    "id": "nothing-like-the-holidays-2008",
@@ -4795,26 +5043,8 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0JJGSVYTT0UCHZFJ0NBJCSPA1C"
     }
-   ]
-  },
-  {
-   "id": "elf-buddy-s-musical-christmas-2014",
-   "title": "Elf: Buddy's Musical Christmas",
-   "year": 2014,
-   "type": "special",
-   "genres": [
-    "animated",
-    "musical",
-    "family"
    ],
-   "runtimeMinutes": 42,
-   "description": "An animated stop-motion musical version of Elf, in which Buddy travels from the North Pole to New York to find his dad.",
-   "sources": [
-    {
-     "service": "prime",
-     "url": "https://www.primevideo.com/detail/0H384JMN81E67OVDA7BO88XJNQ"
-    }
-   ]
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/c71e01c06ba17502aa8f303c00004806fca78485fafb9bc04eedcd687b7fce9e.jpg"
   },
   {
    "id": "rudolph-s-shiny-new-year-1976",
@@ -4833,7 +5063,734 @@
      "service": "prime",
      "url": "https://www.primevideo.com/detail/0J7Y9VAOCD07GME9VAMDDH5WJF"
     }
-   ]
+   ],
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/68b090bb3f4e99881e9323fad7b443537d6b953cd9a080142d8d3239050388e1.png"
+  },
+  {
+   "id": "desperate-housewives-s3e10",
+   "title": "The Miracle Song",
+   "year": 2006,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 43,
+   "description": "Wisteria Lane gathers for its annual holiday block party, where Gabrielle takes an interest in a new man and a neighbor's arrival as Santa causes an awkward stir.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/watch/a488c787-9bb8-4683-b2a3-f24fca43b956",
+     "note": "Season 3, Episode 10"
+    }
+   ],
+   "show": "Desperate Housewives",
+   "season": 3,
+   "episode": 10
+  },
+  {
+   "id": "desperate-housewives-s6e10",
+   "title": "Boom Crunch",
+   "year": 2009,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 43,
+   "description": "Wisteria Lane gathers for its Christmas celebration while tensions between neighbors simmer and Susan tries to help a struggling Katherine.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/watch/32401685-15d7-403c-99fd-cf88709fd986",
+     "note": "Season 6, Episode 10"
+    }
+   ],
+   "show": "Desperate Housewives",
+   "season": 6,
+   "episode": 10
+  },
+  {
+   "id": "even-stevens-s1e15",
+   "title": "Heck of a Hanukkah",
+   "year": 2000,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 23,
+   "description": "After Louis accidentally wrecks his family's Hanukkah, a ghostly ancestor shows him what the Stevens household would look like if he had never been born.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-3c3870e1-2b3b-4069-9f40-078529d833e4",
+     "note": "Season 1, Episode 15"
+    }
+   ],
+   "show": "Even Stevens",
+   "season": 1,
+   "episode": 15
+  },
+  {
+   "id": "friends-s1e10",
+   "title": "The One with the Monkey",
+   "year": 1994,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "The gang vows to ring in New Year's Eve without dates, a pact that falls apart fast, while Ross adopts a capuchin monkey named Marcel.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 1, Episode 10"
+    }
+   ],
+   "show": "Friends",
+   "season": 1,
+   "episode": 10
+  },
+  {
+   "id": "friends-s2e9",
+   "title": "The One with Phoebe's Dad",
+   "year": 1995,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Phoebe sets out to finally meet her father at Christmastime, while Monica's holiday party goes sideways as the gang tries to stay cool in a broken-thermostat heat wave.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 2, Episode 9"
+    }
+   ],
+   "show": "Friends",
+   "season": 2,
+   "episode": 9
+  },
+  {
+   "id": "friends-s3e10",
+   "title": "The One Where Rachel Quits",
+   "year": 1996,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Rachel quits Central Perk to chase a real career, and Joey's seasonal job selling Christmas trees has Phoebe worried about the unsold trees.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 3, Episode 10"
+    }
+   ],
+   "show": "Friends",
+   "season": 3,
+   "episode": 10
+  },
+  {
+   "id": "friends-s4e10",
+   "title": "The One with the Girl from Poughkeepsie",
+   "year": 1997,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "During the holidays, Ross juggles a long-distance romance, Chandler hunts for a date for Rachel, and Phoebe struggles to write a happy Christmas song.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 4, Episode 10"
+    }
+   ],
+   "show": "Friends",
+   "season": 4,
+   "episode": 10
+  },
+  {
+   "id": "friends-s5e10",
+   "title": "The One with the Inappropriate Sister",
+   "year": 1998,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Phoebe rings a bell collecting for charity outside at Christmastime, Rachel's date is a little too close with his sister, and a bored Ross meddles with Joey and Chandler.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 5, Episode 10"
+    }
+   ],
+   "show": "Friends",
+   "season": 5,
+   "episode": 10
+  },
+  {
+   "id": "friends-s5e11",
+   "title": "The One with All the Resolutions",
+   "year": 1999,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "On New Year's Eve the friends each make a resolution for the year ahead, and keeping them turns out to be harder than expected.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 5, Episode 11"
+    }
+   ],
+   "show": "Friends",
+   "season": 5,
+   "episode": 11
+  },
+  {
+   "id": "friends-s6e10",
+   "title": "The One with the Routine",
+   "year": 1999,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Monica and Ross revive their goofy dance routine for a New Year's TV taping, while Joey angles for a midnight kiss with Janine and Rachel snoops for her Christmas presents.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 6, Episode 10"
+    }
+   ],
+   "show": "Friends",
+   "season": 6,
+   "episode": 10
+  },
+  {
+   "id": "friends-s7e10",
+   "title": "The One with the Holiday Armadillo",
+   "year": 2000,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "When no Santa suit is left to rent, Ross dresses as the 'Holiday Armadillo' to teach his son Ben about Hanukkah.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 7, Episode 10"
+    }
+   ],
+   "show": "Friends",
+   "season": 7,
+   "episode": 10
+  },
+  {
+   "id": "friends-s8e11",
+   "title": "The One with Ross's Step Forward",
+   "year": 2001,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Ross's new girlfriend wants to send a holiday card with a photo of the two of them, forcing an awkward talk about where their relationship stands.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 8, Episode 11"
+    }
+   ],
+   "show": "Friends",
+   "season": 8,
+   "episode": 11
+  },
+  {
+   "id": "friends-s9e10",
+   "title": "The One with Christmas in Tulsa",
+   "year": 2002,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Chandler is stuck working in Tulsa over Christmas with an attractive co-worker, and Monica worries about what that means.",
+   "sources": [
+    {
+     "service": "max",
+     "url": "https://play.hbomax.com/show/52dae4c7-2ab1-4bb9-ab1c-8100fd54e2f9",
+     "note": "Season 9, Episode 10"
+    }
+   ],
+   "show": "Friends",
+   "season": 9,
+   "episode": 10
+  },
+  {
+   "id": "how-i-met-your-mother-s1e11",
+   "title": "The Limo",
+   "year": 2005,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Ted rents a limo to hit five parties on New Year's Eve, determined to make it the best night of the year.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/watch/6c7702d4-8b1a-43ee-9d46-be8c685aa154",
+     "note": "Season 1, Episode 11"
+    }
+   ],
+   "show": "How I Met Your Mother",
+   "season": 1,
+   "episode": 11
+  },
+  {
+   "id": "how-i-met-your-mother-s2e11",
+   "title": "How Lily Stole Christmas",
+   "year": 2006,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Lily learns of an old insult Ted made about her and responds by taking down his Christmas decorations, putting the gang's holiday at risk.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/watch/e883a0a3-c188-4f63-bd96-4252cccb754f",
+     "note": "Season 2, Episode 11"
+    }
+   ],
+   "show": "How I Met Your Mother",
+   "season": 2,
+   "episode": 11
+  },
+  {
+   "id": "how-i-met-your-mother-s4e11",
+   "title": "Little Minnesota",
+   "year": 2008,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Ted's younger sister visits New York at Christmastime and Ted tries to keep her away from Barney, while Marshall misses his family's Minnesota holiday.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/watch/d7e6b573-68b2-428b-b276-a107cb1e14c3",
+     "note": "Season 4, Episode 11"
+    }
+   ],
+   "show": "How I Met Your Mother",
+   "season": 4,
+   "episode": 11
+  },
+  {
+   "id": "how-i-met-your-mother-s6e12",
+   "title": "False Positive",
+   "year": 2010,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "A possible pregnancy announcement inspires Robin and Barney to vow to become better people during the holiday season.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/watch/58ad185f-8900-4302-b667-beb557c41b25",
+     "note": "Season 6, Episode 12"
+    }
+   ],
+   "show": "How I Met Your Mother",
+   "season": 6,
+   "episode": 12
+  },
+  {
+   "id": "how-i-met-your-mother-s7e12",
+   "title": "Symphony of Illumination",
+   "year": 2011,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Robin receives unexpected news and keeps it from the gang, while Marshall goes overboard on holiday lights.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/watch/abcc7256-2100-4db6-a7f6-4d71c71a0fdb",
+     "note": "Season 7, Episode 12"
+    }
+   ],
+   "show": "How I Met Your Mother",
+   "season": 7,
+   "episode": 12
+  },
+  {
+   "id": "how-i-met-your-mother-s7e13",
+   "title": "Tailgate",
+   "year": 2012,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 22,
+   "description": "Marshall keeps up a tailgating tradition at his father's grave and tells him about the gang's eventful New Year's Eve.",
+   "sources": [
+    {
+     "service": "hulu",
+     "url": "https://www.hulu.com/watch/f6282fd1-6d5a-43fd-8d7b-159b34450591",
+     "note": "Season 7, Episode 13"
+    }
+   ],
+   "show": "How I Met Your Mother",
+   "season": 7,
+   "episode": 13
+  },
+  {
+   "id": "lizzie-mcguire-s2e20",
+   "title": "Xtreme Xmas",
+   "year": 2002,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 23,
+   "description": "Lizzie sets her heart on building the best float in the town's Christmas parade, but her helpers keep getting pulled away by a plumbing emergency at a retirement home.",
+   "sources": [
+    {
+     "service": "disney",
+     "url": "https://www.disneyplus.com/browse/entity-a5525471-bb5a-4367-b7a3-52a69dbfbad8",
+     "note": "Season 2, Episode 20"
+    }
+   ],
+   "show": "Lizzie McGuire",
+   "season": 2,
+   "episode": 20
+  },
+  {
+   "id": "seinfeld-s3e12",
+   "title": "The Red Dot",
+   "year": 1991,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 23,
+   "description": "George gets Elaine's recovering-alcoholic boyfriend into trouble at the office Christmas party, and a cashmere sweater with a tiny flaw becomes a gift problem.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/70153373",
+     "note": "Season 3, Episode 12"
+    }
+   ],
+   "show": "Seinfeld",
+   "season": 3,
+   "episode": 12
+  },
+  {
+   "id": "seinfeld-s4e13",
+   "title": "The Pick",
+   "year": 1992,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 23,
+   "description": "Elaine's holiday card photo reveals more than she intended, and Jerry's girlfriend thinks she saw him doing something unseemly in his car.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/title/70153373",
+     "note": "Season 4, Episode 12 (Netflix numbering; originally S4E13)"
+    }
+   ],
+   "show": "Seinfeld",
+   "season": 4,
+   "episode": 13
+  },
+  {
+   "id": "seinfeld-s6e10",
+   "title": "The Race",
+   "year": 1994,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 24,
+   "description": "An old rival claims Jerry cheated in a high-school race, Elaine dates a communist, and Kramer takes a job as a department-store Santa.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/watch/80132927",
+     "note": "Season 6, Episode 10"
+    }
+   ],
+   "show": "Seinfeld",
+   "season": 6,
+   "episode": 10
+  },
+  {
+   "id": "seinfeld-s9e10",
+   "title": "The Strike",
+   "year": 1997,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 23,
+   "description": "Frank Costanza revives Festivus, his homemade alternative to Christmas, and George invents a fake charity to dodge buying gifts.",
+   "sources": [
+    {
+     "service": "netflix",
+     "url": "https://www.netflix.com/watch/80133024",
+     "note": "Season 9, Episode 10"
+    }
+   ],
+   "show": "Seinfeld",
+   "season": 9,
+   "episode": 10
+  },
+  {
+   "id": "the-office-s2e10",
+   "title": "Christmas Party",
+   "year": 2005,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 21,
+   "description": "Michael's Secret Santa turns into a cutthroat Yankee Swap, and Jim's carefully chosen gift for Pam ends up in the wrong hands.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/2/episodes/christmas-party-episode-10/50d8218a-46f0-30c9-88d9-1cf11222b1ad",
+     "note": "Season 2, Episode 10"
+    }
+   ],
+   "show": "The Office",
+   "season": 2,
+   "episode": 10
+  },
+  {
+   "id": "the-office-s3e10",
+   "title": "A Benihana Christmas (Part 1)",
+   "year": 2006,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 21,
+   "description": "Heartbroken after a breakup, Michael is cheered up by a trip to Benihana while the office splits into rival Christmas parties.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/3/episodes/a-benihana-christmas-part-1-episode-10/842e3772-b01b-303c-9843-4a15930419b8",
+     "note": "Season 3, Episode 10"
+    }
+   ],
+   "show": "The Office",
+   "season": 3,
+   "episode": 10
+  },
+  {
+   "id": "the-office-s3e11",
+   "title": "A Benihana Christmas (Part 2)",
+   "year": 2006,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 21,
+   "description": "Karen and Pam's karaoke party competes with Angela's strict Christmas celebration as Michael brings guests back from Benihana.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/3/episodes/a-benihana-christmas-part-2-episode-11/ed6025de-b9e6-3e4d-b131-5edbd86ca780",
+     "note": "Season 3, Episode 11"
+    }
+   ],
+   "show": "The Office",
+   "season": 3,
+   "episode": 11
+  },
+  {
+   "id": "the-office-s5e11",
+   "title": "Moroccan Christmas",
+   "year": 2008,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 21,
+   "description": "Phyllis's Moroccan-themed Christmas party goes off the rails, and Dwight corners the market on the season's must-have doll.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/5/episodes/moroccan-christmas-episode-11/e836da65-1106-3593-84e2-7cf49a913c0a",
+     "note": "Season 5, Episode 11"
+    }
+   ],
+   "show": "The Office",
+   "season": 5,
+   "episode": 11
+  },
+  {
+   "id": "the-office-s6e13",
+   "title": "Secret Santa",
+   "year": 2009,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 22,
+   "description": "Michael and Phyllis both want to be Santa at the office party, and Andy's escalating twelve-days-of-Christmas gifts for Erin get out of hand.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/6/episodes/secret-santa-episode-13/b6808016-9702-346d-b9f9-d88a30a8fa41",
+     "note": "Season 6, Episode 13"
+    }
+   ],
+   "show": "The Office",
+   "season": 6,
+   "episode": 13
+  },
+  {
+   "id": "the-office-s7e11",
+   "title": "Classy Christmas (Part 1)",
+   "year": 2010,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 22,
+   "description": "Michael postpones the office Christmas party so Holly can attend, while Jim and Dwight's snowball fight escalates.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/7/episodes/classy-christmas-part-1-episode-11/a971ef84-fc48-31f6-a97a-fb1b8757d9e1",
+     "note": "Season 7, Episode 11"
+    }
+   ],
+   "show": "The Office",
+   "season": 7,
+   "episode": 11
+  },
+  {
+   "id": "the-office-s7e12",
+   "title": "Classy Christmas (Part 2)",
+   "year": 2010,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 22,
+   "description": "The classy Christmas party finally happens, Holly gets a surprise visitor, and Oscar learns something about Angela's boyfriend.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/7/episodes/classy-christmas-part-2-episode-12/d86e3540-2137-33ce-9ef3-076e00e7a351",
+     "note": "Season 7, Episode 12"
+    }
+   ],
+   "show": "The Office",
+   "season": 7,
+   "episode": 12
+  },
+  {
+   "id": "the-office-s8e10",
+   "title": "Christmas Wishes",
+   "year": 2011,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 22,
+   "description": "Andy wants everyone to have a happy Christmas, but Erin's jealousy of his new girlfriend and Robert's meddling make that difficult.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/8/episodes/christmas-wishes-episode-10/b431b130-1b5b-301e-9cb6-15b0b4dcd4fc",
+     "note": "Season 8, Episode 10"
+    }
+   ],
+   "show": "The Office",
+   "season": 8,
+   "episode": 10
+  },
+  {
+   "id": "the-office-s9e9",
+   "title": "Dwight Christmas",
+   "year": 2012,
+   "type": "episode",
+   "genres": [
+    "comedy"
+   ],
+   "rating": "TV-14",
+   "runtimeMinutes": 22,
+   "description": "When nobody plans a party, Dwight throws a traditional Pennsylvania Dutch Christmas complete with the fearsome Belsnickel.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/tv/the-office/4902514835143843112/seasons/9/episodes/dwight-christmas-episode-9/52dfa30e-e805-3228-a252-3f24b465da8c",
+     "note": "Season 9, Episode 9"
+    }
+   ],
+   "show": "The Office",
+   "season": 9,
+   "episode": 9
   }
  ]
 }

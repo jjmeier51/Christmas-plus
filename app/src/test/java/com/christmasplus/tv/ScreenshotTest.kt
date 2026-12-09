@@ -9,6 +9,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.remember
+import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.captureToImage
@@ -23,7 +25,9 @@ import com.christmasplus.tv.data.UserPrefs
 import com.christmasplus.tv.ui.ChristmasPlusTheme
 import com.christmasplus.tv.ui.DetailScreen
 import com.christmasplus.tv.ui.Holiday
-import com.christmasplus.tv.ui.HomeScreen
+import com.christmasplus.tv.ui.BrowseScreen
+import com.christmasplus.tv.ui.NavRail
+import com.christmasplus.tv.ui.NavTarget
 import com.christmasplus.tv.ui.LocalPendingFocus
 import com.christmasplus.tv.ui.PendingFocus
 import com.christmasplus.tv.ui.SettingsScreen
@@ -81,23 +85,37 @@ class ScreenshotTest {
         File(dir, "$name.png").outputStream().use { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
-    private fun home(listState: LazyListState, focus: String?, name: String) {
-        val featured = catalog.titles.filter { it.featured }
+    private fun browse(section: Section, spotlightId: String?, listState: LazyListState, focus: String?, name: String) {
+        val shelves = Shelves.build(section, catalog.titles, emptySet(), emptySet())
+        val spotlight = catalog.titles.firstOrNull { it.id == spotlightId } ?: shelves.firstOrNull()?.titles?.firstOrNull()
         shoot(name, focus) {
-            HomeScreen(
-                section = Section.Home,
-                shelves = Shelves.build(Section.Home, catalog.titles, emptySet(), emptySet()),
-                hero = featured.first { it.id == "klaus-2019" },
-                listState = listState,
+            BrowseScreen(
+                section = section,
+                shelves = shelves,
+                spotlight = spotlight,
+                countdown = Shelves.countdown(2026, 12, 9),
                 myServices = emptySet(),
-                onSection = {}, onOpen = { _, _ -> }, onPlay = {}, onSearch = {}, onSettings = {},
+                listState = listState,
+                onSpotlight = {}, onFocusKey = {}, onOpen = { _, _ -> }, onPlay = {},
+                animate = false,
+            )
+            NavRail(
+                current = NavTarget.Browse(section),
+                onSelect = {},
+                railFocus = remember { FocusRequester() },
+                onFocusChanged = {},
+                onExitRight = { false },
             )
         }
     }
 
-    @Test fun home() = home(LazyListState(), "hero/play", "1-home")
+    @Test fun home() = browse(Section.Home, "klaus-2019", LazyListState(), "spot/play", "1-home")
 
-    @Test fun homeRows() = home(LazyListState(firstVisibleItemIndex = 2), "classic/it-s-a-wonderful-life-1946", "2-home-rows")
+    @Test fun homeRows() = browse(Section.Home, "elf-2003", LazyListState(), "picks/elf-2003", "2-home-rows")
+
+    @Test fun shows() = browse(Section.Shows, "friends-s7e10", LazyListState(), null, "5-tv-shows")
+
+    @Test fun hallmark() = browse(Section.Hallmark, null, LazyListState(), null, "6-hallmark")
 
     @Test fun detail() {
         val t = catalog.titles.first { it.id == "home-alone-1990" }
@@ -114,10 +132,32 @@ class ScreenshotTest {
         }
     }
 
+    @Test fun episode() {
+        val t = catalog.titles.first { it.show == "The Office" }
+        shoot("7-episode", "detail/first") {
+            DetailScreen(
+                title = t,
+                related = Shelves.moreLike(catalog.titles, t),
+                myServices = emptySet(),
+                inMyList = true,
+                isInstalled = { true },
+                notice = null,
+                onWatch = {}, onToggleList = {}, onGetApp = {}, onOpenRelated = { _, _ -> },
+            )
+        }
+    }
+
     @Test fun settings() {
         val prefs = UserPrefs(ApplicationProvider.getApplicationContext())
-        shoot("4-settings", "settings/netflix") {
+        shoot("4-settings", "settings/first") {
             SettingsScreen(prefs = prefs, catalog = catalog, isInstalled = { it in setOf("netflix", "youtube") }, appVersion = "1.0.0")
+            NavRail(
+                current = NavTarget.Settings,
+                onSelect = {},
+                railFocus = remember { FocusRequester() },
+                onFocusChanged = {},
+                onExitRight = { false },
+            )
         }
     }
 }

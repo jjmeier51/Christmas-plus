@@ -68,6 +68,10 @@ class StreamLauncher(private val context: Context) {
         val list = mutableListOf<Intent>()
         when (source.service) {
             "netflix" -> {
+                if ("/watch/" in url) {
+                    // An episode link: hand the exact episode to the Netflix app.
+                    list += Intent(Intent.ACTION_VIEW, Uri.parse(url)).setPackage(pkg).putExtra("source", "30")
+                }
                 val id = Regex("""netflix\.com/(?:[a-z-]+/)?(?:title|watch)/(\d+)""").find(url)?.groupValues?.get(1)
                 if (id != null) {
                     // Format used by Netflix's own TV app (as used by universal remotes).

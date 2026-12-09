@@ -1,0 +1,20 @@
+# The "Your Picks" row on Home, in this order. One title id per line.
+# (The holiday TV episodes you asked for have their own rows.)
+elf-2003
+elf-buddy-s-musical-christmas-2014
+the-santa-clause-1994
+the-santa-clause-2-2002
+the-santa-clause-3-the-escape-clause-2006
+the-santa-clauses-2022
+how-the-grinch-stole-christmas-1966
+how-the-grinch-stole-christmas-2000
+dr-seuss-the-grinch-2018
+home-alone-1990
+home-alone-2-lost-in-new-york-1992
+home-alone-3-1997
+home-alone-4-2002
+home-alone-the-holiday-heist-2012
+home-sweet-home-alone-2021
+a-christmas-story-1983
+a-christmas-story-christmas-2022
+it-s-a-wonderful-life-1946
