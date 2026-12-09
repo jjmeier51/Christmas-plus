@@ -47,10 +47,23 @@ jobs:
           xcrun simctl io "$UDID" screenshot appletv-screenshots/0-apple-tv-home-screen.png
           shoot() {
             name=$1; shift
-            xcrun simctl launch --terminate-running-process "$UDID" com.christmasplus.tv "$@"
-            sleep 18
+            for attempt in 1 2 3; do
+              xcrun simctl launch --terminate-running-process "$UDID" com.christmasplus.tv "$@"
+              sleep 18
+              if xcrun simctl spawn "$UDID" launchctl list | grep -q com.christmasplus.tv; then
+                xcrun simctl io "$UDID" screenshot "appletv-screenshots/$name.png"
+                return
+              fi
+              echo "::warning::$name: app not running after launch (attempt $attempt)"
+              xcrun simctl spawn "$UDID" log show --last 1m --style compact \
+                --predicate 'process == "ChristmasPlus" OR eventMessage CONTAINS "christmasplus"' \
+                > "appletv-screenshots/$name-$attempt.log" 2>&1 || true
+            done
             xcrun simctl io "$UDID" screenshot "appletv-screenshots/$name.png"
           }
+          # The first launch after boot is slow; warm up once before the real shots.
+          xcrun simctl launch "$UDID" com.christmasplus.tv
+          sleep 25
           shoot 1-home -tab home
           shoot 2-tv-shows -tab shows
           shoot 3-hallmark -tab hallmark
@@ -62,4 +75,6 @@ jobs:
         if: always()
         with:
           name: appletv-screenshots
-          path: appletv-screenshots/
+          path: |
+            appletv-screenshots/
+            ~/Library/Logs/DiagnosticReports/ChristmasPlus*

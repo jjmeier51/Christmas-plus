@@ -123,7 +123,8 @@ struct RootView: View {
                 .navigationDestination(for: Title.self) { DetailView(title: $0) }
         }
         .tabItem {
-            if let systemImage { Label(label, systemImage: systemImage) } else { Text(label) }
+            // Icon-only for Search and Settings, as in Apple's own apps; their labels get cut off.
+            if let systemImage { Image(systemName: systemImage).accessibilityLabel(label) } else { Text(label) }
         }
         .tag(tab)
     }
