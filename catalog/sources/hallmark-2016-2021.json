@@ -1,0 +1,4854 @@
+[
+ {
+  "title": "A Perfect Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Newlyweds played by Susie Abromeit and Dillon Casey host both of their clashing families for Christmas while each hides a big secret: a lost job and a surprise pregnancy.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3929/a-perfect-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-07-16)"
+ },
+ {
+  "title": "A Wish for Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Lacey Chabert plays a meek employee whose Christmas wish for courage comes true after a coworker steals her idea, with Paul Greene as the man who notices the new her.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031376/a-wish-for-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-10-29)"
+ },
+ {
+  "title": "The Mistletoe Promise",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 86,
+  "description": "Jaime King and Luke Macfarlane are two holiday-averse strangers who agree to be each other's companion for the season's events, until the arrangement starts to feel real.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031236/the-mistletoe-promise"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-05)"
+ },
+ {
+  "title": "Every Christmas Has a Story",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 82,
+  "description": "Lori Loughlin plays a TV host who confesses on air that she dislikes Christmas and is sent to a festive small town to fix her image, where she meets Colin Ferguson's local.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031294/every-christmas-has-a-story"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/every-christmas-has-a-story-2016"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-12); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas Cookies",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 86,
+  "description": "Jill Wagner plays an executive sent to close a beloved small-town cookie company before Christmas, only to fall for its owner, played by Wes Brown.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031451/christmas-cookies"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-13)"
+ },
+ {
+  "title": "My Christmas Dream",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Danica McKellar plays a department store manager angling for a Paris promotion by creating the store's best holiday window display, with help from David Haydn-Jones.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031305/my-christmas-dream"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-19)"
+ },
+ {
+  "title": "A December Bride",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 86,
+  "description": "Jessica Lowndes dreads her cousin's Christmas wedding to her ex-fiance, so she accepts a fake-date offer from a contractor played by Daniel Lissing.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031415/a-december-bride"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-20)"
+ },
+ {
+  "title": "Broadcasting Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 84,
+  "description": "Melissa Joan Hart and Dean Cain play former sweethearts and rival reporters competing for the same co-anchor job on a national morning show during the holidays.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/broadcasting-christmas/f8901432-5c8e-3bc4-8fe5-a5fee5b51a58"
+   },
+   {
+    "service": "prime",
+    "url": "https://www.primevideo.com/detail/0N8X7DXDVF0L5HRE3VDXA5SPW1"
+   },
+   {
+    "service": "tubi",
+    "url": "https://tubitv.com/movies/100031009/broadcasting-christmas"
+   },
+   {
+    "service": "roku",
+    "url": "https://therokuchannel.roku.com/details/f7da20b1e46d57cea4cf901eed85ffbc/broadcasting-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/broadcasting-christmas-2016"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Peacock sitemap + title page; Prime Video detail page entitlement text; Tubi sitemap/title page (cast checked); Roku Channel content API (free AVOD, cast/date checked); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas in Homestead",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "When a Hollywood film shoots in his tiny town at Christmas, Homestead's widowed mayor (Michael Rady) falls for the movie's star, played by Taylor Cole.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031033/christmas-in-homestead"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-in-homestead-2016"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-23); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas List",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Alicia Witt plays a woman who travels alone to a picture-perfect Christmas town with a holiday to-do list after her boyfriend bails, and meets Gabriel Hogan's local.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031124/christmas-list"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-24)"
+ },
+ {
+  "title": "A Heavenly Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 93,
+  "description": "Kristin Davis plays a woman who becomes a trainee Christmas angel and must help a struggling singer (Eric McCormack) mend his family, in this Hallmark Hall of Fame film.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3960/a-heavenly-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/a-heavenly-christmas-2016"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-26); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Journey Back to Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Candace Cameron Bure plays a 1945 nurse who is swept to the present day by a Christmas comet and finds help and romance with a deputy sheriff played by Oliver Hudson.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3959/journey-back-to-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-25)"
+ },
+ {
+  "title": "A Dream of Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Nikki DeLoach plays a wife who wishes she were single again, gets her wish from a Christmas angel, and sets out to win back her husband (Andrew Walker).",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3933/a-dream-of-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-03)"
+ },
+ {
+  "title": "Looks Like Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Rival school parents played by Anne Heche and Dylan Neal battle over running the Christmas program at their kids' middle school and slowly warm to each other.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031025/looks-like-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-04)"
+ },
+ {
+  "title": "A Nutcracker Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Amy Acker plays a former ballerina drawn back into the world of The Nutcracker when her niece is cast, reconnecting with dancer Sascha Radetsky's character.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4048/a-nutcracker-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-10)"
+ },
+ {
+  "title": "Love You Like Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Bonnie Somerville plays a marketing executive stranded by car trouble in a Christmas-crazy town, where she meets a local mechanic played by Brennan Elliott.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3950/love-you-like-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-11)"
+ },
+ {
+  "title": "My Christmas Love",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "Meredith Hagner plays a romantic who starts receiving the gifts of the '12 Days of Christmas' from a secret admirer, with Bobby Campo as a friend who helps her investigate.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031056/my-christmas-love"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/my-christmas-love-2016"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-17); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Sleigh Bells Ring",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 82,
+  "description": "Erin Cahill plays a divorced mom running her town's Christmas parade who finds new holiday spirit with an antique sleigh and a woodworker played by David Alpay.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031012/sleigh-bells-ring"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-18)"
+ },
+ {
+  "title": "When Calls the Heart Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": null,
+  "runtimeMinutes": 86,
+  "description": "In this When Calls the Heart special, Erin Krakow's teacher Elizabeth and Daniel Lissing's Mountie Jack see Hope Valley rally to give displaced settlers a Christmas after a mysterious peddler visits.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/TV_SHOW_EPISODE/item/WCTH4000/when-calls-the-heart-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-25)"
+ },
+ {
+  "title": "Love Always, Santa",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Marguerite Moreau plays a widowed mom whose young daughter writes a letter to Santa hoping to make her happy again, and Mike Faiola co-stars as the man the letter brings into their lives.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [],
+  "confidence": "medium",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere"
+ },
+ {
+  "title": "Finding Father Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Erin Krakow plays an orphaned young woman who follows a clue to an English village at Christmas to find her father, falling for Niall Matter along the way.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3962/finding-father-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/finding-father-christmas-2016"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-13); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Operation Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Tricia Helfer plays a single mom whose military boyfriend (Marc Blucas) is deployed before Christmas, inspiring her family to help struggling families on base.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3951/operation-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-20)"
+ },
+ {
+  "title": "I'll Be Home for Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "James Brolin plays an estranged father who reluctantly spends Christmas with his daughter (Mena Suvari) and granddaughter, with John Reardon co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3952/ill-be-home-for-christmas-2016"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/ill-be-home-for-christmas-2016"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-11-27); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Hearts of Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Emilie Ullerup plays a NICU nurse who throws a surprise Christmas send-off for her beloved boss and falls for a new doctor played by Kristoffer Polaha.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031110/hearts-of-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-04)"
+ },
+ {
+  "title": "Sound of Christmas",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Lindy Booth plays a music teacher hired by a widower (Robin Dunne) to give his daughters lessons at Christmas, bringing the family together again.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4047/sound-of-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/sound-of-christmas-2016"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-11); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "A Christmas to Remember",
+  "year": 2016,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 87,
+  "description": "Mira Sorvino plays a TV host who loses her memory after a snowy car crash and is taken in by a kind local played by Cameron Mathison.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030995/a-christmas-to-remember"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2016-12-18)"
+ },
+ {
+  "title": "A Rose for Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Rachel Boston plays an artist who takes over her family's Rose Parade float business when her father falls ill, working closely with Marc Bendavid's character.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4038/a-rose-for-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/a-rose-for-christmas-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-01-01); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "The Christmas Cure",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 83,
+  "description": "Brooke Nevin plays a doctor who comes home for Christmas, reconnects with her high school sweetheart (Steve Byers), and must decide where her future lies.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030861/the-christmas-cure"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-07-15)"
+ },
+ {
+  "title": "Marry Me at Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "Rachel Skarsten plays a bridal shop owner planning a Christmas wedding who works alongside the bride's brother, a movie star played by Trevor Donovan.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3932/marry-me-at-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-10-28)"
+ },
+ {
+  "title": "Christmas Festival of Ice",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Taylor Cole plays a law graduate trying to save her town's ice sculpture festival at Christmas, with help from a tree farmer played by Damon Runyan.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4079/christmas-festival-of-ice"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-festival-of-ice-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-04); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Miss Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Brooke D'Orsay plays a woman who scouts the perfect Christmas tree for a big city display and finds more in a small town, including a dad played by Marc Blucas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3918/miss-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/miss-christmas-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-05); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "The Sweetest Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "Lacey Chabert plays a struggling pastry chef entering a gingerbread competition who gets a second chance at love with Jonathan Adams' character.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031287/the-sweetest-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-11)"
+ },
+ {
+  "title": "Enchanted Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Alexa PenaVega and Carlos PenaVega play former dance partners reunited when she returns to Utah to restore a lodge in time for its Christmas Eve show.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031205/enchanted-christmas"
+   },
+   {
+    "service": "tubi",
+    "url": "https://tubitv.com/movies/567266/enchanted-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/enchanted-christmas-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-12); Tubi sitemap/title page (cast checked); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Coming Home For Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 86,
+  "description": "Danica McKellar plays a woman hired to oversee a wealthy family's estate for its final Christmas, finding romance with the family's son played by Neal Bledsoe.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031210/coming-home-for-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-18)"
+ },
+ {
+  "title": "A Gift to Remember",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 87,
+  "description": "Ali Liebert plays a bookstore clerk who accidentally causes a handsome stranger (Peter Porte) to lose his memory and helps him piece his life together at Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4520/a-gift-to-remember"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-19)"
+ },
+ {
+  "title": "With Love, Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Emilie Ullerup and Aaron O'Connell play mismatched coworkers paired up to create a big Christmas ad campaign, sparking a romance.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031035/with-love-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/with-love-christmas-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-22); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "The Mistletoe Inn",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Alicia Witt plays an aspiring romance novelist at a Vermont writers' retreat at Christmas who connects with a fellow writer played by David Alpay.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030897/the-mistletoe-inn"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-23)"
+ },
+ {
+  "title": "Finding Santa",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Jodie Sweetin plays a woman searching for a new Santa after the town parade's Santa is injured, joined by a dad played by Eric Winter.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031068/finding-santa"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-24)"
+ },
+ {
+  "title": "The Christmas Train",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": null,
+  "runtimeMinutes": 99,
+  "description": "Dermot Mulroney plays a journalist on a cross-country Christmas train who runs into his ex (Kimberly Williams-Paisley), in this Hallmark Hall of Fame film.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4099/the-christmas-train"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-25)"
+ },
+ {
+  "title": "Switched for Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Candace Cameron Bure plays twin sisters who trade places before Christmas, with Eion Bailey and Mark Deklin as the men they meet.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031066/switched-for-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-26)"
+ },
+ {
+  "title": "Christmas in Evergreen",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Ashley Williams plays a veterinarian stranded in the town of Evergreen by a storm, where a magic snow globe and a widowed dad (Teddy Sears) change her Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031043/christmas-in-evergreen"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-02)"
+ },
+ {
+  "title": "Christmas at Holly Lodge",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Alison Sweeney plays the owner of a lodge that a developer's representative (Jordan Bridges) is sent to assess, which could make this Christmas their last.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4540/christmas-at-holly-lodge"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-03)"
+ },
+ {
+  "title": "The Christmas Cottage",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Merritt Patterson plays a maid of honor snowed in at a cottage with her ex-boyfriend (Steve Lund) while preparing for a friend's Christmas wedding.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030971/the-christmas-cottage"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-09)"
+ },
+ {
+  "title": "Sharing Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Ellen Hollman plays a Christmas shop owner who refuses to move out of a shopping center slated for redevelopment, not realizing the man she is falling for (Bobby Campo) is the developer.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/sharing-christmas/7d72b27f-218f-3b3e-812b-555f00a09ec6"
+   },
+   {
+    "service": "tubi",
+    "url": "https://tubitv.com/movies/100047348/sharing-christmas"
+   },
+   {
+    "service": "roku",
+    "url": "https://therokuchannel.roku.com/details/226cb7896a4b57bca42cca59eac9caf5/sharing-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/sharing-christmas-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Peacock sitemap + title page; Tubi sitemap/title page (cast checked); Roku Channel content API (free AVOD, cast/date checked); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas Next Door",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 87,
+  "description": "Jesse Metcalfe plays a bachelor author left in charge of his niece and nephew at Christmas who turns to his holiday-loving neighbor (Fiona Gubelmann) for help.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031023/christmas-next-door"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-16)"
+ },
+ {
+  "title": "Christmas Connection",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Brooke Burns plays a flight attendant who returns a package left behind by a young passenger and gets to know the girl's father, played by Tom Everett Scott.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031011/christmas-connection"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-17)"
+ },
+ {
+  "title": "Christmas Getaway",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "Bridget Regan plays a travel writer whose Christmas cabin rental is double-booked with a man played by Travis Van Winkle.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031085/christmas-getaway"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-23)"
+ },
+ {
+  "title": "When Calls The Heart: The Christmas Wishing Tree",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "In this When Calls the Heart special, Erin Krakow's Elizabeth helps Hope Valley's new wishing-tree tradition grant residents' wishes while awaiting Daniel Lissing's Jack.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/TV_SHOW_EPISODE/item/WCTH5000/the-christmas-wishing-tree"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-25)"
+ },
+ {
+  "title": "Royal New Year's Eve",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 87,
+  "description": "Jessy Schram plays a fashion designer hired to make a socialite's New Year's Eve gown who meets a man (Sam Page) she doesn't realize is a prince.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4580/royal-new-years-eve"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-30)"
+ },
+ {
+  "title": "Home for Christmas Day",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "Catherine Bell plays a protective mother worried about her daughter's long-distance romance with a soldier, while Victor Webster co-stars in this holiday drama.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031161/home-for-christmas-day"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-07-16)"
+ },
+ {
+  "title": "The Perfect Christmas Present",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 83,
+  "description": "Samuel Page plays a gift-giving expert who helps a friend find the perfect Christmas present for his girlfriend (Tara Holt) and grows too close to her.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031281/the-perfect-christmas-present"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-04)"
+ },
+ {
+  "title": "Christmas in the Air",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Catherine Bell plays a professional organizer who helps a toy inventor and single dad (Eric Close) prepare a big Christmas pitch.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031254/christmas-in-the-air"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-05)"
+ },
+ {
+  "title": "A Song for Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Becca Tobin plays a pop star stranded in Pennsylvania who is taken in by a family for Christmas and falls for Kevin McGarry's character.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4091/a-song-for-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/a-song-for-christmas-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-11); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Engaging Father Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "Erin Krakow returns as Miranda, now living with her new-found family in England and planning a future with Niall Matter's Ian, in this Father Christmas sequel.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4125/engaging-father-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/engaging-father-christmas-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-12); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas Homecoming",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "Julie Benz plays a military widow who rents an apartment to an injured Army captain (Michael Shanks); they team up to save a local museum at Christmas.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031136/christmas-homecoming"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-homecoming-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-18); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "A Bramble House Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "David Haydn-Jones plays a man who goes undercover to investigate his late father's nurse, a single mom played by Autumn Reeser, and learns the truth about her.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031232/a-bramble-house-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-19)"
+ },
+ {
+  "title": "A Joyous Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Natalie Knepp plays a motivational speaker who learns what Christmas means after being rescued by a stranger, played by Michael Rady.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030978/a-joyous-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-11-26)"
+ },
+ {
+  "title": "Christmas in Angel Falls",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "Rachel Boston plays a guardian angel sent to restore the Christmas spirit of Angel Falls, where she becomes attached to a widowed dad (Paul Greene).",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031008/christmas-in-angel-falls"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-02)"
+ },
+ {
+  "title": "Magical Christmas Ornaments",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 87,
+  "description": "Jessica Lowndes plays a publishing executive whose mother mails her the family's ornaments one by one, each bringing something good into her life, with Brendan Penny co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030906/magical-christmas-ornaments"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-03)"
+ },
+ {
+  "title": "Christmas Encore",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Maggie Lawson plays an actress in what may be her last Broadway show; when the theater loses its lease she needs a Christmas miracle, with Brennan Elliott co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030881/christmas-encore"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-encore-2017"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-09); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Karen Kingsbury's Maggie's Christmas Miracle",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Jill Wagner plays a busy single mom whose son wishes for her to find love, and Luke Macfarlane is the kind tutor who might be the answer, based on Karen Kingsbury's novel.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030962/karen-kingsburys-maggies-christmas-miracle"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-10)"
+ },
+ {
+  "title": "Rocky Mountain Christmas",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Lindy Booth plays a woman hiding out at her uncle's ranch who must help a Hollywood star (Kristoffer Polaha) prepare for a cowboy role at Christmas.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030975/rocky-mountain-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-22)"
+ },
+ {
+  "title": "Christmas at Pemberley Manor",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 87,
+  "description": "Jessica Lowndes plays a party planner working with the all-business William Darcy (Michael Rady) on a Christmas festival, in this Pride and Prejudice riff.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030941/christmas-at-pemberley-manor"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-10-27)"
+ },
+ {
+  "title": "Christmas Joy",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 85,
+  "description": "Danielle Panabaker plays Joy, who returns home to help her aunt win a cookie competition and reconnects with childhood friend Ben (Matt Long).",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030908/christmas-joy"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-joy-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-03); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Road to Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Jessy Schram plays a TV producer who brings her boss's estranged sons home for a live Christmas broadcast, including the one played by Chad Michael Murray.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4645/road-to-christmas"
+   },
+   {
+    "service": "tubi",
+    "url": "https://tubitv.com/movies/100051951/road-to-christmas"
+   },
+   {
+    "service": "roku",
+    "url": "https://therokuchannel.roku.com/details/16a550c645725a04b3347c27fc76aaba/road-to-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/road-to-christmas-2018"
+   },
+   {
+    "service": "youtube",
+    "url": "https://www.youtube.com/watch?v=2tOJv568rzQ"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-04); Tubi sitemap/title page (cast checked); Roku Channel content API (free AVOD, cast/date checked); JustWatch free-with-ads offer + YouTube oEmbed (YouTube Movies channel); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "It's Christmas, Eve",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "LeAnn Rimes plays a school superintendent forced to make budget cuts who falls for a widowed music teacher (Tyler Hynes) at Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030862/its-christmas-eve"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-10)"
+ },
+ {
+  "title": "Christmas in Love",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Brooke D'Orsay plays a bakery worker who trains the CEO's son (Daniel Lissing) after he goes undercover to learn the business before Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4649/christmas-in-love"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-in-love-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-11); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas at Graceland",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Kellie Pickler plays a businesswoman in Memphis who reunites with her old flame (Wes Brown), who wants her to sing at Graceland's Christmas concert.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030884/christmas-at-graceland"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-at-graceland-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-17); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas in Evergreen: Letters to Santa",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 86,
+  "description": "Jill Wagner plays a woman back home in Evergreen who uncovers a decades-old love story through an old letter to Santa, with Mark Deklin as her love interest.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031313/christmas-in-evergreen-letters-to-santa"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-18)"
+ },
+ {
+  "title": "Reunited at Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "Nikki DeLoach plays a woman whose divided family reunites at her late grandmother's house for Christmas, with Mike Faiola as her boyfriend.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030922/reunited-at-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-21)"
+ },
+ {
+  "title": "Christmas at the Palace",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 83,
+  "description": "Merritt Patterson plays a former figure skater hired to plan a royal Christmas event who falls for the widowed king, played by Andrew Cooper.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035133/christmas-at-the-palace"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-at-the-palace-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-22); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Pride, Prejudice, and Mistletoe",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 83,
+  "description": "Lacey Chabert plays a businesswoman who returns home and partners with her old rival (Brendan Penny) on a Christmas charity event.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035129/pride-prejudice-and-mistletoe"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-23)"
+ },
+ {
+  "title": "Christmas Everlasting",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 89,
+  "description": "Tatyana Ali plays a woman who returns to her hometown after her sister's death and learns the surprising terms of her will, with Dondre T. Whitfield, Dennis Haysbert and Patti LaBelle co-starring, in this Hallmark Hall of Fame film.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4660/christmas-everlasting"
+   },
+   {
+    "service": "roku",
+    "url": "https://therokuchannel.roku.com/details/bdf6314ca0bf5a7faa382952bd560c8c/christmas-everlasting"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-everlasting-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-24); Roku Channel content API (free AVOD, cast/date checked); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "A Shoe Addict's Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Candace Cameron Bure plays a shoe-loving store employee who gets a visit from a quirky guardian angel at Christmas, with Luke Macfarlane as her love interest.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030982/a-shoe-addicts-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-25)"
+ },
+ {
+  "title": "Mingle All the Way",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Jen Lilley plays an app developer who partners with Brant Daugherty's character to fake a relationship for holiday events, until sparks fly.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4656/mingle-all-the-way"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-01)"
+ },
+ {
+  "title": "A Majestic Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Jerrika Hinton plays a woman tasked with turning her hometown's historic theater into a multiplex, who tries to win over the new owner (Christian Vincent) with Christmas cheer.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4681/a-majestic-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/a-majestic-christmas-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-02); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Homegrown Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Lori Loughlin plays a former CEO who reconnects with her high school sweetheart (Victor Webster) while planning a school Christmas dance.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035128/homegrown-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-08)"
+ },
+ {
+  "title": "Welcome to Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "Jennifer Finnigan plays a developer stranded in Christmas, Colorado, where the mayor (Eric Mabius) and townspeople try to win her over with holiday spirit.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030847/welcome-to-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/welcome-to-christmas-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-09); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Entertaining Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "Jodie Sweetin plays a woman in small-town Vermont who suspects a visiting crafting celebrity is a fake, with Brendan Fehr co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4691/entertaining-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/entertaining-christmas-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-15); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "A Gingerbread Romance",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 84,
+  "description": "Tia Mowry-Hardrict plays an architect who enters a life-sized gingerbread house contest and teams up with a chef played by Duane Henry.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035113/a-gingerbread-romance"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-16)"
+ },
+ {
+  "title": "Jingle Around the Clock",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Brooke Nevin plays an ad executive juggling a Christmas campaign and a friends' reunion, with Michael Cassidy co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035115/jingle-around-the-clock"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/jingle-around-the-clock-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-22); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas Made to Order",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Alexa PenaVega plays a professional holiday decorator hired by a businessman (Jonathan Bennett) to bring Christmas cheer to his family's visit.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035123/christmas-made-to-order"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-23)"
+ },
+ {
+  "title": "When Calls the Heart: The Greatest Christmas Blessing",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": null,
+  "runtimeMinutes": 83,
+  "description": "In this When Calls the Heart special, Erin Krakow's Elizabeth and Jack Wagner's Bill take in stranded orphans in Hope Valley at Christmas, and Bill investigates their caretakers' past.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/TV_SHOW_EPISODE/item/WCTH6000/the-greatest-christmas-blessing"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-25)"
+ },
+ {
+  "title": "A Midnight Kiss",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 82,
+  "description": "Adelaide Kane plays a party planner racing to pull off a New Year's Eve party who gets help from a stranger played by Carlos PenaVega.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4705/a-midnight-kiss"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-29)"
+ },
+ {
+  "title": "Marrying Father Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 87,
+  "description": "Erin Krakow and Niall Matter return as Miranda and Ian, who plan a Christmas wedding while Miranda keeps searching for her family, in the third Father Christmas film.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4610/marrying-father-christmas"
+   },
+   {
+    "service": "roku",
+    "url": "https://therokuchannel.roku.com/details/381f03677b7c5c0db9b895782bd501f8/marrying-father-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/marrying-father-christmas-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-04); Roku Channel content API (free AVOD, cast/date checked); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "A Veteran's Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Eloise Mumford plays an Army veteran stranded in a small town at Christmas, where a local judge played by Sean Faris shows her what she has been missing.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030843/a-veterans-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-11)"
+ },
+ {
+  "title": "Return to Christmas Creek",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Tori Anderson plays an app developer who heads to an inn where her family feuded years ago and reconnects with her childhood friend, played by Stephen Huszar.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030929/return-to-christmas-creek"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/return-to-christmas-creek-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-17); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "A Godwink Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Kimberley Sustad and Paul Campbell play two people whose paths keep crossing on Martha's Vineyard at Christmas through a series of meaningful coincidences.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030938/a-godwink-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-18)"
+ },
+ {
+  "title": "Last Vermont Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 90,
+  "description": "Erin Cahill plays a woman who returns to her family's Vermont farm for one last Christmas before it is sold, reconnecting with Justin Bruening's character.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [],
+  "confidence": "medium",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere"
+ },
+ {
+  "title": "Hope at Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Scottie Thompson plays a single mom who visits a small town for Christmas and grows close to a local teacher played by Ryan Paevey.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030939/hope-at-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-20)"
+ },
+ {
+  "title": "Christmas on Honeysuckle Lane",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 87,
+  "description": "Alicia Witt plays a woman who comes home for Christmas as her parents sell the house and finds a surprise in an antique desk, with Colin Ferguson co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA030857/christmas-on-honeysuckle-lane"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-11-24)"
+ },
+ {
+  "title": "Christmas Wonderland",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Emily Osment plays an art curator babysitting her niece and nephew back home who plans the school winter dance with her old flame (Ryan Rottman).",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035122/christmas-wonderland"
+   },
+   {
+    "service": "peacock",
+    "url": "https://www.peacocktv.com/watch/asset/movies/christmas-wonderland/37ee3a0e-a061-3d8b-8f7d-c12720246d86"
+   },
+   {
+    "service": "roku",
+    "url": "https://therokuchannel.roku.com/details/3dfcfa809195e45c5ffc42e87dc7445d/christmas-wonderland"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-01); Peacock sitemap + title page; Roku Channel content API (free AVOD, cast/date checked)"
+ },
+ {
+  "title": "Once Upon a Christmas Miracle",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "Aimee Teegarden plays a woman needing a liver transplant who falls for the Marine (Brett Dalton) whose donation saves her, based on a true story.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035118/once-upon-a-christmas-miracle"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-02)"
+ },
+ {
+  "title": "Memories of Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "Christina Milian plays a woman returning home to sell her late mother's house, who works with an electrician (Mark Taylor) to keep her mom's Christmas gala alive.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035124/memories-of-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/memories-of-christmas-2018"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-08); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Time for Me to Come Home for Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Megan Park plays a woman who teams up with a country singer (Josh Henderson) to get home for Christmas after their flight is cancelled.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035137/time-for-me-to-come-home-for-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-09)"
+ },
+ {
+  "title": "Northern Lights of Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "Ashley Williams plays a pilot who inherits a reindeer farm along with its handsome ranch hand, played by Corey Sevier.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035141/northern-lights-of-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-15)"
+ },
+ {
+  "title": "Small Town Christmas",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Ashley Newbrough plays a novelist who visits the hometown of the man who inspired her book and reconnects with him, played by Kristoffer Polaha.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035138/small-town-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-16)"
+ },
+ {
+  "title": "A Christmas for the Books",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 81,
+  "description": "Chelsea Kane plays a self-help author whose seemingly perfect life is tested when she returns home for Christmas and reconnects with her family and her old flame (Drew Seeley).",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/a-christmas-for-the-books-2018-1"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas at Grand Valley",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Danica McKellar plays an artist who returns home to Grand Valley for Christmas, where a widowed dad (Brennan Elliott) helps her open her heart.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035121/christmas-at-grand-valley"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-21)"
+ },
+ {
+  "title": "Christmas Bells are Ringing",
+  "year": 2018,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Emilie Ullerup plays a photographer who returns to Cape Cod for her father's Christmas wedding and falls for Josh Kelly's character.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035117/christmas-bells-are-ringing"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2018-12-22)"
+ },
+ {
+  "title": "Christmas Wishes & Mistletoe Kisses",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Jill Wagner plays an interior designer hired to decorate a businessman's estate for Christmas, with Matthew Davis as the client she warms up.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035303/christmas-wishes-and-mistletoe-kisses"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-10-26)"
+ },
+ {
+  "title": "Merry & Bright",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Jodie Sweetin plays the manager of a family candy cane company who works with a consultant (Andrew Walker) to keep it profitable during the holidays.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035378/merry-and-bright"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-02)"
+ },
+ {
+  "title": "Christmas Scavenger Hunt",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Kim Shaw plays a woman home for the holidays who must team up with her ex (Kevin McGarry) for the town's Christmas scavenger hunt.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035415/christmas-scavenger-hunt"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-03)"
+ },
+ {
+  "title": "Picture a Perfect Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Merritt Patterson plays a globe-trotting photographer caring for her grandmother at Christmas who meets her neighbor (Jon Cor) and his young nephew.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035329/picture-a-perfect-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-09)"
+ },
+ {
+  "title": "The Mistletoe Secret",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Kellie Pickler plays a woman hoping a travel writer's visit will boost her town, not knowing the man she meets (Tyler Hynes) is the writer.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035404/the-mistletoe-secret"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-10)"
+ },
+ {
+  "title": "Christmas Under the Stars",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 87,
+  "description": "Jesse Metcalfe plays a laid-off finance worker who takes a job at a Christmas tree lot and meets a grieving single mom played by Autumn Reeser.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035436/christmas-under-the-stars"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-16)"
+ },
+ {
+  "title": "Write Before Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Torrey DeVitto plays a woman who sends Christmas cards to five people who shaped her life, sparking a romance with Chad Michael Murray's character.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035368/write-before-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-17)"
+ },
+ {
+  "title": "Christmas at Graceland: Home for the Holidays",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Kaitlin Doubleday plays a former Graceland tour guide who becomes a temporary nanny for a single dad (Adrian Grenier) at Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035204/christmas-at-graceland-home-for-the-holidays"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-23)"
+ },
+ {
+  "title": "Cherished Memories: A Gift to Remember 2",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Ali Liebert and Peter Porte return as Darcy and Aiden, celebrating their second Christmas together while fighting to save a community center.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4813/cherished-memories-a-gift-to-remember-2"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-24)"
+ },
+ {
+  "title": "A Christmas Duet",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Chaley Rose and Rome Flynn play a former singing duo famous for a Christmas song who reunite over the holidays.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4780/a-christmas-duet"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/a-christmas-duet-2019"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-25); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Check Inn to Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Rachel Boston and Wes Brown play children of rival innkeeping families who must work together to save their inns from a chain resort at Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035489/check-inn-to-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-26)"
+ },
+ {
+  "title": "The Christmas Club",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Elizabeth Mitchell and Cameron Mathison play two strangers who help an elderly woman recover her lost Christmas savings and find love along the way.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035392/the-christmas-club"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-27)"
+ },
+ {
+  "title": "Christmas at the Plaza",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 83,
+  "description": "Elizabeth Henstridge plays a historian hired to create The Plaza Hotel's Christmas display, who teams up with a decorator played by Ryan Paevey.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035472/christmas-at-the-plaza"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-28)"
+ },
+ {
+  "title": "Christmas in Evergreen: Tidings of Joy",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Maggie Lawson plays a skeptical writer visiting Evergreen to cover a hunt for a Christmas time capsule, with Paul Greene co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035746/christmas-in-evergreen-tidings-of-joy"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-29)"
+ },
+ {
+  "title": "Christmas in Rome",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 86,
+  "description": "Lacey Chabert plays an American tour guide in Rome who shows a businessman (Sam Page) the heart of the city at Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035380/christmas-in-rome"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-30)"
+ },
+ {
+  "title": "Christmas Town",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Candace Cameron Bure plays a woman starting a new chapter whose detour to a small town at Christmas brings her love and family, with Tim Rozon co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035377/christmas-town"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-01)"
+ },
+ {
+  "title": "A Christmas Love Story",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Kristin Chenoweth plays a choir director who takes a gifted boy under her wing and grows close to his widowed father (Scott Wolf), in this Hallmark Hall of Fame film.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4724/a-christmas-love-story"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-07)"
+ },
+ {
+  "title": "Christmas at Dollywood",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Danica McKellar plays a New York event planner who returns to Tennessee to run Dollywood's Christmas celebration with its head of operations (Niall Matter).",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035758/christmas-at-dollywood"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-08)"
+ },
+ {
+  "title": "Holiday Date",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Brittany Bristow plays a woman who brings an actor (Matt Cohen) home to pose as her ex-boyfriend, leading the family to celebrate Christmas and Hanukkah.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035754/holiday-date"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-14)"
+ },
+ {
+  "title": "A Cheerful Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Erica Deutschman plays a professional Christmas coach hired by a family whose son, Lord James (Chad Connell), is reluctant to embrace the holidays.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035752/a-cheerful-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-15)"
+ },
+ {
+  "title": "Double Holiday",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Carly Pope plays a woman who must plan the office holiday party with her rival (Kristoffer Polaha) while celebrating Hanukkah with her family.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035468/double-holiday"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/double-holiday-2019"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-21); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "It's Beginning to Look A Lot Like Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Eric Mabius and Tricia Helfer play mayors of rival towns competing for a Christmas spirit title.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035756/its-beginning-to-look-a-lot-like-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/its-beginning-to-look-a-lot-like-christmas-2019-1"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-22); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "When Calls the Heart: Home for Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "In this When Calls the Heart special, Erin Krakow and Jack Wagner lead intertwined stories as Hope Valley prepares for Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/TV_SHOW_EPISODE/item/WCTH7000/home-for-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-25)"
+ },
+ {
+  "title": "Christmas Camp",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 90,
+  "description": "Lily Anne Harrison plays an advertising executive who must attend a family-run Christmas camp to win over a toy company client, where she meets Bobby Campo's character.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [],
+  "confidence": "medium",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere"
+ },
+ {
+  "title": "A Merry Christmas Match",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 82,
+  "description": "Ashley Newbrough plays an antiques shop worker in a ski town who falls for a newly named eligible bachelor, played by Kyle Dean Massey.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035408/a-merry-christmas-match"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-10-25)"
+ },
+ {
+  "title": "Nostalgic Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Brooke D'Orsay plays a woman helping her father close the family toy store, which ends up inspiring her town, with Trevor Donovan co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035403/nostalgic-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/nostalgic-christmas-2019"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-10-31); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Two Turtle Doves",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "Nikki DeLoach plays a doctor who returns home to find a family heirloom and gets help from a little girl and her widowed father (Michael Rady).",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035397/two-turtle-doves"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-01)"
+ },
+ {
+  "title": "A Blue Ridge Mountain Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Rachael Leigh Cook plays a hotel manager planning her sister's Christmas wedding at the inn her family once owned, with Benjamin Ayres as its new owner.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035476/a-blue-ridge-mountain-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-07)"
+ },
+ {
+  "title": "Holiday for Heroes",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-PG",
+  "runtimeMinutes": 86,
+  "description": "Melissa Claire Egan plays a woman who has exchanged letters with a soldier (Marc Blucas) for a year and finally meets him at Christmas.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035163/holiday-for-heroes"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-08)"
+ },
+ {
+  "title": "A Christmas Miracle",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 83,
+  "description": "Tamera Mowry-Housley plays a magazine writer searching for a Christmas miracle story with help from a photographer played by Brooks Darnell.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4822/a-christmas-miracle"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/a-christmas-miracle-2019"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-14); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "A Godwink Christmas: Meant for Love",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Cindy Busby and Benjamin Hollingsworth play strangers brought together by coincidences and Christmas magic, in this Godwink film based on true events.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035314/a-godwink-christmas-meant-for-love"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-17)"
+ },
+ {
+  "title": "Holiday Hearts",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Ashley Williams and Paul Campbell play two people who care for a friend's daughter while planning a Christmas party.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035748/holiday-hearts"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-23)"
+ },
+ {
+  "title": "Our Christmas Love Song",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Alicia Witt plays a country star accused of plagiarism who returns home for Christmas and reconnects with her family and old flame (Brendan Hines).",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035750/our-christmas-love-song"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-24)"
+ },
+ {
+  "title": "Sense, Sensibility & Snowmen",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 82,
+  "description": "Erin Krakow plays a party planner who clashes with a toy company CEO (Luke Macfarlane), in this Jane Austen-inspired holiday film.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035410/sense-sensibility-and-snowmen"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-11-30)"
+ },
+ {
+  "title": "A Homecoming for the Holidays",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Laura Osnes plays a country singer home for the holidays who works with a former soldier (Stephen Huszar) to build a house for a friend.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035471/a-homecoming-for-the-holidays"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-07)"
+ },
+ {
+  "title": "Time for You to Come Home for Christmas",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Alison Sweeney plays a recently widowed woman who meets a veteran (Lucas Bryant) on his own holiday journey, discovering a connection.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035778/time-for-you-to-come-home-for-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-08)"
+ },
+ {
+  "title": "Christmas in Montana",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 82,
+  "description": "Kellie Martin plays a woman sent to help save a Montana ranch at Christmas, working with the reluctant rancher played by Colin Ferguson.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035779/christmas-in-montana"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-14)"
+ },
+ {
+  "title": "Angel Falls: A Novel Holiday",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Jen Lilley plays a book editor who teams up with her former rival (Carlo Marks) to help an aspiring writer, with an angel nudging them along.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035761/angel-falls-a-novel-holiday"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-15)"
+ },
+ {
+  "title": "Christmas on My Mind",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 87,
+  "description": "Ashley Greene plays a woman who wakes up thinking she is about to marry her ex (Andrew Walker), only to find two years have passed.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035755/christmas-on-my-mind"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-21)"
+ },
+ {
+  "title": "A Family Christmas Gift",
+  "year": 2019,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Holly Robinson Peete plays a woman who helps her aunt plan a Christmas concert and finds love with Dion Johnstone's character.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4833/a-family-christmas-gift"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2019-12-22)"
+ },
+ {
+  "title": "Jingle Bell Bride",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Julie Gonzalo plays a wedding planner sent to Alaska to find a rare flower who falls for a local botanist (Ronnie Rowe Jr.).",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035861/jingle-bell-bride"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-10-24)"
+ },
+ {
+  "title": "Chateau Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 85,
+  "description": "Merritt Patterson plays a pianist who returns to a chateau at Christmas and reconnects with her music and her old love (Luke Macfarlane).",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035859/chateau-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-10-25)"
+ },
+ {
+  "title": "One Royal Holiday",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 87,
+  "description": "Laura Osnes plays a woman who shelters a stranded royal family in a blizzard and shows the prince (Aaron Tveit) her hometown's Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035855/one-royal-holiday"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-10-31)"
+ },
+ {
+  "title": "On the 12th Date of Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 87,
+  "description": "Mallory Jansen and Tyler Hynes play coworkers competing for a promotion by creating a '12 Days of Christmas' scavenger hunt for a hotel.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035887/on-the-12th-date-of-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-01)"
+ },
+ {
+  "title": "Never Kiss a Man in a Christmas Sweater",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Ashley Williams plays a single mom facing Christmas alone until an unexpected houseguest (Niall Matter) crashes into her life.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036332/never-kiss-a-man-in-a-christmas-sweater"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-07)"
+ },
+ {
+  "title": "Christmas with the Darlings",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Katrina Law plays an assistant who helps her boss's younger brother (Carlo Marks) care for his orphaned nieces and nephew at Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035982/christmas-with-the-darlings"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-08)"
+ },
+ {
+  "title": "Christmas in Vienna",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Sarah Drew plays a concert violinist who finds inspiration in Vienna at Christmas with an American diplomat (Brennan Elliott) and his children.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035821/christmas-in-vienna"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-14)"
+ },
+ {
+  "title": "A Timeless Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Ryan Paevey plays a man who travels from 1903 to the present, where he meets a woman played by Erin Cahill and experiences a modern Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036045/a-timeless-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-15)"
+ },
+ {
+  "title": "A Nashville Christmas Carol",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Jessy Schram plays a TV producer forced to work with her ex (Wes Brown) on a country Christmas special while visited by Christmas spirits.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035196/a-nashville-christmas-carol"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-21)"
+ },
+ {
+  "title": "The Christmas House",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Robert Buckley plays a TV star whose parents ask him and his brother (Jonathan Bennett) to revive the family's Christmas house decorating tradition, which reunites him with an old flame played by Ana Ayora.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4933/the-christmas-house"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-22)"
+ },
+ {
+  "title": "Heart of the Holidays",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Vanessa Lengies plays a career-driven woman who comes home for the holidays and runs into her high school boyfriend, played by Corey Sevier.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036382/heart-of-the-holidays"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-23)"
+ },
+ {
+  "title": "A Christmas Tree Grows in Colorado",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Rochelle Aytes plays a town event planner who needs a firefighter (Mark Taylor) to donate his spruce for the Christmas tree lighting.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035905/a-christmas-tree-grows-in-colorado"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-24)"
+ },
+ {
+  "title": "Good Morning Christmas!",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Alison Sweeney and Marc Blucas play bickering TV hosts sent to a festive small town who must pretend to get along on air.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036335/good-morning-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-25)"
+ },
+ {
+  "title": "Christmas by Starlight",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Kimberley Sustad plays a woman fighting to save her family's diner from demolition before Christmas, with Paul Campbell co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036373/christmas-by-starlight"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-26)"
+ },
+ {
+  "title": "Five Star Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Bethany Joy Lenz plays a woman whose family poses as guests at their dad's B&B to impress a travel critic, while she falls for a guest played by Victor Webster.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036377/five-star-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-27)"
+ },
+ {
+  "title": "Christmas Waltz",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Lacey Chabert plays a woman whose Christmas wedding is called off and who takes dance lessons from an instructor played by Will Kemp.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036072/christmas-waltz"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-28)"
+ },
+ {
+  "title": "If I Only Had Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Candace Cameron Bure plays a cheerful publicist who teams up with a cynical executive (Warren Christie) to help a charity at Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036044/if-i-only-had-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-29)"
+ },
+ {
+  "title": "Christmas in Evergreen: Bells are Ringing",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Rukiya Bernard plays Hannah, who helps launch Evergreen's new museum before Christmas while questioning her future with Elliot (Antonio Cayonne).",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036075/christmas-in-evergreen-bells-are-ringing"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-in-evergreen-bells-are-ringing-2020"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-05); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Christmas She Wrote",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Danica McKellar plays a writer whose column is cancelled before Christmas; when she heads home, the editor who cut it (Dylan Neal) pays a visit.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036334/christmas-she-wrote"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-06)"
+ },
+ {
+  "title": "Love, Lights, Hanukkah!",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Mia Kirshner plays a restaurant owner who learns through a DNA test that she is Jewish, leading to a new family and a romance with Ben Savage's character over Hanukkah.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036374/love-lights-hanukkah"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-12)"
+ },
+ {
+  "title": "Christmas Comes Twice",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Tamera Mowry-Housley plays a woman transported back five years to a past Christmas, getting a second chance at love with Michael Xavier's character.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036375/christmas-comes-twice"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-13)"
+ },
+ {
+  "title": "A Christmas Carousel",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Rachel Boston plays a woman hired by a royal family to restore a carousel by Christmas, working with the prince played by Neal Bledsoe.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036376/a-christmas-carousel"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-19)"
+ },
+ {
+  "title": "Cross Country Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Rachael Leigh Cook and Greyston Holt play former classmates forced to travel together to get home for Christmas after a storm grounds their flight.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036372/cross-country-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-20)"
+ },
+ {
+  "title": "Christmas Tree Lane",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 87,
+  "description": "Alicia Witt plays a music store owner fighting to save her street from demolition who falls for a man (Andrew Walker) working for the developer.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035883/christmas-tree-lane"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-10-24)"
+ },
+ {
+  "title": "Deliver by Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Alvina August plays a bakery owner torn between a newcomer (Eion Bailey) and a mysterious client she knows only through correspondence.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035904/deliver-by-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-10-25)"
+ },
+ {
+  "title": "Cranberry Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Nikki DeLoach and Benjamin Ayres play a separated couple who pretend to be happily married on TV to help their town's Christmas festival.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035902/cranberry-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-10-31)"
+ },
+ {
+  "title": "Holly & Ivy",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Janel Parrish plays a woman who vows to keep her ill neighbor's daughters together and renovates a house with a contractor played by Jeremy Jordan.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035886/holly-and-ivy"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-01)"
+ },
+ {
+  "title": "The Christmas Ring",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Nazneen Contractor plays a reporter tracing the love story behind an antique engagement ring, with help from the owner's grandson (David Alpay).",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036043/the-christmas-ring"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-07)"
+ },
+ {
+  "title": "The Christmas Bow",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Lucia Micarelli plays a violinist sidelined by an injury who reconnects with a family friend (Michael Rady) over the holidays.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4893/the-christmas-bow"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-08)"
+ },
+ {
+  "title": "Meet Me at Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 82,
+  "description": "Catherine Bell plays a mother who must take over planning her son's Christmas Eve wedding alongside the bride's uncle, played by Mark Deklin.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ4927/meet-me-at-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-14)"
+ },
+ {
+  "title": "The Christmas Doctor",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 86,
+  "description": "Holly Robinson Peete plays a traveling doctor assigned to a small-town clinic for the holidays who begins to feel at home, with Adrian Holmes co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036336/the-christmas-doctor"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-15)"
+ },
+ {
+  "title": "The Angel Tree",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Jill Wagner plays a writer searching for the anonymous person granting wishes on her town's Angel Tree, reconnecting with a childhood friend played by Lucas Bryant.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036338/the-angel-tree"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-21)"
+ },
+ {
+  "title": "A Godwink Christmas: Second Chance, First Love",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Sam Page plays a man who moves home with his sons and, through a string of coincidences, reconnects with his high school sweetheart (Brooke D'Orsay).",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036366/a-godwink-christmas-second-chance-first-love"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-22)"
+ },
+ {
+  "title": "USS Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Jen Lilley plays a reporter on a Navy Tiger Cruise at Christmas who meets an officer played by Trevor Donovan and uncovers a mystery.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036071/uss-christmas"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/uss-christmas-2020"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-11-28); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Time for Us to Come Home for Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 83,
+  "description": "Lacey Chabert plays one of five guests mysteriously invited to an inn for Christmas, where she uncovers a past event that connects them, with Stephen Huszar co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036352/time-for-us-to-come-home-for-christmas"
+   },
+   {
+    "service": "prime",
+    "url": "https://www.primevideo.com/detail/0RTYW10NFR0PKKEDTUL232VYH5"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-05); Prime Video detail page entitlement text"
+ },
+ {
+  "title": "A Little Christmas Charm",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Ashley Greene plays a woman who finds a lost charm bracelet and teams up with a reporter (Brendan Penny) to return it before Christmas Eve.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036074/a-little-christmas-charm"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-06)"
+ },
+ {
+  "title": "A Glenbrooke Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Autumn Reeser plays an heiress who heads to a small town to be accepted for herself and finds a simple Christmas and love with Antonio Cupo's character.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036367/a-glenbrooke-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-12)"
+ },
+ {
+  "title": "Unlocking Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Taylor Cole and Steve Lund play two people who receive a mysterious key and riddle that send them on a Christmas adventure, based on a Fern Michaels story.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036370/unlocking-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-13)"
+ },
+ {
+  "title": "Swept Up by Christmas",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Lindy Booth and Justin Bruening play an antique dealer and a cleaner who clash while clearing a grand estate before Christmas.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036369/swept-up-by-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-19)"
+ },
+ {
+  "title": "Project Christmas Wish",
+  "year": 2020,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Amanda Schull plays a woman who secretly plays Santa for her town and grants a girl's wish, with Travis Van Winkle co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035195/project-christmas-wish"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2020-12-20)"
+ },
+ {
+  "title": "Crashing Through the Snow",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 91,
+  "description": "Amy Acker and Warren Christie play two people who team up against his sister's perfect Christmas and face blended-family challenges.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036444/crashing-through-the-snow"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-07-10)"
+ },
+ {
+  "title": "You, Me & the Christmas Trees",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Danica McKellar plays an arborist trying to save a farmer's (Benjamin Ayres) dying Christmas trees before the town tree lighting.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036505/you-me-and-the-christmas-trees"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-10-22)"
+ },
+ {
+  "title": "Boyfriends of Christmas Past",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Catherine Haena Kim plays a marketing executive visited by the ghosts of four ex-boyfriends, who must open her heart before losing her best friend (Raymond Ablack).",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036508/boyfriends-of-christmas-past"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-10-23)"
+ },
+ {
+  "title": "The Santa Stakeout",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Tamera Mowry-Housley and Paul Campbell play detectives posing as newlyweds to catch holiday party thieves.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036509/the-santa-stakeout"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-10-24)"
+ },
+ {
+  "title": "Christmas in Harmony",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Ashleigh Murray plays a music executive who goes home to North Carolina and co-directs a church choir with her ex, played by Luke James.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036511/christmas-in-harmony"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-10-29)"
+ },
+ {
+  "title": "Coyote Creek Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Janel Parrish plays an event planner hosting a Christmas party at her family's inn who connects with a father played by Ryan Paevey.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036516/coyote-creek-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-10-30)"
+ },
+ {
+  "title": "Christmas Sail",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Katee Sackhoff plays a woman who returns home to care for her estranged father and gives her daughter a perfect Christmas, reconnecting with Patrick Sabongui's character.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036512/christmas-sail"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/christmas-sail-2021-1"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-10-31); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Gingerbread Miracle",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Merritt Patterson and Jon Ecker play old friends who work together to sell his uncle's Mexican bakery known for wish-granting gingerbread cookies.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036519/gingerbread-miracle"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-05)"
+ },
+ {
+  "title": "Next Stop, Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "Lyndsy Fonseca plays a woman whose commuter train drops her off in her hometown in 2011, with Chandler Massey co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036517/next-stop-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-06)"
+ },
+ {
+  "title": "A Christmas Treasure",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Jordin Sparks plays a writer weighing a move to New York after opening a century-old time capsule and meeting a chef played by Michael Xavier.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035149/a-christmas-treasure"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-07)"
+ },
+ {
+  "title": "Open by Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Alison Sweeney plays a woman who finds an unopened Christmas card from a high school secret admirer and searches for its author, with Brennan Elliott co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036525/open-by-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-12)"
+ },
+ {
+  "title": "My Christmas Family Tree",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Aimee Teegarden plays a woman who discovers family she never knew through a DNA test and spends Christmas with them, with Andrew Walker co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036514/my-christmas-family-tree"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-13)"
+ },
+ {
+  "title": "A Holiday in Harlem",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Olivia Washington plays a business executive who returns to Harlem at Christmas and falls for Will Adams' character.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036529/a-holiday-in-harlem"
+   },
+   {
+    "service": "plex",
+    "url": "https://watch.plex.tv/movie/a-holiday-in-harlem-2021"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-14); watch.plex.tv page lists free Plex availability (Hallmark partner)"
+ },
+ {
+  "title": "Nantucket Noel",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 85,
+  "description": "Sarah Power plays a toy store owner fighting a developer's plans for her wharf who falls for the developer's son, played by Trevor Donovan.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036537/nantucket-noel"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-19)"
+ },
+ {
+  "title": "A Christmas Together with You",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Laura Vandervoort and Harry Lennix play a woman and her father figure on a holiday road trip to find his first love, with Niall Matter co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036515/a-christmas-together-with-you"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-20)"
+ },
+ {
+  "title": "A Kiss Before Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "James Denton plays a nice guy who wakes up in a new reality at Christmas, with Teri Hatcher as his wife.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036539/a-kiss-before-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-21)"
+ },
+ {
+  "title": "The Nine Kittens of Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Brandon Routh and Kimberley Sustad play cat lovers reunited at Christmas while finding homes for a litter of kittens.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036522/the-nine-kittens-of-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-25)"
+ },
+ {
+  "title": "Christmas CEO",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Marisol Nichols plays a toy company CEO who needs her ex-business partner's (Paul Greene) signature to close a big merger.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036540/christmas-ceo"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-26)"
+ },
+ {
+  "title": "An Unexpected Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Tyler Hynes plays a speechwriter who asks his ex (Bethany Joy Lenz) to pretend they are still a couple to save his family's Christmas.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036523/an-unexpected-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-26)"
+ },
+ {
+  "title": "Making Spirits Bright",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 83,
+  "description": "Taylor Cole and Carlo Marks play children of rival holiday-decorating families who try to end their fathers' feud.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA035394/making-spirits-bright"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-27)"
+ },
+ {
+  "title": "Christmas at Castle Hart",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Lacey Chabert plays a woman visiting Ireland who is mistaken for an event planner by an earl (Stuart Townsend) and hired to host a Christmas party at his castle.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036506/christmas-at-castle-hart"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-27)"
+ },
+ {
+  "title": "Christmas in Tahoe",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Laura Osnes plays a talent booker who must ask her ex, a rock guitarist played by Kyle Selig, to help save her family hotel's Christmas show.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036520/christmas-in-tahoe"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-28)"
+ },
+ {
+  "title": "The Christmas Contest",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Candace Cameron Bure and John Brotherton play exes competing in a Christmas contest for charity.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036534/the-christmas-contest"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-28)"
+ },
+ {
+  "title": "Eight Gifts of Hanukkah",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 86,
+  "description": "Inbar Lavi plays an optometrist who receives a gift for each night of Hanukkah from a secret admirer, with Jake Epstein co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036545/eight-gifts-of-hanukkah"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-03)"
+ },
+ {
+  "title": "A Very Merry Bridesmaid",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Emily Osment plays a woman whose birthday falls on her brother's Christmas Eve wedding day, and her childhood crush (Casey Deidrick) wants to celebrate it.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036542/a-very-merry-bridesmaid"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-04)"
+ },
+ {
+  "title": "Sister Swap: A Hometown Holiday",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Real-life sisters Kimberly Williams-Paisley and Ashley Williams swap cities before Christmas; this half follows the hometown story, with Mark Deklin co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036055/sister-swap-a-hometown-holiday"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-05)"
+ },
+ {
+  "title": "A Dickens of a Holiday!",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Brooke D'Orsay plays a woman who recruits a former classmate turned action star (Kristoffer Polaha) to play Scrooge in her town's Victorian festival.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036536/a-dickens-of-a-holiday"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-10)"
+ },
+ {
+  "title": "A Royal Queens Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Megan Park plays a Queens woman who enlists a visiting prince (Julian Morris) to help with a children's Christmas show.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036541/a-royal-queens-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-11)"
+ },
+ {
+  "title": "Sister Swap: Christmas in the City",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Real-life sisters Ashley Williams and Kimberly Williams-Paisley swap cities before Christmas; this half follows the big-city story, with Keith Robinson co-starring.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036053/sister-swap-christmas-in-the-city"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-12)"
+ },
+ {
+  "title": "The Christmas House 2: Deck Those Halls",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 87,
+  "description": "Robert Buckley and Ana Ayora return as Mike Mitchell gets drawn into a Christmas decorating TV show competing against his brother.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036532/the-christmas-house-2-deck-those-halls"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-18)"
+ },
+ {
+  "title": "'Tis the Season to be Merry",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Rachael Leigh Cook plays a relationship author who heads to Vermont for her book and finds Christmas cheer with an aid worker played by Travis Van Winkle.",
+  "network": "Hallmark Channel",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036543/tis-the-season-to-be-merry"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-19)"
+ },
+ {
+  "title": "Christmas in My Heart",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Heather Hemmens plays a violinist who tutors the daughter of a reclusive country star (Luke Macfarlane) before a holiday concert.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036471/christmas-in-my-heart"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-10-23)"
+ },
+ {
+  "title": "The Christmas Promise",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Torrey DeVitto plays a grieving woman who renovates the home she planned to share with her late fiance, with help from a carpenter played by Dylan Bruce.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036528/the-christmas-promise"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-10-30)"
+ },
+ {
+  "title": "Debbie Macomber's A Mrs. Miracle Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Caroline Rhea plays the magical Mrs. Miracle, who helps a family (Kaitlin Doubleday, Steve Lund) rediscover their Christmas spirit, based on Debbie Macomber's story.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036533/debbie-macombers-a-mrs-miracle-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-06)"
+ },
+ {
+  "title": "One December Night",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Eloise Mumford and Brett Dalton play music managers who oversee the televised reunion of their feuding rock-star fathers.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036526/one-december-night"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-13)"
+ },
+ {
+  "title": "Five More Minutes",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "drama",
+   "family",
+   "romance"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Nikki DeLoach plays a woman whose Christmas wish leads to her late grandfather's journal and a hidden romance, inspired by Scotty McCreery's song, with David Haydn-Jones co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036521/five-more-minutes"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-20)"
+ },
+ {
+  "title": "Time for Them to Come Home for Christmas",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 84,
+  "description": "Jessy Schram plays a woman with amnesia who travels with her nurse (Brendan Penny) to a Christmas festival, the only clue to her identity.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036531/time-for-them-to-come-home-for-christmas"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-11-27)"
+ },
+ {
+  "title": "Our Christmas Journey",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": null,
+  "runtimeMinutes": 83,
+  "description": "Holly Robinson Peete plays a single mom learning to let her son with autism grow up, with Lyriq Bent co-starring.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036535/our-christmas-journey"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-04)"
+ },
+ {
+  "title": "A Godwink Christmas: Miracle of Love",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Katherine Barrell and Alberto Frezza play two people who find purpose helping a family rebuild at Christmas, guided by coincidences.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036547/a-godwink-christmas-miracle-of-love"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-11)"
+ },
+ {
+  "title": "Christmas for Keeps",
+  "year": 2021,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Christa B. Allen and Ryan Rottman play childhood friends who return home after 10 years to celebrate their late teacher at Christmas.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA036544/christmas-for-keeps"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2021-12-18)"
+ },
+ {
+  "title": "Romance at Reindeer Lodge",
+  "year": 2017,
+  "type": "movie",
+  "genres": [
+   "romance",
+   "family"
+  ],
+  "rating": "TV-G",
+  "runtimeMinutes": 84,
+  "description": "Nicky Whelan and Josh Kelly play members of a group of holiday-avoiding adults who end up stranded at a Christmas-themed ranch.",
+  "network": "Hallmark Movies & Mysteries",
+  "sources": [
+   {
+    "service": "hallmark",
+    "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031177/romance-at-reindeer-lodge"
+   }
+  ],
+  "confidence": "high",
+  "evidence": "Wikipedia \"List of Hallmark Channel Original Movies\" (2010s/2020s) for premiere; Hallmark+ sitemap + title page (uploadDate 2017-12-17)"
+ }
+]
