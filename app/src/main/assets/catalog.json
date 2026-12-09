@@ -2455,6 +2455,26 @@
     {
      "service": "tubi",
      "url": "https://tubitv.com/movies/329434/a-princess-for-christmas"
+    },
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/a-princess-for-christmas/b346d3a5-a34b-3791-9afc-a6846f178f29"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.4cb6fb25-1095-3ab2-4723-8cb3c0a05d93"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/b16955fc029e5140bbb2b943fd4e4fd3/a-princess-for-christmas"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/a-princess-for-christmas-2011"
+    },
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=ULmpMtzbWaw"
     }
    ],
    "image": "https://canvas-lb.tubitv.com/opts/O8lqycqoc3woLw==/1c675f82-71fd-4c83-b4ac-0be5869cc419/CNcHEKgEOgUxLjEuOQ=="
@@ -11252,6 +11272,1870 @@
    ],
    "network": "Hallmark Channel",
    "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA038821/poster/landscape/3840x2160_tt?locale=en&one_etagHash=4ccd7650"
+  },
+  {
+   "id": "the-sons-of-mistletoe-2001",
+   "title": "The Sons of Mistletoe",
+   "year": 2001,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 100,
+   "description": "A businesswoman tries to sell her late aunt's home for boys, until the kids and a charming doctor change her mind at Christmas. Stars Roma Downey and George Newbern.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.407b500f-2f8f-4893-8eaf-23fa9125299f"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/689234/the-sons-of-mistletoe"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/9ae9b513c354511c9786fedc5c6b3775/the-sons-of-mistletoe"
+    },
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/on-demand/movies/the-sons-of-mistletoe-2001-1-1"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/094bb0a261075a754e80709f2f033713213df827f7f28458e7dea9bf827de9b9.png"
+  },
+  {
+   "id": "silent-night-2002",
+   "title": "Silent Night",
+   "year": 2002,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "description": "On Christmas Eve 1944, a German mother and her son shelter American and German soldiers under one roof in a true-story-inspired truce. Stars Linda Hamilton.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/675589/silent-night"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/silent-night-2002"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://canvas-lb.tubitv.com/opts/6_TZNbkrH7-L6A==/6f40e3e5-7e1a-48b7-8b7f-b7cb76cbe5d4/CNcHEKgEOgUxLjEuOQ=="
+  },
+  {
+   "id": "eve-s-christmas-2004",
+   "title": "Eve's Christmas",
+   "year": 2004,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 96,
+   "description": "A career-driven woman gets to relive the Christmas when she walked out on her fiance and see what life could have been. Stars Elisa Donovan and Cheryl Ladd.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100046260/eve-s-christmas"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/da172b57831a5ce385562fe6a9f150d8/eves-christmas"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/eves-christmas-2004"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://canvas-lb.tubitv.com/opts/t284BUGg9uJGfA==/0b567c55-8f21-418d-8e41-905d2fb628c3/CNcHEKgEOgUxLjEuOQ=="
+  },
+  {
+   "id": "the-note-2007",
+   "title": "The Note",
+   "year": 2007,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "romance"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A newspaper columnist sets out at Christmastime to find the intended recipient of a note written by a plane crash victim. Stars Genie Francis and Ted McGinley.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.98b3bdf4-722d-dae6-7e82-b7362edcad21"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100064617/the-note"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/eb65b767997680c3b67e9d5f23e4e390622a8f50ea6ba2b604306a3f99c8b404.jpg"
+  },
+  {
+   "id": "the-most-wonderful-time-of-the-year-2008",
+   "title": "The Most Wonderful Time of the Year",
+   "year": 2008,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 87,
+   "description": "A single mom's holiday plans are upended when her uncle brings home a charming stranger for Christmas. Stars Brooke Burns, Henry Winkler and Warren Christie.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA032828/the-most-wonderful-time-of-the-year"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA032828/poster/landscape/1920x1080_tt?locale=en&one_etagHash=8cd87a31"
+  },
+  {
+   "id": "the-national-tree-2009",
+   "title": "The National Tree",
+   "year": 2009,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 87,
+   "description": "A father and son escort their spruce, chosen as the National Christmas Tree, on a cross-country trip to Washington. Stars Andrew McCarthy and Kari Matchett.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3051/the-national-tree"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/the-national-tree-2009"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3051/poster/landscape/1920x1080_tt?locale=en&one_etagHash=eeb71f21"
+  },
+  {
+   "id": "a-dog-named-christmas-2009",
+   "title": "A Dog Named Christmas",
+   "year": 2009,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "runtimeMinutes": 94,
+   "description": "A developmentally disabled young man rallies his rural town to foster shelter dogs over Christmas. Stars Bruce Greenwood, Noel Fisher and Linda Emond (Hallmark Hall of Fame).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3266/a-dog-named-christmas"
+    }
+   ],
+   "network": "Hallmark Hall of Fame",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3266/poster/landscape/1920x1080_tt?locale=en&one_etagHash=e5928b7b"
+  },
+  {
+   "id": "the-good-witch-s-gift-2010",
+   "title": "The Good Witch's Gift",
+   "year": 2010,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 87,
+   "description": "Cassie and Jake plan a Christmas Eve wedding while a stranger's arrival unsettles the town of Middleton. Stars Catherine Bell and Chris Potter.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA032181/the-good-witchs-gift"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA032181/poster/landscape/3840x2160_tt?locale=en&one_etagHash=87e3174a"
+  },
+  {
+   "id": "the-town-christmas-forgot-2010",
+   "title": "The Town Christmas Forgot",
+   "year": 2010,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "A bickering city family is stranded in a struggling small town two days before Christmas and helps revive its spirit. Stars Lauren Holly and Rick Roberts.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3150/the-town-christmas-forgot"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/the-town-christmas-forgot-2010"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3150/poster/landscape/3840x2160_tt?locale=en&one_etagHash=b1c3275b"
+  },
+  {
+   "id": "the-santa-suit-2010",
+   "title": "The Santa Suit",
+   "year": 2010,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 87,
+   "description": "A marketing executive is magically turned into a department store Santa and learns what matters at Christmas. Stars Kevin Sorbo and Jodie Dowdall.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3156/the-santa-suit"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/the-santa-suit-2010"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3156/poster/landscape/1920x1080_tt?locale=en&one_etagHash=152cb13c"
+  },
+  {
+   "id": "november-christmas-2010",
+   "title": "November Christmas",
+   "year": 2010,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "runtimeMinutes": 93,
+   "description": "A small town celebrates Christmas early for a seriously ill little girl. Stars Sam Elliott, John Corbett and Sarah Paulson (Hallmark Hall of Fame).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3267/november-christmas"
+    }
+   ],
+   "network": "Hallmark Hall of Fame",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3267/poster/landscape/1920x1080_tt?locale=en&one_etagHash=78f2dfbe"
+  },
+  {
+   "id": "lucky-christmas-2011",
+   "title": "Lucky Christmas",
+   "year": 2011,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A single mom's winning lottery ticket is in a stolen car, and she falls for the thief's cousin while trying to recover it. Stars Elizabeth Berkley and Jason Gray-Stanford.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3278/lucky-christmas"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/lucky-christmas-2011"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3278/poster/landscape/3840x2160_tt?locale=en&one_etagHash=a775b3cf"
+  },
+  {
+   "id": "cancel-christmas-2011",
+   "title": "Cancel Christmas",
+   "year": 2011,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 87,
+   "description": "After the North Pole board threatens to cancel Christmas, Santa is sent to rehabilitate a family of greedy kids. Stars Judd Nelson.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA032089/cancel-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA032089/poster/landscape/1920x1080_tt?locale=en&one_etagHash=79c24718"
+  },
+  {
+   "id": "a-christmas-wedding-tail-2011",
+   "title": "A Christmas Wedding Tail",
+   "year": 2011,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 82,
+   "description": "Two dogs fall in love, and so do their owners, but a jealous rival threatens their Christmas wedding. Stars Jennie Garth, Brad Rowe and Tom Arnold.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.3134b35d-5d49-4447-8f63-0667ce7ac58a"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/a-christmas-wedding-tail-2011"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/083371fe9826db3d69dfece9daf361bb19309015d963e8ad4ec0efb17a7a9ba3.jpg"
+  },
+  {
+   "id": "a-christmas-wish-2011",
+   "title": "A Christmas Wish",
+   "year": 2011,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-PG",
+   "runtimeMinutes": 93,
+   "description": "A broke single mother finds work and community at a small-town diner, giving her kids a happy holiday. Stars Kristy Swanson, Edward Herrmann and Tess Harper.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/a-christmas-wish/988b037a-339d-336d-896a-92f6a745e104"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.c2e7c7ca-e579-4189-a8da-e6a77ec82d5c"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100032748/a-christmas-wish"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/359edba94f165250911455e60e8f96a3/a-christmas-wish"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/a-christmas-wish-2011-1"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/52da5a48fdc9a909b4f1aecc0e22a2ff540ef0e8751e90e5980535ea6ea50ada.jpg"
+  },
+  {
+   "id": "jingle-all-the-way-2011",
+   "title": "Jingle All the Way",
+   "year": 2011,
+   "type": "movie",
+   "genres": [
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 22,
+   "description": "In this animated special, a Husky puppy at a Christmas tree farm sets out to find the boy he bonded with. A Hallmark original family special (about 22 minutes).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/SPMZ0199/jingle-all-the-way-2011"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/SPMZ0199/poster/landscape/1920x1080_tt?locale=en&one_etagHash=5c8f1b40"
+  },
+  {
+   "id": "trading-christmas-2011",
+   "title": "Trading Christmas",
+   "year": 2011,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 86,
+   "description": "Two strangers swap homes for the holidays, leading to romance on both coasts, from Debbie Macomber's novel. Stars Faith Ford, Tom Cavanagh and Gil Bellows.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3280/debbie-macombers-trading-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3280/poster/landscape/3840x2160_tt?locale=en&one_etagHash=46af17da"
+  },
+  {
+   "id": "christmas-song-2012",
+   "title": "Christmas Song",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "Two rival music teachers compete over their school's holiday choir program and fall in love. Stars Natasha Henstridge and Gabriel Hogan.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031579/christmas-song"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100011395/christmas-song"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/eeef82b9345258c181414282e59f05c2/christmas-song"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/christmas-song-2012"
+    },
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/on-demand/movies/christmas-song-2012-1-1"
+    },
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=qvQ-kfk5MtU"
+    }
+   ],
+   "network": "Hallmark Channel"
+  },
+  {
+   "id": "the-wishing-tree-2012",
+   "title": "The Wishing Tree",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A college professor bonds with students stuck on campus over Christmas through a tree of handwritten wishes. Stars Jason Gedrick, Erica Cerra and Richard Harmon.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3298/the-wishing-tree"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100053666/the-wishing-tree"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/ac92c732410653fbb4504a17b48032d8/the-wishing-tree"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/the-wishing-tree-2012"
+    },
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/on-demand/movies/the-wishing-tree-2012-1-1"
+    },
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=q7yt4tRNIx4"
+    }
+   ],
+   "network": "Hallmark Channel"
+  },
+  {
+   "id": "it-s-christmas-carol-2012",
+   "title": "It's Christmas, Carol!",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "A ruthless publishing executive is visited by the ghost of her old boss in a comic twist on A Christmas Carol. Stars Emmanuelle Vaugier and Carrie Fisher.",
+   "sources": [
+    {
+     "service": "peacock",
+     "url": "https://www.peacocktv.com/watch/asset/movies/its-christmas-carol/4f73e71d-ab57-3db5-ba3d-fa36a661a7b4"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.6ca735ba-3a26-48a7-8efd-6e7b41be64a9"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/its-christmas-carol-2012"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/140c39af1c21eb6996faa9d58da9db31515efff50ef286c257d055f363a90d6d.jpg"
+  },
+  {
+   "id": "jingle-bell-s-christmas-star-2012",
+   "title": "Jingle & Bell's Christmas Star",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 23,
+   "description": "Animated Huskies Jingle and Bell team up with their kids to help a struggling town shine at Christmas. A Hallmark original family special (about 23 minutes).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/SPMZ0216/jingle-and-bells-christmas-star"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/SPMZ0216/poster/landscape/1920x1080_tt?locale=en&one_etagHash=ad39c8ad"
+  },
+  {
+   "id": "naughty-or-nice-2012",
+   "title": "Naughty or Nice",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family",
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A woman gets her hands on Santa's naughty-or-nice book and uses it to meddle in everyone's lives. Stars Hilarie Burton, Matt Dallas and Danneel Ackles.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3625/naughty-or-nice-2012"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.e2bb7f23-1472-2324-c5a3-13858a5c704a"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100016943/naughty-or-nice"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/f8fa0057461e5ac59522d1efbfcbb7f3/naughty-or-nice"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/naughty-or-nice-2011-1"
+    },
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/on-demand/movies/naughty-or-nice-2011-1-1"
+    },
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=5Q_NX0AFnXk"
+    }
+   ],
+   "network": "Hallmark Channel"
+  },
+  {
+   "id": "hitched-for-the-holidays-2012",
+   "title": "Hitched for the Holidays",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 86,
+   "description": "Two singles meet online and agree to pose as each other's date for the holidays to fend off meddling families. Stars Joey Lawrence and Emily Hampshire.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3348/hitched-for-the-holidays"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/hitched-for-the-holidays-2012"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3348/poster/landscape/3840x2160_tt?locale=en&one_etagHash=d074d411"
+  },
+  {
+   "id": "a-bride-for-christmas-2012",
+   "title": "A Bride for Christmas",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family",
+    "comedy"
+   ],
+   "runtimeMinutes": 85,
+   "description": "A serial runaway bride swears off romance while a playboy bets he can get her engaged by Christmas. Stars Arielle Kebbel and Andrew Walker.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3365/a-bride-for-christmas"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.fb42a2c0-0079-488c-bcaa-3d88dc5c69b5"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/1ef64e94e45a6c5cf0d3ef749d862beb198498ca942e7789e9c36381b1b1396a.jpg"
+  },
+  {
+   "id": "the-christmas-heart-2012",
+   "title": "The Christmas Heart",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "Neighbors on a Chicago street keep a Christmas luminaria tradition alive while a boy waits for a heart transplant. Stars Teri Polo and Paul Essiembre.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3340/the-christmas-heart"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/4c24a251abfe56f2a80c5a5c73432044/the-christmas-heart"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3340/poster/landscape/3840x2160_tt?locale=en&one_etagHash=9a24506a"
+  },
+  {
+   "id": "come-dance-with-me-2012",
+   "title": "Come Dance with Me",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A finance executive takes dance lessons to impress his boss at a Christmas party and falls for his instructor (streams on Hallmark+ as Christmas Dance). Stars Andrew McCarthy and Michelle Nolden.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3440/christmas-dance"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3440/poster/landscape/3840x2160_tt?locale=en&one_etagHash=85c9f274"
+  },
+  {
+   "id": "christmas-with-holly-2012",
+   "title": "Christmas with Holly",
+   "year": 2012,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 91,
+   "description": "Three bachelor uncles take in their orphaned niece and a newcomer helps her speak again by Christmas. Stars Eloise Mumford and Sean Faris (Hallmark Hall of Fame).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3372/christmas-with-holly"
+    }
+   ],
+   "network": "Hallmark Hall of Fame",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3372/poster/landscape/1920x1080_tt?locale=en&one_etagHash=7014d1d1"
+  },
+  {
+   "id": "pete-s-christmas-2013",
+   "title": "Pete's Christmas",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A boy relives the same chaotic family Christmas Day over and over until he gets it right. Stars Zachary Gordon and Molly Parker.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.68fd92cc-fc0d-49eb-958c-3bb3ae5fc6d4"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100004364/pete-s-christmas"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/8589d3b68f3f5330bd2c46868e8060f4/petes-christmas"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/petes-christmas-2013"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/538ff387681fcdad31025fca5606bedaf417e1c7a408ae08c3a4b1fd5f83fa1f.jpg"
+  },
+  {
+   "id": "snow-bride-2013",
+   "title": "Snow Bride",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "A tabloid reporter poses as the girlfriend of a political heir at his family's mountain cabin over Christmas. Stars Katrina Law, Jordan Belfi and Patricia Richardson.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031578/snow-bride"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031578/poster/landscape/1920x1080_tt?locale=en&one_etagHash=d2b1ac0a"
+  },
+  {
+   "id": "a-very-merry-mix-up-2013",
+   "title": "A Very Merry Mix-Up",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family",
+    "comedy"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A woman heading to meet her fiance's family for Christmas ends up spending the holiday with the wrong family. Stars Alicia Witt and Mark Wiebe.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031911/a-very-merry-mix-up"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031911/poster/landscape/3840x2160_tt?locale=en&one_etagHash=f9e8a74f"
+  },
+  {
+   "id": "the-christmas-ornament-2013",
+   "title": "The Christmas Ornament",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A widow facing her first Christmas alone finds romance with the owner of a local tree lot. Stars Kellie Martin and Cameron Mathison.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3425/the-christmas-ornament"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3425/poster/landscape/3840x2160_tt?locale=en&one_etagHash=222b944a"
+  },
+  {
+   "id": "catch-a-christmas-star-2013",
+   "title": "Catch a Christmas Star",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "A pop star returns to her hometown at Christmas and reconnects with her high school sweetheart and his kids. Stars Shannon Elizabeth and Steve Byers.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3409/catch-a-christmas-star"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3409/poster/landscape/3840x2160_tt?locale=en&one_etagHash=759b2c6e"
+  },
+  {
+   "id": "window-wonderland-2013",
+   "title": "Window Wonderland",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "Rival department store window designers compete for a top job and fall for each other at Christmas. Stars Chyler Leigh, Paul Campbell and Cameron Mathison.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3404/window-wonderland"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/window-wonderland-2013"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3404/poster/landscape/3840x2160_tt?locale=en&one_etagHash=b824c7ae"
+  },
+  {
+   "id": "fir-crazy-2013",
+   "title": "Fir Crazy",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 87,
+   "description": "A marketing executive takes over her family's Christmas tree lot and battles a grumpy neighbor. Stars Sarah Lancaster and Eric Johnson.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100050713/fir-crazy"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://canvas-lb.tubitv.com/opts/16B0wu2l1knnpw==/9f520b29-fcc4-4d95-bcee-aca7520727bc/CNcHEKgEOgUxLjEuOQ=="
+  },
+  {
+   "id": "the-christmas-spirit-2013",
+   "title": "The Christmas Spirit",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "A journalist home for the holidays helps her small town stand up to a developer's plans at Christmas. Stars Nicollette Sheridan, Bart Johnson and Sammi Hanratty.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3427/the-christmas-spirit"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3427/poster/landscape/1920x1080_tt?locale=en&one_etagHash=c2218030"
+  },
+  {
+   "id": "hats-off-to-christmas-2013",
+   "title": "Hats Off to Christmas!",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 83,
+   "description": "The manager of a Christmas hat shop trains the owner's son and finds romance. Stars Haylie Duff and Antonio Cupo.",
+   "sources": [
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.b486fc14-3382-4ed4-96bf-b0036303a09d"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/682480/hats-off-to-christmas"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/f3e585ffa797544889e9acdd88d71713/hats-off-to-christmas"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/hats-off-to-christmas-2013"
+    },
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/on-demand/movies/hats-off-to-christmas-2013-1-1"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/012d4421c5fe0b0ac1d2988eebd4eb873f63390acf5258b765cecf330455d237.jpg"
+  },
+  {
+   "id": "finding-christmas-2013",
+   "title": "Finding Christmas",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family",
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "A city man swaps homes for the holidays and finds romance with a divorced single mom in North Carolina. Stars Tricia Helfer, JT Hodges and Mark Lutz.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031795/finding-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031795/poster/landscape/1920x1080_tt?locale=en&one_etagHash=b24fd8d9"
+  },
+  {
+   "id": "christmas-with-tucker-2013",
+   "title": "Christmas with Tucker",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A grieving boy on his grandparents' Kansas farm finds comfort in a stray dog over Christmas. Stars James Brolin, Gage Munroe and Barbara Gordon.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3406/christmas-with-tucker"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/christmas-with-tucker-2013"
+    }
+   ],
+   "network": "Hallmark Movies & Mysteries",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3406/poster/landscape/3840x2160_tt?locale=en&one_etagHash=1e59b524"
+  },
+  {
+   "id": "christmas-in-conway-2013",
+   "title": "Christmas in Conway",
+   "year": 2013,
+   "type": "movie",
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "runtimeMinutes": 96,
+   "description": "A man builds a Ferris wheel in his backyard as a Christmas gift for his terminally ill wife. Stars Mary-Louise Parker, Andrew McCarthy and Mandy Moore (Hallmark Hall of Fame).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3433/christmas-in-conway"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/christmas-in-conway-2013"
+    }
+   ],
+   "network": "Hallmark Hall of Fame",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3433/poster/landscape/1920x1080_tt?locale=en&one_etagHash=ead2893c"
+  },
+  {
+   "id": "angels-sing-2014",
+   "title": "Angels Sing",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 87,
+   "description": "A man who lost his love of Christmas as a boy is pushed by a mysterious stranger to find it again. Stars Harry Connick Jr. and Connie Britton (a theatrical film that premiered on Hallmark Channel).",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/690267/angels-sing"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/7334d720812e5215b8f4ecf1aec2189b/angels-sing"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/angels-sing-2013"
+    },
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/on-demand/movies/angels-sing-2013-1-1"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://canvas-lb.tubitv.com/opts/zCCTkVc_ph3GzQ==/4773553b-6c45-4446-9357-5b5c07c9f582/CNcHEKgEOgUxLjEuOQ=="
+  },
+  {
+   "id": "a-season-for-miracles-1999",
+   "title": "A Season for Miracles",
+   "year": 1999,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 98,
+   "description": "A woman flees with her sister's children and an angel helps them find a home in a small town at Christmas. Stars Carla Gugino, Kathryn Erbe and Patty Duke (Hallmark Hall of Fame).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ0806/a-season-for-miracles"
+    }
+   ],
+   "network": "Hallmark Hall of Fame",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ0806/poster/landscape/1920x1080_tt?locale=en&one_etagHash=5e780572"
+  },
+  {
+   "id": "silver-bells-2005",
+   "title": "Silver Bells",
+   "year": 2005,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family",
+    "comedy"
+   ],
+   "runtimeMinutes": 97,
+   "description": "A New York woman bonds with a runaway boy and his Christmas-tree-selling father from Nova Scotia. Stars Anne Heche and Tate Donovan (Hallmark Hall of Fame).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ1926/silver-bells"
+    }
+   ],
+   "network": "Hallmark Hall of Fame",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ1926/poster/landscape/1920x1080_tt?locale=en&one_etagHash=b6026564"
+  },
+  {
+   "id": "fallen-angel-2003",
+   "title": "Fallen Angel",
+   "year": 2003,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 98,
+   "description": "A lawyer returning to his late father's Maine home at Christmastime uncovers family secrets and a lost love. Stars Gary Sinise and Joely Richardson (Hallmark Hall of Fame).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ1444/fallen-angel"
+    }
+   ],
+   "network": "Hallmark Hall of Fame",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ1444/poster/landscape/1920x1080_tt?locale=en&one_etagHash=a2b2efbb"
+  },
+  {
+   "id": "one-starry-christmas-2014",
+   "title": "One Starry Christmas",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "An astronomy student stranded on her way home for Christmas finds romance with a cowboy. Stars Sarah Carter and Damon Runyan.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031833/one-starry-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031833/poster/landscape/1920x1080_tt?locale=en&one_etagHash=2c700d75"
+  },
+  {
+   "id": "the-nine-lives-of-christmas-2014",
+   "title": "The Nine Lives of Christmas",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A commitment-shy firefighter adopts a stray cat that steers him toward a veterinary student. Stars Brandon Routh and Kimberley Sustad.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031774/the-nine-lives-of-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031774/poster/landscape/1920x1080_tt?locale=en&one_etagHash=db504127"
+  },
+  {
+   "id": "a-cookie-cutter-christmas-2014",
+   "title": "A Cookie Cutter Christmas",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "Two rival teachers face off in a Christmas cookie bake-off while vying for the same man. Stars Erin Krakow, David Haydn-Jones and Alan Thicke.",
+   "sources": [
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100053856/a-cookie-cutter-christmas"
+    },
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=simN8ZOBixM"
+    }
+   ],
+   "network": "Hallmark Channel"
+  },
+  {
+   "id": "northpole-2014",
+   "title": "Northpole",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "A reporter and her son help an elf save Northpole, which is losing power as families neglect Christmas. Stars Tiffani Thiessen, Josh Hopkins and Bailee Madison.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3485/northpole"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/northpole-2014"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3485/poster/landscape/3840x2160_tt?locale=en&one_etagHash=650e397f"
+  },
+  {
+   "id": "a-royal-christmas-2014",
+   "title": "A Royal Christmas",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A Philadelphia seamstress learns her boyfriend is a prince and meets his formidable mother at Christmas. Stars Lacey Chabert, Stephen Hagan and Jane Seymour.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031765/a-royal-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031765/poster/landscape/1920x1080_tt?locale=en&one_etagHash=a91a6322"
+  },
+  {
+   "id": "the-christmas-shepherd-2014",
+   "title": "The Christmas Shepherd",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "A widowed author tries to reclaim her late husband's German Shepherd, which has been adopted by a single dad. Stars Teri Polo and Martin Cummins.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3520/the-christmas-shepherd"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3520/poster/landscape/3840x2160_tt?locale=en&one_etagHash=0bcbc5cb"
+  },
+  {
+   "id": "christmas-under-wraps-2014",
+   "title": "Christmas Under Wraps",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 84,
+   "description": "A doctor who misses out on a big residency takes a job in a tiny Alaskan town with a secret connection to Santa. Stars Candace Cameron Bure and David O'Donnell.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031758/christmas-under-wraps"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031758/poster/landscape/1920x1080_tt?locale=en&one_etagHash=0d32eed3"
+  },
+  {
+   "id": "one-christmas-eve-2014",
+   "title": "One Christmas Eve",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A newly divorced mom's plans for a perfect Christmas Eve go wrong in one misadventure after another. Stars Anne Heche, Kevin Daniels and Carlos Gomez (Hallmark Hall of Fame).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3522/one-christmas-eve"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100062967/one-christmas-eve"
+    },
+    {
+     "service": "roku",
+     "url": "https://therokuchannel.roku.com/details/74ac3f557a865f7a81cc32ce64163668/one-christmas-eve"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/one-christmas-eve-2014-1"
+    },
+    {
+     "service": "pluto",
+     "url": "https://pluto.tv/us/on-demand/movies/one-christmas-eve-2014-1-1"
+    },
+    {
+     "service": "youtube",
+     "url": "https://www.youtube.com/watch?v=6RLGzX9rdcM"
+    }
+   ],
+   "network": "Hallmark Hall of Fame"
+  },
+  {
+   "id": "debbie-macomber-s-mr-miracle-2014",
+   "title": "Debbie Macomber's Mr. Miracle",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family",
+    "drama"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "An angel-in-training poses as a teacher to help a young woman heal from loss at Christmas. Stars Rob Morrow, Kendra Anderson and Brian Ames.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3523/debbie-macombers-mr-miracle"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/mr-miracle-2014"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3523/poster/landscape/3840x2160_tt?locale=en&one_etagHash=e7359120"
+  },
+  {
+   "id": "christmas-at-cartwright-s-2014",
+   "title": "Christmas at Cartwright's",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A broke single mom takes a job as a department store Santa and gets help from an angel. Stars Alicia Witt, Gabriel Hogan and Wallace Shawn.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3524/christmas-at-cartwrights"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3524/poster/landscape/3840x2160_tt?locale=en&one_etagHash=5f3e82c4"
+  },
+  {
+   "id": "best-christmas-party-ever-2014",
+   "title": "Best Christmas Party Ever",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 84,
+   "description": "A party planner organizing a toy company's Christmas bash falls for the executive trying to shut it down. Stars Torrey DeVitto and Steve Lund.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3525/best-christmas-party-ever"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3525/poster/landscape/3840x2160_tt?locale=en&one_etagHash=e0dea527"
+  },
+  {
+   "id": "the-christmas-parade-2014",
+   "title": "The Christmas Parade",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "A morning show host flees a public humiliation to a small town and helps save its holiday parade. Stars AnnaLynne McCord and Jefferson Brown.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3526/the-christmas-parade"
+    },
+    {
+     "service": "plex",
+     "url": "https://watch.plex.tv/movie/the-christmas-parade-2014"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3526/poster/landscape/3840x2160_tt?locale=en&one_etagHash=25bf8dca"
+  },
+  {
+   "id": "signed-sealed-delivered-for-christmas-2014",
+   "title": "Signed, Sealed, Delivered for Christmas",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 84,
+   "description": "The POstables race to deliver lost Christmas letters, including one that could change Oliver's and Shane's lives. Stars Eric Mabius, Kristin Booth and Crystal Lowe.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3513/signed-sealed-delivered-for-christmas"
+    }
+   ],
+   "network": "Hallmark Movies & Mysteries",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3513/poster/landscape/1920x1080_tt?locale=en&one_etagHash=dd70a447"
+  },
+  {
+   "id": "the-christmas-secret-2014",
+   "title": "The Christmas Secret",
+   "year": 2014,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A struggling single mom finds a family heirloom that leads her to love and fortune at Christmas, from Donna VanLiere's novel. Stars Bethany Joy Lenz and John Reardon.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031732/the-christmas-secret-2014"
+    }
+   ],
+   "network": "Hallmark Movies & Mysteries",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031732/poster/landscape/1920x1080_tt?locale=en&one_etagHash=5ff34b9a"
+  },
+  {
+   "id": "family-for-christmas-2015",
+   "title": "Family for Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 83,
+   "description": "A TV journalist's Christmas wish lands her in the life she would have had if she had married her college sweetheart. Stars Lacey Chabert and Tyron Leitso.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031463/family-for-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031463/poster/landscape/1920x1080_tt?locale=en&one_etagHash=ca067211"
+  },
+  {
+   "id": "tis-the-season-for-love-2015",
+   "title": "'Tis the Season for Love",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 85,
+   "description": "An out-of-work actress returns to her hometown to help with a Christmas production and finds love. Stars Sarah Lancaster and Brendan Penny.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3671/tis-the-season-for-love"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3671/poster/landscape/3840x2160_tt?locale=en&one_etagHash=9b5e3053"
+  },
+  {
+   "id": "ice-sculpture-christmas-2015",
+   "title": "Ice Sculpture Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A country club cook enters a Christmas ice-sculpting contest and reconnects with a childhood friend. Stars Rachel Boston and David Alpay.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3670/ice-sculpture-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3670/poster/landscape/3840x2160_tt?locale=en&one_etagHash=9215e4ae"
+  },
+  {
+   "id": "charming-christmas-2015",
+   "title": "Charming Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "A workaholic department store manager is roped into playing Mrs. Claus and rediscovers the season. Stars Julie Benz and David Sutcliffe.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031759/charming-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031759/poster/landscape/1920x1080_tt?locale=en&one_etagHash=02628f04"
+  },
+  {
+   "id": "i-m-not-ready-for-christmas-2015",
+   "title": "I'm Not Ready for Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family",
+    "comedy"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "A TV host suddenly finds she cannot tell a lie after her niece makes a Christmas wish. Stars Alicia Witt and George Stults.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031709/im-not-ready-for-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031709/poster/landscape/1920x1080_tt?locale=en&one_etagHash=b6398c6c"
+  },
+  {
+   "id": "christmas-incorporated-2015",
+   "title": "Christmas Incorporated",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A struggling woman lands a job with a businessman and teaches him the meaning of Christmas. Stars Shenae Grimes-Beech and Steve Lund.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031672/christmas-incorporated"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031672/poster/landscape/1920x1080_tt?locale=en&one_etagHash=255c69c2"
+  },
+  {
+   "id": "northpole-open-for-christmas-2015",
+   "title": "Northpole: Open for Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A woman inherits her aunt's inn and, with an elf's help, rediscovers its Christmas magic. Stars Lori Loughlin and Bailee Madison.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031600/northpole-open-for-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031600/poster/landscape/1920x1080_tt?locale=en&one_etagHash=5d5b7a02"
+  },
+  {
+   "id": "merry-matrimony-2015",
+   "title": "Merry Matrimony",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "A wedding planner up for partner organizes a Christmas wedding and reconnects with an old flame. Stars Jessica Lowndes and Christopher Russell.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3801/merry-matrimony"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3801/poster/landscape/3840x2160_tt?locale=en&one_etagHash=ef81bf31"
+  },
+  {
+   "id": "once-upon-a-holiday-2015",
+   "title": "Once Upon a Holiday",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtimeMinutes": 84,
+   "description": "A runaway princess explores New York at Christmas with the help of a charming local. Stars Briana Evigan and Paul Campbell.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031668/once-upon-a-holiday"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031668/poster/landscape/1920x1080_tt?locale=en&one_etagHash=a4d2c861"
+  },
+  {
+   "id": "12-gifts-of-christmas-2015",
+   "title": "12 Gifts of Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "An unemployed artist takes a job as a Christmas shopper for a busy executive and melts his heart. Stars Katrina Law and Aaron O'Connell.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031657/12-gifts-of-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031657/poster/landscape/1920x1080_tt?locale=en&one_etagHash=4553722b"
+  },
+  {
+   "id": "crown-for-christmas-2015",
+   "title": "Crown for Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A New Yorker becomes governess to a European king's rebellious daughter over Christmas. Stars Danica McKellar and Rupert Penry-Jones.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031719/crown-for-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031719/poster/landscape/1920x1080_tt?locale=en&one_etagHash=1f073321"
+  },
+  {
+   "id": "a-christmas-detour-2015",
+   "title": "A Christmas Detour",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "A bride-to-be on her way to New York for Christmas is stranded by a storm with a cynical stranger. Stars Candace Cameron Bure and Paul Greene.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031422/a-christmas-detour"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031422/poster/landscape/1920x1080_tt?locale=en&one_etagHash=e95782f3"
+  },
+  {
+   "id": "angel-of-christmas-2015",
+   "title": "Angel of Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "runtimeMinutes": 86,
+   "description": "A reporter writing about her family's heirloom Christmas angel falls for her editor. Stars Jennifer Finnigan and Jonathan Scarfe.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3804/angel-of-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3804/poster/landscape/3840x2160_tt?locale=en&one_etagHash=7dc0e7dc"
+  },
+  {
+   "id": "just-in-time-for-christmas-2015",
+   "title": "Just in Time for Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 96,
+   "description": "A woman is shown what her life would look like had she made a different choice about love and career. Stars Eloise Mumford, Michael Stahl-David and William Shatner (Hallmark Hall of Fame).",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031749/just-in-time-for-christmas"
+    }
+   ],
+   "network": "Hallmark Hall of Fame",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031749/poster/landscape/1920x1080_tt?locale=en&one_etagHash=2c43c5a2"
+  },
+  {
+   "id": "karen-kingsbury-s-the-bridge-2015",
+   "title": "Karen Kingsbury's The Bridge",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "Two college friends drift apart and are drawn back together by a beloved bookstore, from Karen Kingsbury's novel (Part 1). Stars Katie Findlay and Wyatt Nash.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3802/karen-kingsburys-the-bridge"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3802/poster/landscape/3840x2160_tt?locale=en&one_etagHash=fdd73d56"
+  },
+  {
+   "id": "on-the-twelfth-day-of-christmas-2015",
+   "title": "On the Twelfth Day of Christmas",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "A woman receives mysterious Twelve Days of Christmas gifts and wonders which of two men sent them. Stars Brooke Nevin and Robin Dunne.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031606/on-the-twelfth-day-of-christmas"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031606/poster/landscape/1920x1080_tt?locale=en&one_etagHash=17fe053b"
+  },
+  {
+   "id": "a-christmas-melody-2015",
+   "title": "A Christmas Melody",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "family"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 83,
+   "description": "A single mom moves back to her hometown and gets caught up in her daughter's Christmas pageant and the music teacher. Stars Lacey Chabert, Brennan Elliott and Mariah Carey.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031538/a-christmas-melody"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031538/poster/landscape/1920x1080_tt?locale=en&one_etagHash=50828b0a"
+  },
+  {
+   "id": "christmas-land-2015",
+   "title": "Christmas Land",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 84,
+   "description": "A big-city woman inherits a Christmas village and plans to sell it, until she meets its caretaker. Stars Nikki DeLoach and Luke Macfarlane.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031634/christmas-land"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031634/poster/landscape/1920x1080_tt?locale=en&one_etagHash=fb08a5cc"
+  },
+  {
+   "id": "when-calls-the-heart-new-year-s-wish-2015",
+   "title": "When Calls the Heart: New Year's Wish",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "description": "Hope Valley welcomes the new year as Elizabeth and Jack face a holiday crossroads in this special. Stars Erin Krakow, Daniel Lissing and Lori Loughlin.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/TV_SHOW_EPISODE/item/WCTH3001/new-years-wish"
+    }
+   ],
+   "network": "Hallmark Channel",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/WCTH3001/poster/landscape/1920x1080_tt?locale=en&one_etagHash=66d33a2f"
+  },
+  {
+   "id": "murder-she-baked-a-plum-pudding-mystery-2015",
+   "title": "Murder, She Baked: A Plum Pudding Mystery",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 85,
+   "description": "Baker Hannah Swensen investigates a murder at a Christmas tree lot during the holidays. Stars Alison Sweeney and Cameron Mathison.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3642/murder-she-baked-a-plum-pudding-mystery"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.38ae2fcf-0484-bdb4-14e3-19fb6630b021"
+    }
+   ],
+   "network": "Hallmark Movies & Mysteries",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/c6373762a38aea5c88eacf2e61d11f6a3ea10fb006980f7ce857b32d70853496.jpg"
+  },
+  {
+   "id": "the-christmas-note-2015",
+   "title": "The Christmas Note",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 85,
+   "description": "A mom who has just moved back home befriends a neighbor and helps her find a long-lost sister before Christmas. Stars Jamie-Lynn Sigler, Greg Vaughan and Rose McIver.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031594/the-christmas-note"
+    }
+   ],
+   "network": "Hallmark Movies & Mysteries",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MOVINA031594/poster/landscape/1920x1080_tt?locale=en&one_etagHash=bbf26e47"
+  },
+  {
+   "id": "magic-stocking-2015",
+   "title": "Magic Stocking",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "rating": "TV-G",
+   "runtimeMinutes": 86,
+   "description": "A widow buys an old Christmas stocking that seems to produce magical gifts. Stars Bridget Regan and Victor Webster.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MOVINA031573/magic-stocking"
+    },
+    {
+     "service": "prime",
+     "url": "https://www.primevideo.com/detail/amzn1.dv.gti.4472365f-90bc-4f04-b1b1-6828d66332b0"
+    },
+    {
+     "service": "tubi",
+     "url": "https://tubitv.com/movies/100053855/magic-stocking"
+    }
+   ],
+   "network": "Hallmark Movies & Mysteries",
+   "image": "https://m.media-amazon.com/images/S/pv-target-images/df8034aab66800ef88f891d3d3991f13bb23c170860da4aea4015417fc30f631.jpg"
+  },
+  {
+   "id": "debbie-macomber-s-dashing-through-the-snow-2015",
+   "title": "Debbie Macomber's Dashing Through the Snow",
+   "year": 2015,
+   "type": "movie",
+   "genres": [
+    "romance"
+   ],
+   "runtimeMinutes": 83,
+   "description": "Two strangers share the last rental car on a road trip home for Christmas, from Debbie Macomber's novel. Stars Meghan Ory and Andrew Walker.",
+   "sources": [
+    {
+     "service": "hallmark",
+     "url": "https://www.hallmarkplus.com/details/VIDEO/item/MVMZ3721/debbie-macombers-dashing-through-the-snow"
+    }
+   ],
+   "network": "Hallmark Movies & Mysteries",
+   "image": "https://097d0e9f.customer.static.core.one.accedo.tv/097d0e9f2de0f04b/image/item/MVMZ3721/poster/landscape/3840x2160_tt?locale=en&one_etagHash=5fda3d50"
   },
   {
    "id": "klaus-2019",
