@@ -135,10 +135,10 @@ struct ActionButtonStyle: ButtonStyle {
     var primary = false
 
     func makeBody(configuration: Configuration) -> some View {
-        Body(configuration: configuration, primary: primary)
+        StyledBody(configuration: configuration, primary: primary)
     }
 
-    private struct Body: View {
+    private struct StyledBody: View {
         let configuration: Configuration
         let primary: Bool
         @Environment(\.isFocused) private var focused
