@@ -14,33 +14,32 @@ struct Wordmark: View {
 }
 
 /// Artwork for a title: its image if it has one, otherwise a designed title card.
+/// The gradient sets the size; the image is laid over it so a wide image can't push past the frame.
 struct TitleArt: View {
     let title: Title
     var showTitle = true
+    var maxPixel = 900
 
     private static let ornaments = ["❄", "✦", "❅", "✧", "❆"]
 
     var body: some View {
         let palette = Holiday.cardPalettes[stableHash(title.id) % Holiday.cardPalettes.count]
-        ZStack(alignment: .bottomLeading) {
-            LinearGradient(colors: palette, startPoint: .topLeading, endPoint: .bottomTrailing)
-            if let url = title.imageURL {
-                AsyncImage(url: url, transaction: Transaction(animation: .easeOut(duration: 0.3))) { phase in
-                    if let image = phase.image {
-                        image.resizable().aspectRatio(contentMode: .fill)
-                    } else {
-                        Color.clear
+        LinearGradient(colors: palette, startPoint: .topLeading, endPoint: .bottomTrailing)
+            .overlay {
+                if let url = title.imageURL {
+                    RemoteImage(url: url, maxPixel: maxPixel)
+                } else {
+                    GeometryReader { geo in
+                        Text(Self.ornaments[(stableHash(title.id) / 7) % Self.ornaments.count])
+                            .font(.system(size: geo.size.height))
+                            .foregroundColor(.white.opacity(0.08))
+                            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .trailing)
+                            .padding(.trailing, 12)
                     }
                 }
-            } else {
-                GeometryReader { geo in
-                    Text(Self.ornaments[(stableHash(title.id) / 7) % Self.ornaments.count])
-                        .font(.system(size: geo.size.height * 1.0))
-                        .foregroundColor(.white.opacity(0.08))
-                        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .trailing)
-                        .padding(.trailing, 12)
-                }
-                if showTitle {
+            }
+            .overlay(alignment: .bottomLeading) {
+                if title.imageURL == nil && showTitle {
                     VStack(alignment: .leading, spacing: 2) {
                         if let kicker = title.kicker {
                             Text(kicker.uppercased())
@@ -48,14 +47,13 @@ struct TitleArt: View {
                                 .foregroundColor(Holiday.gold).lineLimit(1)
                         }
                         Text(title.title.uppercased())
-                            .font(Typo.display(58)).lineSpacing(-12)
+                            .font(Typo.display(58))
                             .foregroundColor(Holiday.snow).lineLimit(2)
                     }
                     .padding(24)
                 }
             }
-        }
-        .clipped()
+            .clipped()
     }
 }
 

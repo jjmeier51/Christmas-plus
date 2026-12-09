@@ -43,10 +43,12 @@ jobs:
           xcrun simctl bootstatus "$UDID" -b
           xcrun simctl install "$UDID" "$APP"
           mkdir -p appletv-screenshots
+          sleep 20
+          xcrun simctl io "$UDID" screenshot appletv-screenshots/0-apple-tv-home-screen.png
           shoot() {
             name=$1; shift
             xcrun simctl launch --terminate-running-process "$UDID" com.christmasplus.tv "$@"
-            sleep 14
+            sleep 18
             xcrun simctl io "$UDID" screenshot "appletv-screenshots/$name.png"
           }
           shoot 1-home -tab home

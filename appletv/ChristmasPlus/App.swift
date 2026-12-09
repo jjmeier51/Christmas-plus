@@ -101,7 +101,6 @@ struct RootView: View {
                     tab(.movies, "Movies") { BrowseView(section: .movies) }
                     tab(.shows, "TV Shows") { BrowseView(section: .shows) }
                     tab(.hallmark, "Hallmark") { BrowseView(section: .hallmark) }
-                    tab(.free, "Free") { BrowseView(section: .free) }
                     tab(.myList, "My List") { BrowseView(section: .myList) }
                     tab(.settings, "Settings", systemImage: "gearshape") { SettingsView() }
                 }
@@ -124,10 +123,12 @@ struct RootView: View {
                 .navigationDestination(for: Title.self) { DetailView(title: $0) }
         }
         .tabItem {
-            if let systemImage { Image(systemName: systemImage) } else { Text(label) }
+            if let systemImage { Label(label, systemImage: systemImage) } else { Text(label) }
         }
         .tag(tab)
     }
+
+    // Apple TV's tab bar holds seven tabs; free titles have their own rows on Home.
 
     /// For CI screenshots: `-tab shows` picks a tab, `-detail <id>` opens a title page.
     private func applyScreenshotArguments() {

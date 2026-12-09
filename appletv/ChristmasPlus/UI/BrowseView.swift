@@ -60,7 +60,7 @@ struct BrowseView: View {
             CountdownPill(text: Shelves.countdown())
                 .frame(maxWidth: .infinity, alignment: .trailing)
                 .padding(.trailing, contentInset)
-                .padding(.top, 40)
+                .padding(.top, 150)
         }
         .ignoresSafeArea(edges: .top)
         // Update the spotlight shortly after focus settles, so scrolling quickly stays smooth.
@@ -92,7 +92,7 @@ struct Backdrop: View {
 
     var body: some View {
         GeometryReader { geo in
-            TitleArt(title: title, showTitle: false)
+            TitleArt(title: title, showTitle: false, maxPixel: 1920)
                 .frame(width: geo.size.width * widthFraction, height: height)
                 .overlay(
                     LinearGradient(stops: [
