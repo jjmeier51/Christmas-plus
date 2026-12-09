@@ -270,9 +270,10 @@ fun ActionButton(
         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(6.dp)),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1.05f),
         colors = ClickableSurfaceDefaults.colors(
-            containerColor = if (primary) Holiday.Snow.copy(alpha = 0.92f) else Color.White.copy(alpha = 0.14f),
-            contentColor = if (primary) Holiday.Ink else Holiday.Snow,
-            focusedContainerColor = if (primary) Holiday.Snow else Holiday.Snow,
+            // Only the focused button is solid white, so it's always clear which one is selected.
+            containerColor = Color.White.copy(alpha = if (primary) 0.24f else 0.13f),
+            contentColor = Holiday.Snow,
+            focusedContainerColor = Holiday.Snow,
             focusedContentColor = Holiday.Ink,
         ),
     ) {

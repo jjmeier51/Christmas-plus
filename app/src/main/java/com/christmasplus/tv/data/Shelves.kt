@@ -68,7 +68,7 @@ object Shelves {
             }
 
             Section.Shows -> {
-                val byShow = episodes.groupBy { it.show ?: "" }.toSortedMap()
+                val byShow = episodes.byShowThenEpisode().groupBy { it.show ?: "" }
                 byShow.map { (show, eps) -> shelf("show-$show", "$show · Holiday Episodes", eps.byShowThenEpisode()) } + listOf(
                     shelf("s-specials", "TV Specials", all.filter { it.type == "special" }.byTitle()),
                     shelf("s-series", "Holiday Series", all.filter { it.type == "series" }.byTitle()),
@@ -113,8 +113,16 @@ object Shelves {
             compareByDescending<Title> { it.pick > 0 || it.featured }.thenBy { it.year ?: 0 }
         )
 
+    /** The shows asked for, in the order asked; any others follow alphabetically. */
+    private val SHOW_ORDER = listOf(
+        "Lizzie McGuire", "Even Stevens", "Friends", "Seinfeld", "Desperate Housewives",
+        "The Office", "How I Met Your Mother",
+    )
+
+    private fun showRank(show: String?) = SHOW_ORDER.indexOf(show).let { if (it < 0) SHOW_ORDER.size else it }
+
     private fun List<Title>.byShowThenEpisode() =
-        sortedWith(compareBy<Title>({ it.show }, { it.season ?: 0 }, { it.episode ?: 0 }))
+        sortedWith(compareBy<Title>({ showRank(it.show) }, { it.show }, { it.season ?: 0 }, { it.episode ?: 0 }))
 
     private fun serviceShelves(all: List<Title>, myServices: Set<String>): List<Shelf> =
         Services.all

@@ -43,7 +43,7 @@ object Holiday {
     val Frost = Color(0xFFB4B4BC)
     val Mist = Color(0xFF7C7C86)
 
-    val background = Brush.verticalGradient(listOf(Color(0xFF0E0F12), Ink))
+    val background = Brush.verticalGradient(listOf(Ink, Ink))
 
     /** Base colors for the generated artwork used when a title has no image. */
     val cardPalettes = listOf(
